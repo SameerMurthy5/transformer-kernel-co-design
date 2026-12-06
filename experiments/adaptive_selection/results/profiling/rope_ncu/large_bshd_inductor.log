@@ -1,0 +1,7 @@
+==PROF== Connected to process 20535 (/home/sameermurthy/miniconda3/envs/liger-project/bin/python3.11)
+NVIDIA GeForce RTX 3090 | large | bshd | inductor | validation={'q_output_layout': 'bshd', 'k_output_layout': 'bshd', 'output_layout_preserved': True, 'aliases_input_storage': False, 'correct': True, 'q_correct': True, 'k_correct': True, 'mutated': False, 'q_mutated': False, 'k_mutated': False, 'cos_mutated': False, 'sin_mutated': False, 'q_alias': False, 'k_alias': False, 'q_output_stride': (33554432, 128, 4096, 1), 'k_output_stride': (33554432, 128, 4096, 1), 'q_max_abs_error': 0.015625, 'q_mean_abs_error': 0.001122171524912119, 'k_max_abs_error': 0.015625, 'k_mean_abs_error': 0.0011221475433558226}
+==PROF== Profiling "triton_poi_fused_add_cat_mul_0" - 0: 0%....50%....100% - 15 passes
+==PROF== Connected to process 20578 (/home/sameermurthy/miniconda3/envs/liger-project/bin/python3.11)
+==PROF== Disconnected from process 20578
+==PROF== Disconnected from process 20535
+==PROF== Report: /home/sameermurthy/Liger-Kernel/experiments/adaptive_selection/results/profiling/rope_ncu/large_bshd_inductor.ncu-rep

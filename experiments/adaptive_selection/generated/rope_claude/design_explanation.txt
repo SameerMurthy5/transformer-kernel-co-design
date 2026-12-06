@@ -1,0 +1,18 @@
+Design and optimization decisions
+
+The kernel is limited by memory bandwidth. Each element needs only a few FP32 multiply-adds, so speed depends on how fast data moves. The largest config (B=4, S=8192, 32/32 heads, D=128) moves about 1.07 GB, so it can't run faster than about 1.15 ms on the 3090's 936 GB/s. Every choice below aims either to keep memory busy or to cut fixed overhead on the small configs.
+
+One launch for Q and K. The grid holds the Q head groups followed by the K head groups. Each program takes one branch, the same for all its threads, to pick its tensor. This saves a second launch, which matters most for small configs where launch overhead dominates. It also handles different H_Q and H_KV naturally.
+Split-half rotation without shuffling data. Each tile loads x[:D/2] and x[D/2:] separately and computes o1 = x1·c1 − x2·s1 and o2 = x2·c2 + x1·s2 in FP32. No data moves between threads, and both halves are loaded as aligned, contiguous blocks.
+Cos and sin are read once per program. Each program covers several sequence positions across a group of heads. It loads the four cos/sin half-tiles once into FP32 registers and reuses them for every head. For large problems it loops over up to 8 chunks of heads, so cos/sin traffic drops to as little as 1/32 of the Q/K traffic. Cos/sin loads are marked evict_last so they stay in L2, and Q/K reads are marked evict_first.
+Heads are part of the tile. Each tile has shape [BLOCK_H, BLOCK_S, D/2]. All its loads go out together, which keeps many memory requests in flight without relying on the compiler to reorder across heads. In the BSHD layout, BLOCK_H heads sit next to each other in memory, so each tile reads one contiguous span.
+Both layouts use the same code. The kernel is fully stride-based, with unit stride on D in both cases. empty_like gives each output the same physical layout as its input, so reads and writes follow the same pattern. Q and K can each use either layout independently.
+Vectorized memory access. Triton recognizes that the strides are multiples of 16, and the tile sizes are powers of two. Combined with the half-split, the compiled sm_86 code uses 16-byte loads and stores with no register spills.
+Launch settings are fixed by a heuristic, not autotuned. The heuristic is cached per shape:
+About 4,096 elements per loop step with 4 warps, so each thread handles at least 16 elements.
+Small problems (for example B=1, S=128) get smaller tiles and fewer warps, giving at least 2 programs per SM so every SM gets work.
+Large problems loop over more head chunks per program, but only while there are still at least 32 programs per SM, which hides latency and limits idle SMs at the end.
+Mask-free fast path. All 48 target configs take a path with no bounds masks. A masked path handles any other S, head counts, or D/2 that isn't a power of two.
+Overflow and wrapper overhead. The batch offset is computed in 64-bit, so very large tensors don't overflow. The wrapper is kept minimal: no input copies for either supported layout, no .contiguous() calls, and the launch settings are looked up from the cache.
+
+The file also includes _rope_reference, the PyTorch reference I used for the checks.

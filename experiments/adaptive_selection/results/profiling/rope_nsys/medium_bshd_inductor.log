@@ -1,0 +1,8 @@
+NVIDIA GeForce RTX 3090 | medium | bshd | inductor | validation={'q_output_layout': 'bshd', 'k_output_layout': 'bshd', 'output_layout_preserved': True, 'aliases_input_storage': False, 'correct': True, 'q_correct': True, 'k_correct': True, 'mutated': False, 'q_mutated': False, 'k_mutated': False, 'cos_mutated': False, 'sin_mutated': False, 'q_alias': False, 'k_alias': False, 'q_output_stride': (8388608, 128, 4096, 1), 'k_output_stride': (2097152, 128, 1024, 1), 'q_max_abs_error': 0.01556396484375, 'q_mean_abs_error': 0.0011209682561457157, 'k_max_abs_error': 0.015625, 'k_mean_abs_error': 0.001122149871662259}
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/tmp/nsys-report-7b1c.qdstrm'
+[1/1] [0%                          ] medium_bshd_inductor.nsys-repProcessing events...
+[1/1] [0%                          ] medium_bshd_inductor.nsys-rep[1/1] [==========49%               ] medium_bshd_inductor.nsys-rep[1/1] [========================97% ] medium_bshd_inductor.nsys-rep[1/1] [========================100%] medium_bshd_inductor.nsys-rep[1/1] [========================100%] medium_bshd_inductor.nsys-rep
+Generated:
+	/home/sameermurthy/Liger-Kernel/experiments/adaptive_selection/results/profiling/rope_nsys/medium_bshd_inductor.nsys-rep

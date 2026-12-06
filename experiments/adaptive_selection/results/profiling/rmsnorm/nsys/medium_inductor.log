@@ -1,0 +1,8 @@
+{"workload": "medium", "n": 2048, "h": 4096, "dtype": "bf16", "epsilon": 1e-06, "benchmark": "synthetic four-backend sweep", "backend": "inductor", "gpu": "NVIDIA GeForce RTX 3090", "checks": {"correct": true, "max_abs_error": 0.015624046325683594, "mean_abs_error": 0.0011261340696364641, "x_preserved": true, "weight_preserved": true, "output_shape": [2048, 4096], "output_dtype": "torch.bfloat16", "output_stride": [4096, 1], "output_contiguous": true}, "contract_ok": true}
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/tmp/nsys-report-d238.qdstrm'
+[1/1] [0%                          ] medium_inductor.nsys-repProcessing events...
+[1/1] [0%                          ] medium_inductor.nsys-rep[1/1] [==========49%               ] medium_inductor.nsys-rep[1/1] [========================97% ] medium_inductor.nsys-rep[1/1] [========================100%] medium_inductor.nsys-rep[1/1] [========================100%] medium_inductor.nsys-rep
+Generated:
+	/home/sameermurthy/Liger-Kernel/experiments/adaptive_selection/results/profiling/rmsnorm/nsys/medium_inductor.nsys-rep

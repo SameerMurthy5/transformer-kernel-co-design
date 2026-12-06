@@ -1,0 +1,22 @@
+workload,layout,backend,kernel_count,gpu_memcpy_count,gpu_kernel_total_us,gpu_memcpy_total_us,gpu_span_us,inter_activity_gap_us,launch_api_total_us,memcpy_api_total_us,copy_kernel_total_us,gpu_kernel_sequence,gpu_memcpy_sequence,cuda_launch_sequence,cuda_memcpy_sequence
+small,bhsd,inductor,2,0,3.008,0,13.312,10.336,6.35,0,0.0,triton_poi_fused_add_cat_mul_0 (1.696 µs) + triton_poi_fused_add_cat_mul_1 (1.312 µs),,cuLaunchKernel (3.510 µs) + cuLaunchKernel (2.840 µs),
+small,bhsd,liger,3,0,6.4639999999999995,0,46.72,40.256,8.370000000000001,0,4.832,elementwise_kernel (2.528 µs) + elementwise_kernel (2.304 µs) + _triton_rope (1.632 µs),,cudaLaunchKernel_v7000 (2.930 µs) + cudaLaunchKernel_v7000 (3.040 µs) + cuLaunchKernelEx (2.620 µs),
+small,bhsd,ai_claude,1,0,1.856,0,1.856,0,2.54,0,0.0,_rope_fwd_kernel (1.856 µs),,cuLaunchKernelEx (2.540 µs),
+small,bshd,inductor,2,0,2.848,0,10.656,7.776,5.73,0,0.0,triton_poi_fused_add_cat_mul_0 (1.536 µs) + triton_poi_fused_add_cat_mul_1 (1.312 µs),,cuLaunchKernel (3.050 µs) + cuLaunchKernel (2.680 µs),
+small,bshd,liger,1,0,1.632,0,1.632,0,3.47,0,0.0,_triton_rope (1.632 µs),,cuLaunchKernelEx (3.470 µs),
+small,bshd,liger_preserve,1,2,1.664,2.6879999999999997,51.84,47.52,2.83,7.26,0.0,_triton_rope (1.664 µs),Device-to-device memcpy (1.440 µs) + Device-to-device memcpy (1.248 µs),cuLaunchKernelEx (2.830 µs),cudaMemcpyAsync_v3020 (3.990 µs) + cudaMemcpyAsync_v3020 (3.380 µs)
+small,bshd,ai_claude,1,0,1.856,0,1.856,0,3.81,0,0.0,_rope_fwd_kernel (1.856 µs),,cuLaunchKernelEx (3.810 µs),
+medium,bhsd,inductor,2,0,52.800999999999995,0,53.505,0.704,7.01,0,0.0,triton_poi_fused_add_cat_mul_0 (40.960 µs) + triton_poi_fused_add_cat_mul_1 (11.873 µs),,cuLaunchKernel (4.050 µs) + cuLaunchKernel (2.960 µs),
+medium,bhsd,liger,3,0,112.961,0,114.689,1.472,8.74,0,61.184,elementwise_kernel (46.784 µs) + elementwise_kernel (14.464 µs) + _triton_rope (51.777 µs),,cudaLaunchKernel_v7000 (3.300 µs) + cudaLaunchKernel_v7000 (2.710 µs) + cuLaunchKernelEx (2.730 µs),
+medium,bhsd,ai_claude,1,0,52.224,0,52.224,0,2.82,0,0.0,_rope_fwd_kernel (52.224 µs),,cuLaunchKernelEx (2.820 µs),
+medium,bshd,inductor,2,0,54.881,0,55.553,0.704,6.02,0,0.0,triton_poi_fused_add_cat_mul_0 (43.200 µs) + triton_poi_fused_add_cat_mul_1 (11.744 µs),,cuLaunchKernel (3.170 µs) + cuLaunchKernel (2.850 µs),
+medium,bshd,liger,1,0,51.937,0,51.937,0,4.17,0,0.0,_triton_rope (51.937 µs),,cuLaunchKernelEx (4.170 µs),
+medium,bshd,liger_preserve,1,2,51.585,53.281,106.561,1.504,3.18,8.151,0.0,_triton_rope (51.585 µs),Device-to-device memcpy (41.504 µs) + Device-to-device memcpy (11.552 µs),cuLaunchKernelEx (3.180 µs),cudaMemcpyAsync_v3020 (4.710 µs) + cudaMemcpyAsync_v3020 (3.441 µs)
+medium,bshd,ai_claude,1,0,52.224,0,52.224,0,3.83,0,0.0,_rope_fwd_kernel (52.224 µs),,cuLaunchKernelEx (3.830 µs),
+large,bhsd,inductor,1,0,1967.594,0,1967.594,0,2.8,0,0.0,triton_poi_fused_add_cat_mul_0 (1967.594 µs),,cuLaunchKernel (2.800 µs),
+large,bhsd,liger,3,0,2713.548,0,2715.052,1.44,6.241,0,1429.094,elementwise_kernel (714.307 µs) + elementwise_kernel (714.787 µs) + _triton_rope (1284.870 µs),,cudaLaunchKernel_v7000 (2.570 µs) + cudaLaunchKernel_v7000 (1.950 µs) + cuLaunchKernelEx (1.770 µs),
+large,bhsd,ai_claude,1,0,1315.943,0,1315.943,0,3.79,0,0.0,_rope_fwd_kernel (1315.943 µs),,cuLaunchKernelEx (3.790 µs),
+large,bshd,inductor,1,0,1329.799,0,1329.799,0,3.21,0,0.0,triton_poi_fused_add_cat_mul_0 (1329.799 µs),,cuLaunchKernel (3.210 µs),
+large,bshd,liger,1,0,1284.935,0,1284.935,0,3.58,0,0.0,_triton_rope (1284.935 µs),,cuLaunchKernelEx (3.580 µs),
+large,bshd,liger_preserve,1,2,1286.758,1274.598,2562.413,1.472,2.73,6.21,0.0,_triton_rope (1286.758 µs),Device-to-device memcpy (636.131 µs) + Device-to-device memcpy (638.372 µs),cuLaunchKernelEx (2.730 µs),cudaMemcpyAsync_v3020 (3.580 µs) + cudaMemcpyAsync_v3020 (2.630 µs)
+large,bshd,ai_claude,1,0,1304.071,0,1304.071,0,2.83,0,0.0,_rope_fwd_kernel (1304.071 µs),,cuLaunchKernelEx (2.830 µs),

@@ -1,0 +1,6 @@
+==PROF== Connected to process 133165 (/home/sameermurthy/miniconda3/envs/liger-project/bin/python3.11)
+{"workload": "large", "n": 8192, "width": 14336, "dtype": "bf16", "backend": "liger", "gpu": "NVIDIA GeForce RTX 3090", "checks": {"output_shape": [8192, 14336], "output_dtype": "torch.bfloat16", "output_stride": [14336, 1], "output_contiguous": true, "aliases_gate": false, "aliases_up": false, "gate_mutated": false, "up_mutated": false, "correct": true, "max_abs_error": 0.05834388732910156, "mean_abs_error": 0.0006281618843786418}, "contract_ok": true}
+==PROF== Profiling "_swiglu_forward_kernel" - 0: 0%....50%.... - 15 passes
+==ERROR== Failed to profile "_swiglu_forward_kernel" in process 133165
+==PROF== Trying to shutdown target application
+==ERROR== The application returned an error code (11).

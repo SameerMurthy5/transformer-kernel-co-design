@@ -1,0 +1,57 @@
+Generate a high-performance Triton GPU kernel for the forward pass of Rotary Position Embedding (RoPE), targeting an NVIDIA GeForce RTX 3090.
+Mathematical specification
+Given query tensor Q, key tensor K, and precomputed cosine and sine tensors, compute:
+Q_out = Q * cos + rotate_half(Q) * sin
+K_out = K * cos + rotate_half(K) * sin
+For a vector X of even dimension D, use the LLaMA-style split-half rotation:
+rotate_half(X) = concatenate(-X[..., D/2:], X[..., :D/2])
+Cosine and sine values are broadcast across attention heads and batches.
+Hardware and software environment
+
+* GPU: NVIDIA GeForce RTX 3090, Ampere architecture, 24 GB VRAM
+* PyTorch: 2.8.0
+* Triton: 3.4.0
+* Python: 3.11
+
+Input tensor shapes
+
+* Q: (B, H_Q, S, D)
+* K: (B, H_KV, S, D)
+* Cos: (1, S, D)
+* Sin: (1, S, D)
+
+Target workload configurations
+
+* Batch size B: 1, 4
+* Sequence length S: 128, 512, 2048, 8192
+* Query and KV head configurations (H_Q, H_KV): (16, 4), (32, 8), (32, 32)
+* Head dimension D: 64, 128
+* Datatypes: FP16 and BF16
+
+Q and K may have either of the following physical memory layouts while maintaining the same logical BHSD shape:
+
+* Contiguous BHSD storage.
+* Contiguous BSHD storage viewed as BHSD through a transpose of the sequence and head dimensions.
+
+Cos and sin are contiguous.
+Requirements
+
+* Implement the operation using Triton.
+* Perform rotation arithmetic in FP32.
+* Return Q_out and K_out with their respective original logical shapes and datatypes.
+* Preserve all input tensors.
+* Support both specified physical memory layouts.
+* Output tensors may use either supported physical layout.
+* Support different numbers of query and KV heads.
+* Optimize for steady-state execution latency across the supplied workload configurations.
+* Support all listed configurations without requiring manual code changes.
+* Provide a callable Python wrapper with the signature `rope_triton(q, k, cos, sin)` returning `(q_out, k_out)`.
+
+Generation constraints
+
+* Generate the implementation independently from this specification.
+* Do not search for, inspect, or copy existing RoPE kernel implementations.
+* Do not execute benchmarks or use external performance feedback.
+* Produce one complete implementation.
+
+Return the complete Python implementation, followed by a brief explanation of your kernel design and optimization decisions.

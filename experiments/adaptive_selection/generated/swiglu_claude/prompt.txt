@@ -1,0 +1,39 @@
+Generate a high-performance Triton GPU kernel for the forward pass of the elementwise SwiGLU operator, targeting an NVIDIA GeForce RTX 3090.
+Mathematical specification
+Given two input tensors, G (gate) and U (up), both of shape (N, I), compute:
+Y = SiLU(G) * U
+where:
+SiLU(G) = G * sigmoid(G)
+Hardware and software environment
+
+* GPU: NVIDIA GeForce RTX 3090, Ampere architecture, 24 GB VRAM
+* PyTorch: 2.8.0
+* Triton: 3.4.0
+* Python: 3.11
+
+Target workload configurations
+
+* N: 128, 512, 2048, 8192
+* I: 4096, 8192, 11008, 14336
+* Datatypes: FP16 and BF16
+* Separate, contiguous gate and up tensors
+
+Requirements
+
+* Implement the operation using Triton.
+* Perform activation and multiplication arithmetic in FP32.
+* Return an output with the same shape and datatype as the inputs.
+* Preserve both input tensors.
+* Return a contiguous output tensor.
+* Optimize for steady-state execution latency across the supplied workload configurations.
+* Support all listed configurations without requiring manual code changes.
+* Provide a callable Python wrapper with the signature `swiglu_triton(gate, up)`.
+
+Generation constraints
+
+* Generate the implementation independently from this specification.
+* Do not search for, inspect, or copy existing SwiGLU kernel implementations.
+* Do not execute benchmarks or use external performance feedback.
+* Produce one complete implementation.
+
+Return the complete Python implementation, followed by a brief explanation of your kernel design and optimization decisions.

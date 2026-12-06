@@ -1,0 +1,8 @@
+{"workload": "large", "n": 8192, "h": 8192, "dtype": "bf16", "epsilon": 1e-06, "benchmark": "synthetic four-backend sweep", "backend": "liger", "gpu": "NVIDIA GeForce RTX 3090", "checks": {"correct": true, "max_abs_error": 0.036223411560058594, "mean_abs_error": 0.001532157650217414, "x_preserved": true, "weight_preserved": true, "output_shape": [8192, 8192], "output_dtype": "torch.bfloat16", "output_stride": [8192, 1], "output_contiguous": true}, "contract_ok": true}
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/tmp/nsys-report-9086.qdstrm'
+[1/1] [0%                          ] large_liger.nsys-repProcessing events...
+[1/1] [0%                          ] large_liger.nsys-rep[1/1] [==========49%               ] large_liger.nsys-rep[1/1] [========================98% ] large_liger.nsys-rep[1/1] [========================100%] large_liger.nsys-rep[1/1] [========================100%] large_liger.nsys-rep
+Generated:
+	/home/sameermurthy/Liger-Kernel/experiments/adaptive_selection/results/profiling/rmsnorm/nsys/large_liger.nsys-rep

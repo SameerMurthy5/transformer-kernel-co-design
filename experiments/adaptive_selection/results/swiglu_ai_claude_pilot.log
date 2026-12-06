@@ -1,0 +1,17 @@
+NVIDIA GeForce RTX 3090 | 3 workloads | 12 expected rows
+N=128, I=4096, dtype=fp16
+      eager  10.240 µs  correct=True  eligible=False  status=ok
+   inductor  7.168 µs  correct=True  eligible=True  status=ok
+      liger  7.168 µs  correct=True  eligible=True  status=ok
+  ai_claude  7.168 µs  correct=True  eligible=True  status=ok
+N=2048, I=11008, dtype=bf16
+      eager  272.384 µs  correct=True  eligible=False  status=ok
+   inductor  162.816 µs  correct=True  eligible=True  status=ok
+      liger  161.792 µs  correct=True  eligible=True  status=ok
+  ai_claude  161.984 µs  correct=True  eligible=True  status=ok
+N=8192, I=14336, dtype=bf16
+      eager  1393.664 µs  correct=True  eligible=False  status=ok
+   inductor  827.392 µs  correct=True  eligible=True  status=ok
+      liger  832.512 µs  correct=True  eligible=True  status=ok
+  ai_claude  830.464 µs  correct=True  eligible=True  status=ok
+Results saved to /home/sameermurthy/Liger-Kernel/experiments/adaptive_selection/results/swiglu_ai_claude_pilot.csv

@@ -1,0 +1,5 @@
+==PROF== Connected to process 133035 (/home/sameermurthy/miniconda3/envs/liger-project/bin/python3.11)
+{"workload": "medium", "n": 2048, "width": 11008, "dtype": "bf16", "backend": "ai_claude", "gpu": "NVIDIA GeForce RTX 3090", "checks": {"output_shape": [2048, 11008], "output_dtype": "torch.bfloat16", "output_stride": [11008, 1], "output_contiguous": true, "aliases_gate": false, "aliases_up": false, "gate_mutated": false, "up_mutated": false, "correct": true, "max_abs_error": 0.03117084503173828, "mean_abs_error": 0.0004486752732191235}, "contract_ok": true}
+==PROF== Profiling "_swiglu_fwd_kernel" - 0: 0%....50%....100% - 15 passes
+==PROF== Disconnected from process 133035
+==PROF== Report: /home/sameermurthy/Liger-Kernel/experiments/adaptive_selection/results/profiling/swiglu/ncu/medium_ai_claude.ncu-rep

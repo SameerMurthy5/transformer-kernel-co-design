@@ -1,0 +1,5 @@
+==PROF== Connected to process 126480 (/home/sameermurthy/miniconda3/envs/liger-project/bin/python3.11)
+{"workload": "head", "n": 32, "h": 128, "dtype": "fp16", "epsilon": 1e-06, "benchmark": "Qwen3 trace rmsnorm-060", "backend": "ai_claude", "gpu": "NVIDIA GeForce RTX 3090", "checks": {"correct": true, "max_abs_error": 0.0017743110656738281, "mean_abs_error": 0.0001418204337824136, "x_preserved": true, "weight_preserved": true, "output_shape": [32, 128], "output_dtype": "torch.float16", "output_stride": [128, 1], "output_contiguous": true}, "contract_ok": true}
+==PROF== Profiling "_rmsnorm_fwd_fused" - 0: 0%....50%....100% - 15 passes
+==PROF== Disconnected from process 126480
+==PROF== Report: /home/sameermurthy/Liger-Kernel/experiments/adaptive_selection/results/profiling/rmsnorm/ncu/head_ai_claude.ncu-rep

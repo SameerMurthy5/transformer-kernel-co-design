@@ -1,0 +1,161 @@
+N=128, H=1024, dtype=bf16
+  eager: 23.504 µs, eligible=False, status=ok
+  inductor: 4.800 µs, eligible=True, status=ok
+  liger: 5.120 µs, eligible=True, status=ok
+  ai_claude: 4.368 µs, eligible=True, status=ok
+N=128, H=1024, dtype=fp16
+  eager: 23.552 µs, eligible=False, status=ok
+  inductor: 4.096 µs, eligible=True, status=ok
+  liger: 4.096 µs, eligible=True, status=ok
+  ai_claude: 4.128 µs, eligible=True, status=ok
+N=128, H=2048, dtype=bf16
+  eager: 26.624 µs, eligible=False, status=ok
+  inductor: 5.120 µs, eligible=True, status=ok
+  liger: 5.120 µs, eligible=True, status=ok
+  ai_claude: 5.120 µs, eligible=True, status=ok
+N=128, H=2048, dtype=fp16
+  eager: 26.624 µs, eligible=False, status=ok
+  inductor: 5.120 µs, eligible=True, status=ok
+  liger: 5.120 µs, eligible=True, status=ok
+  ai_claude: 5.120 µs, eligible=True, status=ok
+N=128, H=4096, dtype=bf16
+  eager: 34.816 µs, eligible=False, status=ok
+  inductor: 6.144 µs, eligible=True, status=ok
+  liger: 6.144 µs, eligible=True, status=ok
+  ai_claude: 6.144 µs, eligible=True, status=ok
+N=128, H=4096, dtype=fp16
+  eager: 34.816 µs, eligible=False, status=ok
+  inductor: 6.144 µs, eligible=True, status=ok
+  liger: 6.144 µs, eligible=True, status=ok
+  ai_claude: 6.144 µs, eligible=True, status=ok
+N=128, H=8192, dtype=bf16
+  eager: 49.088 µs, eligible=False, status=ok
+  inductor: 8.192 µs, eligible=True, status=ok
+  liger: 8.192 µs, eligible=True, status=ok
+  ai_claude: 8.192 µs, eligible=True, status=ok
+N=128, H=8192, dtype=fp16
+  eager: 49.152 µs, eligible=False, status=ok
+  inductor: 8.192 µs, eligible=True, status=ok
+  liger: 8.192 µs, eligible=True, status=ok
+  ai_claude: 8.192 µs, eligible=True, status=ok
+N=512, H=1024, dtype=bf16
+  eager: 30.720 µs, eligible=False, status=ok
+  inductor: 6.656 µs, eligible=True, status=ok
+  liger: 6.144 µs, eligible=True, status=ok
+  ai_claude: 6.144 µs, eligible=True, status=ok
+N=512, H=1024, dtype=fp16
+  eager: 30.720 µs, eligible=False, status=ok
+  inductor: 6.480 µs, eligible=True, status=ok
+  liger: 6.144 µs, eligible=True, status=ok
+  ai_claude: 6.144 µs, eligible=True, status=ok
+N=512, H=2048, dtype=bf16
+  eager: 50.176 µs, eligible=False, status=ok
+  inductor: 9.088 µs, eligible=True, status=ok
+  liger: 9.216 µs, eligible=True, status=ok
+  ai_claude: 8.528 µs, eligible=True, status=ok
+N=512, H=2048, dtype=fp16
+  eager: 50.176 µs, eligible=False, status=ok
+  inductor: 8.192 µs, eligible=True, status=ok
+  liger: 9.216 µs, eligible=True, status=ok
+  ai_claude: 9.216 µs, eligible=True, status=ok
+N=512, H=4096, dtype=bf16
+  eager: 109.568 µs, eligible=False, status=ok
+  inductor: 12.288 µs, eligible=True, status=ok
+  liger: 13.312 µs, eligible=True, status=ok
+  ai_claude: 13.232 µs, eligible=True, status=ok
+N=512, H=4096, dtype=fp16
+  eager: 109.568 µs, eligible=False, status=ok
+  inductor: 12.288 µs, eligible=True, status=ok
+  liger: 13.312 µs, eligible=True, status=ok
+  ai_claude: 12.512 µs, eligible=True, status=ok
+N=512, H=8192, dtype=bf16
+  eager: 201.728 µs, eligible=False, status=ok
+  inductor: 24.576 µs, eligible=True, status=ok
+  liger: 22.816 µs, eligible=True, status=ok
+  ai_claude: 22.528 µs, eligible=True, status=ok
+N=512, H=8192, dtype=fp16
+  eager: 201.728 µs, eligible=False, status=ok
+  inductor: 23.552 µs, eligible=True, status=ok
+  liger: 22.528 µs, eligible=True, status=ok
+  ai_claude: 22.528 µs, eligible=True, status=ok
+N=2048, H=1024, dtype=bf16
+  eager: 104.448 µs, eligible=False, status=ok
+  inductor: 13.312 µs, eligible=True, status=ok
+  liger: 13.312 µs, eligible=True, status=ok
+  ai_claude: 13.312 µs, eligible=True, status=ok
+N=2048, H=1024, dtype=fp16
+  eager: 104.448 µs, eligible=False, status=ok
+  inductor: 13.312 µs, eligible=True, status=ok
+  liger: 13.312 µs, eligible=True, status=ok
+  ai_claude: 13.312 µs, eligible=True, status=ok
+N=2048, H=2048, dtype=bf16
+  eager: 198.656 µs, eligible=False, status=ok
+  inductor: 23.552 µs, eligible=True, status=ok
+  liger: 23.552 µs, eligible=True, status=ok
+  ai_claude: 23.552 µs, eligible=True, status=ok
+N=2048, H=2048, dtype=fp16
+  eager: 198.656 µs, eligible=False, status=ok
+  inductor: 23.552 µs, eligible=True, status=ok
+  liger: 23.552 µs, eligible=True, status=ok
+  ai_claude: 23.552 µs, eligible=True, status=ok
+N=2048, H=4096, dtype=bf16
+  eager: 378.880 µs, eligible=False, status=ok
+  inductor: 44.176 µs, eligible=True, status=ok
+  liger: 43.008 µs, eligible=True, status=ok
+  ai_claude: 43.008 µs, eligible=True, status=ok
+N=2048, H=4096, dtype=fp16
+  eager: 378.880 µs, eligible=False, status=ok
+  inductor: 44.704 µs, eligible=True, status=ok
+  liger: 43.008 µs, eligible=True, status=ok
+  ai_claude: 43.008 µs, eligible=True, status=ok
+N=2048, H=8192, dtype=bf16
+  eager: 736.256 µs, eligible=False, status=ok
+  inductor: 88.064 µs, eligible=True, status=ok
+  liger: 82.944 µs, eligible=True, status=ok
+  ai_claude: 82.944 µs, eligible=True, status=ok
+N=2048, H=8192, dtype=fp16
+  eager: 736.256 µs, eligible=False, status=ok
+  inductor: 88.064 µs, eligible=True, status=ok
+  liger: 82.944 µs, eligible=True, status=ok
+  ai_claude: 82.944 µs, eligible=True, status=ok
+N=8192, H=1024, dtype=bf16
+  eager: 379.904 µs, eligible=False, status=ok
+  inductor: 44.032 µs, eligible=True, status=ok
+  liger: 43.008 µs, eligible=True, status=ok
+  ai_claude: 43.008 µs, eligible=True, status=ok
+N=8192, H=1024, dtype=fp16
+  eager: 379.904 µs, eligible=False, status=ok
+  inductor: 44.032 µs, eligible=True, status=ok
+  liger: 43.008 µs, eligible=True, status=ok
+  ai_claude: 43.008 µs, eligible=True, status=ok
+N=8192, H=2048, dtype=bf16
+  eager: 737.968 µs, eligible=False, status=ok
+  inductor: 87.040 µs, eligible=True, status=ok
+  liger: 83.968 µs, eligible=True, status=ok
+  ai_claude: 83.712 µs, eligible=True, status=ok
+N=8192, H=2048, dtype=fp16
+  eager: 738.304 µs, eligible=False, status=ok
+  inductor: 87.040 µs, eligible=True, status=ok
+  liger: 82.944 µs, eligible=True, status=ok
+  ai_claude: 83.968 µs, eligible=True, status=ok
+N=8192, H=4096, dtype=bf16
+  eager: 1455.104 µs, eligible=False, status=ok
+  inductor: 170.848 µs, eligible=True, status=ok
+  liger: 161.792 µs, eligible=True, status=ok
+  ai_claude: 162.816 µs, eligible=True, status=ok
+N=8192, H=4096, dtype=fp16
+  eager: 1455.104 µs, eligible=False, status=ok
+  inductor: 170.624 µs, eligible=True, status=ok
+  liger: 161.120 µs, eligible=True, status=ok
+  ai_claude: 162.816 µs, eligible=True, status=ok
+N=8192, H=8192, dtype=bf16
+  eager: 2873.344 µs, eligible=False, status=ok
+  inductor: 343.040 µs, eligible=True, status=ok
+  liger: 321.264 µs, eligible=True, status=ok
+  ai_claude: 321.536 µs, eligible=True, status=ok
+N=8192, H=8192, dtype=fp16
+  eager: 2873.344 µs, eligible=False, status=ok
+  inductor: 343.040 µs, eligible=True, status=ok
+  liger: 320.768 µs, eligible=True, status=ok
+  ai_claude: 321.536 µs, eligible=True, status=ok
+Results saved to /home/sameermurthy/Liger-Kernel/experiments/adaptive_selection/results/rmsnorm_ai_claude.csv

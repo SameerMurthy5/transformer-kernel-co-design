@@ -1,0 +1,594 @@
+--------- -------------------------------------------------------------------------------
+Line No   Source                                                                         
+--------- -------------------------------------------------------------------------------
+1                                                                                        
+2                                                                                        
+3                                                                                        
+4                                                                                        
+5         .version 8.7                                                                   
+6         .target sm_86                                                                  
+7         .address_size 64                                                               
+8                                                                                        
+9                                                                                        
+10                                                                                       
+11        .visible .entry triton_poi_fused_add_cat_mul_0(                                
+12        .param .u64 .ptr .global .align 1 triton_poi_fused_add_cat_mul_0_param_0,      
+13        .param .u64 .ptr .global .align 1 triton_poi_fused_add_cat_mul_0_param_1,      
+14        .param .u64 .ptr .global .align 1 triton_poi_fused_add_cat_mul_0_param_2,      
+15        .param .u64 .ptr .global .align 1 triton_poi_fused_add_cat_mul_0_param_3,      
+16        .param .u32 triton_poi_fused_add_cat_mul_0_param_4,                            
+17        .param .u64 .ptr .global .align 1 triton_poi_fused_add_cat_mul_0_param_5       
+18        )                                                                              
+19        .reqntid 256                                                                   
+20        {                                                                              
+21        .reg .pred 	%p<3>;                                                             
+22        .reg .b16 	%rs<11>;                                                            
+23        .reg .b32 	%r<45>;                                                             
+24        .reg .b64 	%rd<23>;                                                            
+25                                                                                       
+26        $L__func_begin0:                                                               
+27                                                                                       
+28                                                                                       
+29                                                                                       
+30        ld.param.b64 	%rd15, [triton_poi_fused_add_cat_mul_0_param_0];                 
+31        ld.param.b64 	%rd16, [triton_poi_fused_add_cat_mul_0_param_1];                 
+32        $L__tmp0:                                                                      
+33                                                                                       
+34        mov.u32 	%r9, %ctaid.x;                                                        
+35                                                                                       
+36        shl.b32 	%r10, %r9, 9;                                                         
+37        ld.param.b64 	%rd17, [triton_poi_fused_add_cat_mul_0_param_2];                 
+38        ld.param.b64 	%rd18, [triton_poi_fused_add_cat_mul_0_param_3];                 
+39                                                                                       
+40        mov.u32 	%r11, %tid.x;                                                         
+41        shl.b32 	%r12, %r11, 1;                                                        
+42        and.b32 	%r13, %r12, 510;                                                      
+43                                                                                       
+44        or.b32 	%r14, %r13, %r10;                                                      
+45                                                                                       
+46        bfe.s32 	%r15, %r9, 22, 1;                                                     
+47        shr.u32 	%r16, %r15, 14;                                                       
+48        add.s32 	%r17, %r14, %r16;                                                     
+49        and.b32 	%r18, %r17, -262144;                                                  
+50        sub.s32 	%r19, %r14, %r18;                                                     
+51                                                                                       
+52        shr.u32 	%r20, %r15, 25;                                                       
+53        add.s32 	%r21, %r14, %r20;                                                     
+54                                                                                       
+55        and.b32 	%r22, %r21, -128;                                                     
+56        sub.s32 	%r23, %r14, %r22;                                                     
+57                                                                                       
+58        mul.wide.s32 	%rd19, %r14, 2;                                                  
+59        add.s64 	%rd1, %rd15, %rd19;                                                   
+60                                                                                       
+61                                                                                       
+62        mov.u32 %r1, 0x0;                                                              
+63        ld.global.b32 { %r1 }, [ %rd1 + 0 ];                                           
+64                                                                                       
+65                                                                                       
+66        mul.wide.s32 	%rd20, %r19, 2;                                                  
+67        add.s64 	%rd3, %rd16, %rd20;                                                   
+68                                                                                       
+69                                                                                       
+70        mov.u64 %rd4, 0x0;                                                             
+71        createpolicy.fractional.L2::evict_last.b64 %rd4, 1.0;                          
+72                                                                                       
+73                                                                                       
+74        mov.u32 %r2, 0x0;                                                              
+75        ld.global.L1::evict_last.L2::cache_hint.b32 { %r2 }, [ %rd3 + 0 ], %rd4;       
+76                                                                                       
+77                                                                                       
+78        add.s64 	%rd6, %rd17, %rd20;                                                   
+79                                                                                       
+80                                                                                       
+81        mov.u64 %rd7, 0x0;                                                             
+82        createpolicy.fractional.L2::evict_last.b64 %rd7, 1.0;                          
+83                                                                                       
+84                                                                                       
+85        mov.u32 %r3, 0x0;                                                              
+86        ld.global.L1::evict_last.L2::cache_hint.b32 { %r3 }, [ %rd6 + 0 ], %rd7;       
+87                                                                                       
+88                                                                                       
+89        setp.lt.s32 	%p1, %r23, 64;                                                    
+90                                                                                       
+91        add.s32 	%r24, %r14, 64;                                                       
+92                                                                                       
+93        mul.wide.s32 	%rd21, %r24, 2;                                                  
+94        add.s64 	%rd9, %rd15, %rd21;                                                   
+95                                                                                       
+96                                                                                       
+97        mov.u64 %rd10, 0x0;                                                            
+98        createpolicy.fractional.L2::evict_last.b64 %rd10, 1.0;                         
+99                                                                                       
+100       mov.b32 	%r5, 0;                                                               
+101                                                                                      
+102       mov.u32 %r4, %r5;                                                              
+103       @%p1 ld.global.L1::evict_last.L2::cache_hint.b32 { %r4 }, [ %rd9 + 0 ], %rd10; 
+104                                                                                      
+105                                                                                      
+106       setp.gt.s32 	%p2, %r23, 63;                                                    
+107                                                                                      
+108       add.s32 	%r25, %r14, -64;                                                      
+109                                                                                      
+110       mul.wide.s32 	%rd22, %r25, 2;                                                  
+111       add.s64 	%rd12, %rd15, %rd22;                                                  
+112                                                                                      
+113                                                                                      
+114       mov.u64 %rd13, 0x0;                                                            
+115       createpolicy.fractional.L2::evict_last.b64 %rd13, 1.0;                         
+116                                                                                      
+117                                                                                      
+118       mov.u32 %r6, %r5;                                                              
+119       @%p2 ld.global.L1::evict_last.L2::cache_hint.b32 { %r6 }, [ %rd12 + 0 ], %rd13;
+120                                                                                      
+121                                                                                      
+122       add.s64 	%rd14, %rd18, %rd19;                                                  
+123                                                                                      
+124       mov.b32 	{%rs1, %rs2}, %r1;                                                    
+125       cvt.f32.bf16 	%r26, %rs2;                                                      
+126       cvt.f32.bf16 	%r27, %rs1;                                                      
+127                                                                                      
+128       mov.b32 	{%rs3, %rs4}, %r2;                                                    
+129       cvt.f32.bf16 	%r28, %rs4;                                                      
+130       cvt.f32.bf16 	%r29, %rs3;                                                      
+131                                                                                      
+132       mov.b32 	{%rs5, %rs6}, %r3;                                                    
+133       cvt.f32.bf16 	%r30, %rs5;                                                      
+134       cvt.f32.bf16 	%r31, %rs6;                                                      
+135                                                                                      
+136       mov.b32 	{%rs7, %rs8}, %r4;                                                    
+137       cvt.f32.bf16 	%r32, %rs7;                                                      
+138       cvt.f32.bf16 	%r33, %rs8;                                                      
+139       mov.b32 	%r34, 0f00000000;                                                     
+140                                                                                      
+141       sub.f32 	%r35, %r34, %r33;                                                     
+142       sub.f32 	%r36, %r34, %r32;                                                     
+143                                                                                      
+144       mov.b32 	{%rs9, %rs10}, %r6;                                                   
+145       cvt.f32.bf16 	%r37, %rs10;                                                     
+146       cvt.f32.bf16 	%r38, %rs9;                                                      
+147                                                                                      
+148       selp.f32 	%r39, %r36, %r38, %p1;                                               
+149       selp.f32 	%r40, %r35, %r37, %p1;                                               
+150                                                                                      
+151       mul.f32 	%r41, %r40, %r31;                                                     
+152       mul.f32 	%r42, %r39, %r30;                                                     
+153                                                                                      
+154       fma.rn.f32 	%r43, %r27, %r29, %r42;                                            
+155       fma.rn.f32 	%r44, %r26, %r28, %r41;                                            
+156                                                                                      
+157       cvt.rn.bf16x2.f32 	%r8, %r44, %r43;                                            
+158                                                                                      
+159       st.global.b32 [ %rd14 + 0 ], { %r8 };                                          
+160                                                                                      
+161                                                                                      
+162       ret;                                                                           
+163       $L__tmp1:                                                                      
+164       $L__func_end0:                                                                 
+165                                                                                      
+166       }                                                                              
+167                                                                                      
+168       .section	.debug_abbrev                                                         
+169       {                                                                              
+170                                                                                      
+171                                                                                      
+172                                                                                      
+173                                                                                      
+174                                                                                      
+175                                                                                      
+176                                                                                      
+177                                                                                      
+178                                                                                      
+179                                                                                      
+180                                                                                      
+181                                                                                      
+182                                                                                      
+183                                                                                      
+184                                                                                      
+185                                                                                      
+186       }                                                                              
+187       .section	.debug_info                                                           
+188       {                                                                              
+189                                                                                      
+190                                                                                      
+191                                                                                      
+192                                                                                      
+193                                                                                      
+194                                                                                      
+195                                                                                      
+196                                                                                      
+197                                                                                      
+198                                                                                      
+199                                                                                      
+200                                                                                      
+201                                                                                      
+202                                                                                      
+203                                                                                      
+204                                                                                      
+205                                                                                      
+206                                                                                      
+207                                                                                      
+208                                                                                      
+209                                                                                      
+210                                                                                      
+211                                                                                      
+212                                                                                      
+213                                                                                      
+214                                                                                      
+215                                                                                      
+216                                                                                      
+217                                                                                      
+218                                                                                      
+219                                                                                      
+220                                                                                      
+221                                                                                      
+222                                                                                      
+223                                                                                      
+224                                                                                      
+225                                                                                      
+226                                                                                      
+227                                                                                      
+228                                                                                      
+229                                                                                      
+230                                                                                      
+231                                                                                      
+232                                                                                      
+233                                                                                      
+234                                                                                      
+235                                                                                      
+236                                                                                      
+237                                                                                      
+238                                                                                      
+239                                                                                      
+240                                                                                      
+241                                                                                      
+242                                                                                      
+243                                                                                      
+244                                                                                      
+245                                                                                      
+246                                                                                      
+247                                                                                      
+248                                                                                      
+249                                                                                      
+250                                                                                      
+251                                                                                      
+252                                                                                      
+253                                                                                      
+254                                                                                      
+255                                                                                      
+256                                                                                      
+257                                                                                      
+258                                                                                      
+259                                                                                      
+260                                                                                      
+261                                                                                      
+262                                                                                      
+263                                                                                      
+264                                                                                      
+265                                                                                      
+266                                                                                      
+267                                                                                      
+268                                                                                      
+269                                                                                      
+270                                                                                      
+271                                                                                      
+272                                                                                      
+273                                                                                      
+274                                                                                      
+275                                                                                      
+276                                                                                      
+277                                                                                      
+278                                                                                      
+279                                                                                      
+280                                                                                      
+281                                                                                      
+282                                                                                      
+283                                                                                      
+284                                                                                      
+285                                                                                      
+286                                                                                      
+287                                                                                      
+288                                                                                      
+289                                                                                      
+290                                                                                      
+291                                                                                      
+292                                                                                      
+293       }                                                                              
+294       .section	.debug_macinfo	{	}                                                    
+--------- -------------------------------------------------------------------------------
+Line No   Source                                                                         
+--------- -------------------------------------------------------------------------------
+1                                                                                        
+2                                                                                        
+3                                                                                        
+4                                                                                        
+5         .version 8.7                                                                   
+6         .target sm_86                                                                  
+7         .address_size 64                                                               
+8                                                                                        
+9                                                                                        
+10                                                                                       
+11        .visible .entry triton_poi_fused_add_cat_mul_1(                                
+12        .param .u64 .ptr .global .align 1 triton_poi_fused_add_cat_mul_1_param_0,      
+13        .param .u64 .ptr .global .align 1 triton_poi_fused_add_cat_mul_1_param_1,      
+14        .param .u64 .ptr .global .align 1 triton_poi_fused_add_cat_mul_1_param_2,      
+15        .param .u64 .ptr .global .align 1 triton_poi_fused_add_cat_mul_1_param_3,      
+16        .param .u32 triton_poi_fused_add_cat_mul_1_param_4,                            
+17        .param .u64 .ptr .global .align 1 triton_poi_fused_add_cat_mul_1_param_5       
+18        )                                                                              
+19        .reqntid 256                                                                   
+20        {                                                                              
+21        .reg .pred 	%p<3>;                                                             
+22        .reg .b16 	%rs<11>;                                                            
+23        .reg .b32 	%r<45>;                                                             
+24        .reg .b64 	%rd<23>;                                                            
+25                                                                                       
+26        $L__func_begin0:                                                               
+27                                                                                       
+28                                                                                       
+29                                                                                       
+30        ld.param.b64 	%rd15, [triton_poi_fused_add_cat_mul_1_param_0];                 
+31        ld.param.b64 	%rd16, [triton_poi_fused_add_cat_mul_1_param_1];                 
+32        $L__tmp0:                                                                      
+33                                                                                       
+34        mov.u32 	%r9, %ctaid.x;                                                        
+35                                                                                       
+36        shl.b32 	%r10, %r9, 9;                                                         
+37        ld.param.b64 	%rd17, [triton_poi_fused_add_cat_mul_1_param_2];                 
+38        ld.param.b64 	%rd18, [triton_poi_fused_add_cat_mul_1_param_3];                 
+39                                                                                       
+40        mov.u32 	%r11, %tid.x;                                                         
+41        shl.b32 	%r12, %r11, 1;                                                        
+42        and.b32 	%r13, %r12, 510;                                                      
+43                                                                                       
+44        or.b32 	%r14, %r13, %r10;                                                      
+45                                                                                       
+46        bfe.s32 	%r15, %r9, 22, 1;                                                     
+47        shr.u32 	%r16, %r15, 14;                                                       
+48        add.s32 	%r17, %r14, %r16;                                                     
+49        and.b32 	%r18, %r17, -262144;                                                  
+50        sub.s32 	%r19, %r14, %r18;                                                     
+51                                                                                       
+52        shr.u32 	%r20, %r15, 25;                                                       
+53        add.s32 	%r21, %r14, %r20;                                                     
+54                                                                                       
+55        and.b32 	%r22, %r21, -128;                                                     
+56        sub.s32 	%r23, %r14, %r22;                                                     
+57                                                                                       
+58        mul.wide.s32 	%rd19, %r14, 2;                                                  
+59        add.s64 	%rd1, %rd15, %rd19;                                                   
+60                                                                                       
+61                                                                                       
+62        mov.u32 %r1, 0x0;                                                              
+63        ld.global.b32 { %r1 }, [ %rd1 + 0 ];                                           
+64                                                                                       
+65                                                                                       
+66        mul.wide.s32 	%rd20, %r19, 2;                                                  
+67        add.s64 	%rd3, %rd16, %rd20;                                                   
+68                                                                                       
+69                                                                                       
+70        mov.u64 %rd4, 0x0;                                                             
+71        createpolicy.fractional.L2::evict_last.b64 %rd4, 1.0;                          
+72                                                                                       
+73                                                                                       
+74        mov.u32 %r2, 0x0;                                                              
+75        ld.global.L1::evict_last.L2::cache_hint.b32 { %r2 }, [ %rd3 + 0 ], %rd4;       
+76                                                                                       
+77                                                                                       
+78        add.s64 	%rd6, %rd17, %rd20;                                                   
+79                                                                                       
+80                                                                                       
+81        mov.u64 %rd7, 0x0;                                                             
+82        createpolicy.fractional.L2::evict_last.b64 %rd7, 1.0;                          
+83                                                                                       
+84                                                                                       
+85        mov.u32 %r3, 0x0;                                                              
+86        ld.global.L1::evict_last.L2::cache_hint.b32 { %r3 }, [ %rd6 + 0 ], %rd7;       
+87                                                                                       
+88                                                                                       
+89        setp.lt.s32 	%p1, %r23, 64;                                                    
+90                                                                                       
+91        add.s32 	%r24, %r14, 64;                                                       
+92                                                                                       
+93        mul.wide.s32 	%rd21, %r24, 2;                                                  
+94        add.s64 	%rd9, %rd15, %rd21;                                                   
+95                                                                                       
+96                                                                                       
+97        mov.u64 %rd10, 0x0;                                                            
+98        createpolicy.fractional.L2::evict_last.b64 %rd10, 1.0;                         
+99                                                                                       
+100       mov.b32 	%r5, 0;                                                               
+101                                                                                      
+102       mov.u32 %r4, %r5;                                                              
+103       @%p1 ld.global.L1::evict_last.L2::cache_hint.b32 { %r4 }, [ %rd9 + 0 ], %rd10; 
+104                                                                                      
+105                                                                                      
+106       setp.gt.s32 	%p2, %r23, 63;                                                    
+107                                                                                      
+108       add.s32 	%r25, %r14, -64;                                                      
+109                                                                                      
+110       mul.wide.s32 	%rd22, %r25, 2;                                                  
+111       add.s64 	%rd12, %rd15, %rd22;                                                  
+112                                                                                      
+113                                                                                      
+114       mov.u64 %rd13, 0x0;                                                            
+115       createpolicy.fractional.L2::evict_last.b64 %rd13, 1.0;                         
+116                                                                                      
+117                                                                                      
+118       mov.u32 %r6, %r5;                                                              
+119       @%p2 ld.global.L1::evict_last.L2::cache_hint.b32 { %r6 }, [ %rd12 + 0 ], %rd13;
+120                                                                                      
+121                                                                                      
+122       add.s64 	%rd14, %rd18, %rd19;                                                  
+123                                                                                      
+124       mov.b32 	{%rs1, %rs2}, %r1;                                                    
+125       cvt.f32.bf16 	%r26, %rs2;                                                      
+126       cvt.f32.bf16 	%r27, %rs1;                                                      
+127                                                                                      
+128       mov.b32 	{%rs3, %rs4}, %r2;                                                    
+129       cvt.f32.bf16 	%r28, %rs4;                                                      
+130       cvt.f32.bf16 	%r29, %rs3;                                                      
+131                                                                                      
+132       mov.b32 	{%rs5, %rs6}, %r3;                                                    
+133       cvt.f32.bf16 	%r30, %rs5;                                                      
+134       cvt.f32.bf16 	%r31, %rs6;                                                      
+135                                                                                      
+136       mov.b32 	{%rs7, %rs8}, %r4;                                                    
+137       cvt.f32.bf16 	%r32, %rs7;                                                      
+138       cvt.f32.bf16 	%r33, %rs8;                                                      
+139       mov.b32 	%r34, 0f00000000;                                                     
+140                                                                                      
+141       sub.f32 	%r35, %r34, %r33;                                                     
+142       sub.f32 	%r36, %r34, %r32;                                                     
+143                                                                                      
+144       mov.b32 	{%rs9, %rs10}, %r6;                                                   
+145       cvt.f32.bf16 	%r37, %rs10;                                                     
+146       cvt.f32.bf16 	%r38, %rs9;                                                      
+147                                                                                      
+148       selp.f32 	%r39, %r36, %r38, %p1;                                               
+149       selp.f32 	%r40, %r35, %r37, %p1;                                               
+150                                                                                      
+151       mul.f32 	%r41, %r40, %r31;                                                     
+152       mul.f32 	%r42, %r39, %r30;                                                     
+153                                                                                      
+154       fma.rn.f32 	%r43, %r27, %r29, %r42;                                            
+155       fma.rn.f32 	%r44, %r26, %r28, %r41;                                            
+156                                                                                      
+157       cvt.rn.bf16x2.f32 	%r8, %r44, %r43;                                            
+158                                                                                      
+159       st.global.b32 [ %rd14 + 0 ], { %r8 };                                          
+160                                                                                      
+161                                                                                      
+162       ret;                                                                           
+163       $L__tmp1:                                                                      
+164       $L__func_end0:                                                                 
+165                                                                                      
+166       }                                                                              
+167                                                                                      
+168       .section	.debug_abbrev                                                         
+169       {                                                                              
+170                                                                                      
+171                                                                                      
+172                                                                                      
+173                                                                                      
+174                                                                                      
+175                                                                                      
+176                                                                                      
+177                                                                                      
+178                                                                                      
+179                                                                                      
+180                                                                                      
+181                                                                                      
+182                                                                                      
+183                                                                                      
+184                                                                                      
+185                                                                                      
+186       }                                                                              
+187       .section	.debug_info                                                           
+188       {                                                                              
+189                                                                                      
+190                                                                                      
+191                                                                                      
+192                                                                                      
+193                                                                                      
+194                                                                                      
+195                                                                                      
+196                                                                                      
+197                                                                                      
+198                                                                                      
+199                                                                                      
+200                                                                                      
+201                                                                                      
+202                                                                                      
+203                                                                                      
+204                                                                                      
+205                                                                                      
+206                                                                                      
+207                                                                                      
+208                                                                                      
+209                                                                                      
+210                                                                                      
+211                                                                                      
+212                                                                                      
+213                                                                                      
+214                                                                                      
+215                                                                                      
+216                                                                                      
+217                                                                                      
+218                                                                                      
+219                                                                                      
+220                                                                                      
+221                                                                                      
+222                                                                                      
+223                                                                                      
+224                                                                                      
+225                                                                                      
+226                                                                                      
+227                                                                                      
+228                                                                                      
+229                                                                                      
+230                                                                                      
+231                                                                                      
+232                                                                                      
+233                                                                                      
+234                                                                                      
+235                                                                                      
+236                                                                                      
+237                                                                                      
+238                                                                                      
+239                                                                                      
+240                                                                                      
+241                                                                                      
+242                                                                                      
+243                                                                                      
+244                                                                                      
+245                                                                                      
+246                                                                                      
+247                                                                                      
+248                                                                                      
+249                                                                                      
+250                                                                                      
+251                                                                                      
+252                                                                                      
+253                                                                                      
+254                                                                                      
+255                                                                                      
+256                                                                                      
+257                                                                                      
+258                                                                                      
+259                                                                                      
+260                                                                                      
+261                                                                                      
+262                                                                                      
+263                                                                                      
+264                                                                                      
+265                                                                                      
+266                                                                                      
+267                                                                                      
+268                                                                                      
+269                                                                                      
+270                                                                                      
+271                                                                                      
+272                                                                                      
+273                                                                                      
+274                                                                                      
+275                                                                                      
+276                                                                                      
+277                                                                                      
+278                                                                                      
+279                                                                                      
+280                                                                                      
+281                                                                                      
+282                                                                                      
+283                                                                                      
+284                                                                                      
+285                                                                                      
+286                                                                                      
+287                                                                                      
+288                                                                                      
+289                                                                                      
+290                                                                                      
+291                                                                                      
+292                                                                                      
+293       }                                                                              
+294       .section	.debug_macinfo	{	}                                                    

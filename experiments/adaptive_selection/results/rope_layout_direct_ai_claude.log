@@ -1,0 +1,3752 @@
+GPU: NVIDIA GeForce RTX 3090
+Timer: direct
+Pilot mode: False
+Shape configurations: 96
+Layout workloads: 192
+Expected CSV rows: 864
+
+[1/96] B=1, S=128, H_Q=16, H_KV=4, D=64, dtype=bf16
+
+  Layout: bshd
+  Q strides: (131072, 64, 1024, 1)
+  K strides: (32768, 64, 256, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  32.768 us
+    inductor                6.144 us
+    liger                   4.096 us
+    liger_preserve          9.184 us
+    ai_claude               5.120 us
+
+  Layout: bhsd
+  Q strides: (131072, 8192, 64, 1)
+  K strides: (32768, 8192, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  30.720 us
+    inductor                6.144 us
+    liger                  11.264 us
+    ai_claude               4.896 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.252 GiB
+  Peak reserved memory:  0.275 GiB
+
+[2/96] B=1, S=128, H_Q=16, H_KV=4, D=64, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (131072, 8192, 64, 1)
+  K strides: (32768, 8192, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  31.488 us
+    inductor                6.192 us
+    liger                  11.264 us
+    ai_claude               5.072 us
+
+  Layout: bshd
+  Q strides: (131072, 64, 1024, 1)
+  K strides: (32768, 64, 256, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  33.792 us
+    inductor                6.432 us
+    liger                   4.096 us
+    liger_preserve          8.192 us
+    ai_claude               5.120 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.252 GiB
+  Peak reserved memory:  0.275 GiB
+
+[3/96] B=1, S=128, H_Q=16, H_KV=4, D=128, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (262144, 16384, 128, 1)
+  K strides: (65536, 16384, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  33.792 us
+    inductor                7.168 us
+    liger                  12.112 us
+    ai_claude               5.120 us
+
+  Layout: bshd
+  Q strides: (262144, 128, 2048, 1)
+  K strides: (65536, 128, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  35.840 us
+    inductor                7.168 us
+    liger                   5.120 us
+    liger_preserve          9.216 us
+    ai_claude               5.120 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.253 GiB
+  Peak reserved memory:  0.281 GiB
+
+[4/96] B=1, S=128, H_Q=16, H_KV=4, D=128, dtype=fp16
+
+  Layout: bshd
+  Q strides: (262144, 128, 2048, 1)
+  K strides: (65536, 128, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  35.840 us
+    inductor                7.168 us
+    liger                   5.120 us
+    liger_preserve          9.216 us
+    ai_claude               5.120 us
+
+  Layout: bhsd
+  Q strides: (262144, 16384, 128, 1)
+  K strides: (65536, 16384, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  33.792 us
+    inductor                7.168 us
+    liger                  12.288 us
+    ai_claude               5.120 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.253 GiB
+  Peak reserved memory:  0.281 GiB
+
+[5/96] B=1, S=128, H_Q=32, H_KV=8, D=64, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (262144, 8192, 64, 1)
+  K strides: (65536, 8192, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  33.792 us
+    inductor                7.168 us
+    liger                  12.192 us
+    ai_claude               6.080 us
+
+  Layout: bshd
+  Q strides: (262144, 64, 2048, 1)
+  K strides: (65536, 64, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  36.000 us
+    inductor                7.168 us
+    liger                   5.120 us
+    liger_preserve          9.920 us
+    ai_claude               6.048 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.253 GiB
+  Peak reserved memory:  0.281 GiB
+
+[6/96] B=1, S=128, H_Q=32, H_KV=8, D=64, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (262144, 8192, 64, 1)
+  K strides: (65536, 8192, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  33.792 us
+    inductor                7.168 us
+    liger                  12.288 us
+    ai_claude               5.120 us
+
+  Layout: bshd
+  Q strides: (262144, 64, 2048, 1)
+  K strides: (65536, 64, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  35.904 us
+    inductor                7.168 us
+    liger                   5.120 us
+    liger_preserve         10.080 us
+    ai_claude               5.120 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.253 GiB
+  Peak reserved memory:  0.281 GiB
+
+[7/96] B=1, S=128, H_Q=32, H_KV=8, D=128, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (524288, 16384, 128, 1)
+  K strides: (131072, 16384, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  40.960 us
+    inductor                9.216 us
+    liger                  14.336 us
+    ai_claude               7.168 us
+
+  Layout: bshd
+  Q strides: (524288, 128, 4096, 1)
+  K strides: (131072, 128, 1024, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  43.040 us
+    inductor                8.352 us
+    liger                   7.168 us
+    liger_preserve         11.264 us
+    ai_claude               7.168 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.257 GiB
+  Peak reserved memory:  0.281 GiB
+
+[8/96] B=1, S=128, H_Q=32, H_KV=8, D=128, dtype=fp16
+
+  Layout: bshd
+  Q strides: (524288, 128, 4096, 1)
+  K strides: (131072, 128, 1024, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  43.872 us
+    inductor                8.192 us
+    liger                   7.056 us
+    liger_preserve         11.264 us
+    ai_claude               7.168 us
+
+  Layout: bhsd
+  Q strides: (524288, 16384, 128, 1)
+  K strides: (131072, 16384, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  40.960 us
+    inductor                9.136 us
+    liger                  14.336 us
+    ai_claude               7.168 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.257 GiB
+  Peak reserved memory:  0.281 GiB
+
+[9/96] B=1, S=128, H_Q=32, H_KV=32, D=64, dtype=bf16
+
+  Layout: bshd
+  Q strides: (262144, 64, 2048, 1)
+  K strides: (262144, 64, 2048, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  38.912 us
+    inductor                6.144 us
+    liger                   6.144 us
+    liger_preserve         11.264 us
+    ai_claude               6.144 us
+
+  Layout: bhsd
+  Q strides: (262144, 8192, 64, 1)
+  K strides: (262144, 8192, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  36.864 us
+    inductor                6.144 us
+    liger                  12.288 us
+    ai_claude               6.144 us
+
+  Summary: bhsd
+    Mutation permitted:  tie (inductor, ai_claude)
+    Preservation required: tie (inductor, ai_claude)
+
+  Summary: bshd
+    Mutation permitted:  tie (inductor, liger)
+    Preservation required: tie (inductor, ai_claude)
+
+  Peak allocated memory: 0.255 GiB
+  Peak reserved memory:  0.283 GiB
+
+[10/96] B=1, S=128, H_Q=32, H_KV=32, D=64, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (262144, 8192, 64, 1)
+  K strides: (262144, 8192, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  36.864 us
+    inductor                6.144 us
+    liger                  12.288 us
+    ai_claude               6.144 us
+
+  Layout: bshd
+  Q strides: (262144, 64, 2048, 1)
+  K strides: (262144, 64, 2048, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  38.912 us
+    inductor                6.144 us
+    liger                   6.144 us
+    liger_preserve         10.240 us
+    ai_claude               6.272 us
+
+  Summary: bhsd
+    Mutation permitted:  tie (inductor, ai_claude)
+    Preservation required: tie (inductor, ai_claude)
+
+  Summary: bshd
+    Mutation permitted:  tie (inductor, liger)
+    Preservation required: tie (inductor, ai_claude)
+
+  Peak allocated memory: 0.255 GiB
+  Peak reserved memory:  0.283 GiB
+
+[11/96] B=1, S=128, H_Q=32, H_KV=32, D=128, dtype=bf16
+
+  Layout: bshd
+  Q strides: (524288, 128, 4096, 1)
+  K strides: (524288, 128, 4096, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  51.200 us
+    inductor                8.192 us
+    liger                   8.192 us
+    liger_preserve         14.016 us
+    ai_claude               8.288 us
+
+  Layout: bhsd
+  Q strides: (524288, 16384, 128, 1)
+  K strides: (524288, 16384, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  48.128 us
+    inductor                8.192 us
+    liger                  17.056 us
+    ai_claude               8.224 us
+
+  Summary: bhsd
+    Mutation permitted:  tie (inductor, ai_claude)
+    Preservation required: tie (inductor, ai_claude)
+
+  Summary: bshd
+    Mutation permitted:  tie (inductor, liger)
+    Preservation required: tie (inductor, ai_claude)
+
+  Peak allocated memory: 0.260 GiB
+  Peak reserved memory:  0.283 GiB
+
+[12/96] B=1, S=128, H_Q=32, H_KV=32, D=128, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (524288, 16384, 128, 1)
+  K strides: (524288, 16384, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  48.128 us
+    inductor                8.192 us
+    liger                  17.408 us
+    ai_claude               8.896 us
+
+  Layout: bshd
+  Q strides: (524288, 128, 4096, 1)
+  K strides: (524288, 128, 4096, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  51.200 us
+    inductor                8.192 us
+    liger                   8.192 us
+    liger_preserve         14.048 us
+    ai_claude               8.192 us
+
+  Summary: bhsd
+    Mutation permitted:  inductor
+    Preservation required: inductor
+
+  Summary: bshd
+    Mutation permitted:  tie (inductor, liger)
+    Preservation required: tie (inductor, ai_claude)
+
+  Peak allocated memory: 0.260 GiB
+  Peak reserved memory:  0.283 GiB
+
+[13/96] B=1, S=512, H_Q=16, H_KV=4, D=64, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (524288, 32768, 64, 1)
+  K strides: (131072, 32768, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  40.160 us
+    inductor                9.216 us
+    liger                  14.336 us
+    ai_claude               7.168 us
+
+  Layout: bshd
+  Q strides: (524288, 64, 1024, 1)
+  K strides: (131072, 64, 256, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  43.008 us
+    inductor                9.216 us
+    liger                   7.168 us
+    liger_preserve         11.264 us
+    ai_claude               7.168 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.257 GiB
+  Peak reserved memory:  0.283 GiB
+
+[14/96] B=1, S=512, H_Q=16, H_KV=4, D=64, dtype=fp16
+
+  Layout: bshd
+  Q strides: (524288, 64, 1024, 1)
+  K strides: (131072, 64, 256, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  43.008 us
+    inductor                9.216 us
+    liger                   7.168 us
+    liger_preserve         11.264 us
+    ai_claude               7.168 us
+
+  Layout: bhsd
+  Q strides: (524288, 32768, 64, 1)
+  K strides: (131072, 32768, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  40.128 us
+    inductor                8.192 us
+    liger                  14.336 us
+    ai_claude               7.168 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.257 GiB
+  Peak reserved memory:  0.283 GiB
+
+[15/96] B=1, S=512, H_Q=16, H_KV=4, D=128, dtype=bf16
+
+  Layout: bshd
+  Q strides: (1048576, 128, 2048, 1)
+  K strides: (262144, 128, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  59.392 us
+    inductor               12.288 us
+    liger                   9.216 us
+    liger_preserve         15.360 us
+    ai_claude               9.872 us
+
+  Layout: bhsd
+  Q strides: (1048576, 65536, 128, 1)
+  K strides: (262144, 65536, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  55.296 us
+    inductor               11.264 us
+    liger                  17.408 us
+    ai_claude              10.240 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.263 GiB
+  Peak reserved memory:  0.283 GiB
+
+[16/96] B=1, S=512, H_Q=16, H_KV=4, D=128, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (1048576, 65536, 128, 1)
+  K strides: (262144, 65536, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  55.296 us
+    inductor               11.264 us
+    liger                  17.408 us
+    ai_claude              10.208 us
+
+  Layout: bshd
+  Q strides: (1048576, 128, 2048, 1)
+  K strides: (262144, 128, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  58.368 us
+    inductor               11.296 us
+    liger                   9.216 us
+    liger_preserve         15.360 us
+    ai_claude               9.216 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.263 GiB
+  Peak reserved memory:  0.283 GiB
+
+[17/96] B=1, S=512, H_Q=32, H_KV=8, D=64, dtype=bf16
+
+  Layout: bshd
+  Q strides: (1048576, 64, 2048, 1)
+  K strides: (262144, 64, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  58.112 us
+    inductor               12.288 us
+    liger                   9.216 us
+    liger_preserve         15.360 us
+    ai_claude               9.376 us
+
+  Layout: bhsd
+  Q strides: (1048576, 32768, 64, 1)
+  K strides: (262144, 32768, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  54.272 us
+    inductor               11.968 us
+    liger                  17.408 us
+    ai_claude              10.240 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.263 GiB
+  Peak reserved memory:  0.283 GiB
+
+[18/96] B=1, S=512, H_Q=32, H_KV=8, D=64, dtype=fp16
+
+  Layout: bshd
+  Q strides: (1048576, 64, 2048, 1)
+  K strides: (262144, 64, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  58.368 us
+    inductor               12.288 us
+    liger                   9.216 us
+    liger_preserve         15.360 us
+    ai_claude               9.408 us
+
+  Layout: bhsd
+  Q strides: (1048576, 32768, 64, 1)
+  K strides: (262144, 32768, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  54.272 us
+    inductor               12.160 us
+    liger                  18.432 us
+    ai_claude              10.240 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.263 GiB
+  Peak reserved memory:  0.283 GiB
+
+[19/96] B=1, S=512, H_Q=32, H_KV=8, D=128, dtype=bf16
+
+  Layout: bshd
+  Q strides: (2097152, 128, 4096, 1)
+  K strides: (524288, 128, 1024, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  97.280 us
+    inductor               17.408 us
+    liger                  16.384 us
+    liger_preserve         25.600 us
+    ai_claude              16.384 us
+
+  Layout: bhsd
+  Q strides: (2097152, 65536, 128, 1)
+  K strides: (524288, 65536, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  92.160 us
+    inductor               17.408 us
+    liger                  30.496 us
+    ai_claude              16.384 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.277 GiB
+  Peak reserved memory:  0.303 GiB
+
+[20/96] B=1, S=512, H_Q=32, H_KV=8, D=128, dtype=fp16
+
+  Layout: bshd
+  Q strides: (2097152, 128, 4096, 1)
+  K strides: (524288, 128, 1024, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  97.280 us
+    inductor               17.408 us
+    liger                  15.360 us
+    liger_preserve         25.600 us
+    ai_claude              16.384 us
+
+  Layout: bhsd
+  Q strides: (2097152, 65536, 128, 1)
+  K strides: (524288, 65536, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  92.160 us
+    inductor               17.408 us
+    liger                  29.696 us
+    ai_claude              16.384 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.277 GiB
+  Peak reserved memory:  0.303 GiB
+
+[21/96] B=1, S=512, H_Q=32, H_KV=32, D=64, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (1048576, 32768, 64, 1)
+  K strides: (1048576, 32768, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  70.656 us
+    inductor               13.312 us
+    liger                  24.576 us
+    ai_claude              14.336 us
+
+  Layout: bshd
+  Q strides: (1048576, 64, 2048, 1)
+  K strides: (1048576, 64, 2048, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  75.776 us
+    inductor               13.312 us
+    liger                  13.024 us
+    liger_preserve         19.456 us
+    ai_claude              14.336 us
+
+  Summary: bhsd
+    Mutation permitted:  inductor
+    Preservation required: inductor
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, inductor)
+    Preservation required: inductor
+
+  Peak allocated memory: 0.270 GiB
+  Peak reserved memory:  0.303 GiB
+
+[22/96] B=1, S=512, H_Q=32, H_KV=32, D=64, dtype=fp16
+
+  Layout: bshd
+  Q strides: (1048576, 64, 2048, 1)
+  K strides: (1048576, 64, 2048, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  75.776 us
+    inductor               13.312 us
+    liger                  12.976 us
+    liger_preserve         19.456 us
+    ai_claude              14.336 us
+
+  Layout: bhsd
+  Q strides: (1048576, 32768, 64, 1)
+  K strides: (1048576, 32768, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  70.656 us
+    inductor               13.312 us
+    liger                  24.576 us
+    ai_claude              14.336 us
+
+  Summary: bhsd
+    Mutation permitted:  inductor
+    Preservation required: inductor
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, inductor)
+    Preservation required: inductor
+
+  Peak allocated memory: 0.270 GiB
+  Peak reserved memory:  0.303 GiB
+
+[23/96] B=1, S=512, H_Q=32, H_KV=32, D=128, dtype=bf16
+
+  Layout: bshd
+  Q strides: (2097152, 128, 4096, 1)
+  K strides: (2097152, 128, 4096, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 142.336 us
+    inductor               24.576 us
+    liger                  22.528 us
+    liger_preserve         44.032 us
+    ai_claude              24.576 us
+
+  Layout: bhsd
+  Q strides: (2097152, 65536, 128, 1)
+  K strides: (2097152, 65536, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 135.136 us
+    inductor               24.320 us
+    liger                  48.128 us
+    ai_claude              24.576 us
+
+  Summary: bhsd
+    Mutation permitted:  tie (inductor, ai_claude)
+    Preservation required: tie (inductor, ai_claude)
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: tie (inductor, ai_claude)
+
+  Peak allocated memory: 0.289 GiB
+  Peak reserved memory:  0.322 GiB
+
+[24/96] B=1, S=512, H_Q=32, H_KV=32, D=128, dtype=fp16
+
+  Layout: bshd
+  Q strides: (2097152, 128, 4096, 1)
+  K strides: (2097152, 128, 4096, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 142.336 us
+    inductor               24.576 us
+    liger                  22.528 us
+    liger_preserve         44.032 us
+    ai_claude              24.576 us
+
+  Layout: bhsd
+  Q strides: (2097152, 65536, 128, 1)
+  K strides: (2097152, 65536, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 135.168 us
+    inductor               24.576 us
+    liger                  48.128 us
+    ai_claude              24.576 us
+
+  Summary: bhsd
+    Mutation permitted:  tie (inductor, ai_claude)
+    Preservation required: tie (inductor, ai_claude)
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: tie (inductor, ai_claude)
+
+  Peak allocated memory: 0.289 GiB
+  Peak reserved memory:  0.322 GiB
+
+[25/96] B=1, S=2048, H_Q=16, H_KV=4, D=64, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (2097152, 131072, 64, 1)
+  K strides: (524288, 131072, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  94.208 us
+    inductor               18.432 us
+    liger                  31.744 us
+    ai_claude              17.408 us
+
+  Layout: bshd
+  Q strides: (2097152, 64, 1024, 1)
+  K strides: (524288, 64, 256, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 100.352 us
+    inductor               18.432 us
+    liger                  16.384 us
+    liger_preserve         27.648 us
+    ai_claude              17.136 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.277 GiB
+  Peak reserved memory:  0.322 GiB
+
+[26/96] B=1, S=2048, H_Q=16, H_KV=4, D=64, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (2097152, 131072, 64, 1)
+  K strides: (524288, 131072, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  94.208 us
+    inductor               17.680 us
+    liger                  31.744 us
+    ai_claude              17.408 us
+
+  Layout: bshd
+  Q strides: (2097152, 64, 1024, 1)
+  K strides: (524288, 64, 256, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 100.352 us
+    inductor               18.432 us
+    liger                  16.384 us
+    liger_preserve         27.648 us
+    ai_claude              17.408 us
+
+  Summary: bhsd
+    Mutation permitted:  tie (ai_claude, inductor)
+    Preservation required: tie (ai_claude, inductor)
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.277 GiB
+  Peak reserved memory:  0.322 GiB
+
+[27/96] B=1, S=2048, H_Q=16, H_KV=4, D=128, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (4194304, 262144, 128, 1)
+  K strides: (1048576, 262144, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 168.960 us
+    inductor               32.768 us
+    liger                  60.416 us
+    ai_claude              30.720 us
+
+  Layout: bshd
+  Q strides: (4194304, 128, 2048, 1)
+  K strides: (1048576, 128, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 172.064 us
+    inductor               32.736 us
+    liger                  28.672 us
+    liger_preserve         55.296 us
+    ai_claude              29.696 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.304 GiB
+  Peak reserved memory:  0.322 GiB
+
+[28/96] B=1, S=2048, H_Q=16, H_KV=4, D=128, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (4194304, 262144, 128, 1)
+  K strides: (1048576, 262144, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 168.288 us
+    inductor               32.768 us
+    liger                  60.416 us
+    ai_claude              29.760 us
+
+  Layout: bshd
+  Q strides: (4194304, 128, 2048, 1)
+  K strides: (1048576, 128, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 172.032 us
+    inductor               32.768 us
+    liger                  28.672 us
+    liger_preserve         55.296 us
+    ai_claude              29.696 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.304 GiB
+  Peak reserved memory:  0.322 GiB
+
+[29/96] B=1, S=2048, H_Q=32, H_KV=8, D=64, dtype=bf16
+
+  Layout: bshd
+  Q strides: (4194304, 64, 2048, 1)
+  K strides: (1048576, 64, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 172.032 us
+    inductor               31.744 us
+    liger                  28.672 us
+    liger_preserve         55.296 us
+    ai_claude              29.696 us
+
+  Layout: bhsd
+  Q strides: (4194304, 131072, 64, 1)
+  K strides: (1048576, 131072, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 166.912 us
+    inductor               30.528 us
+    liger                  60.304 us
+    ai_claude              29.696 us
+
+  Summary: bhsd
+    Mutation permitted:  tie (ai_claude, inductor)
+    Preservation required: tie (ai_claude, inductor)
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.303 GiB
+  Peak reserved memory:  0.322 GiB
+
+[30/96] B=1, S=2048, H_Q=32, H_KV=8, D=64, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (4194304, 131072, 64, 1)
+  K strides: (1048576, 131072, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 166.592 us
+    inductor               29.696 us
+    liger                  60.416 us
+    ai_claude              29.696 us
+
+  Layout: bshd
+  Q strides: (4194304, 64, 2048, 1)
+  K strides: (1048576, 64, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 172.032 us
+    inductor               31.744 us
+    liger                  28.672 us
+    liger_preserve         55.296 us
+    ai_claude              29.696 us
+
+  Summary: bhsd
+    Mutation permitted:  tie (inductor, ai_claude)
+    Preservation required: tie (inductor, ai_claude)
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.303 GiB
+  Peak reserved memory:  0.322 GiB
+
+[31/96] B=1, S=2048, H_Q=32, H_KV=8, D=128, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (8388608, 262144, 128, 1)
+  K strides: (2097152, 262144, 128, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 314.112 us
+    inductor               60.416 us
+    liger                 113.376 us
+    ai_claude              55.296 us
+
+  Layout: bshd
+  Q strides: (8388608, 128, 4096, 1)
+  K strides: (2097152, 128, 1024, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 322.048 us
+    inductor               56.320 us
+    liger                  54.272 us
+    liger_preserve        107.520 us
+    ai_claude              55.296 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: tie (ai_claude, inductor)
+
+  Peak allocated memory: 0.356 GiB
+  Peak reserved memory:  0.377 GiB
+
+[32/96] B=1, S=2048, H_Q=32, H_KV=8, D=128, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (8388608, 262144, 128, 1)
+  K strides: (2097152, 262144, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 314.368 us
+    inductor               60.416 us
+    liger                 113.664 us
+    ai_claude              55.296 us
+
+  Layout: bshd
+  Q strides: (8388608, 128, 4096, 1)
+  K strides: (2097152, 128, 1024, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 322.320 us
+    inductor               56.320 us
+    liger                  53.248 us
+    liger_preserve        107.520 us
+    ai_claude              55.296 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: tie (ai_claude, inductor)
+
+  Peak allocated memory: 0.356 GiB
+  Peak reserved memory:  0.377 GiB
+
+[33/96] B=1, S=2048, H_Q=32, H_KV=32, D=64, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (4194304, 131072, 64, 1)
+  K strides: (4194304, 131072, 64, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 263.168 us
+    inductor               47.104 us
+    liger                  93.184 us
+    ai_claude              44.368 us
+
+  Layout: bshd
+  Q strides: (4194304, 64, 2048, 1)
+  K strides: (4194304, 64, 2048, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 268.288 us
+    inductor               45.280 us
+    liger                  44.032 us
+    liger_preserve         88.064 us
+    ai_claude              44.752 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: tie (ai_claude, inductor)
+
+  Peak allocated memory: 0.329 GiB
+  Peak reserved memory:  0.377 GiB
+
+[34/96] B=1, S=2048, H_Q=32, H_KV=32, D=64, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (4194304, 131072, 64, 1)
+  K strides: (4194304, 131072, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 263.168 us
+    inductor               47.104 us
+    liger                  93.184 us
+    ai_claude              44.032 us
+
+  Layout: bshd
+  Q strides: (4194304, 64, 2048, 1)
+  K strides: (4194304, 64, 2048, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 268.288 us
+    inductor               45.056 us
+    liger                  44.032 us
+    liger_preserve         88.064 us
+    ai_claude              44.800 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: tie (ai_claude, inductor)
+
+  Peak allocated memory: 0.329 GiB
+  Peak reserved memory:  0.377 GiB
+
+[35/96] B=1, S=2048, H_Q=32, H_KV=32, D=128, dtype=bf16
+
+  Layout: bshd
+  Q strides: (8388608, 128, 4096, 1)
+  K strides: (8388608, 128, 4096, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 500.736 us
+    inductor               87.040 us
+    liger                  83.776 us
+    liger_preserve        167.936 us
+    ai_claude              84.992 us
+
+  Layout: bhsd
+  Q strides: (8388608, 262144, 128, 1)
+  K strides: (8388608, 262144, 128, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 491.504 us
+    inductor               99.328 us
+    liger                 175.104 us
+    ai_claude              84.992 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: tie (ai_claude, inductor)
+
+  Peak allocated memory: 0.408 GiB
+  Peak reserved memory:  0.455 GiB
+
+[36/96] B=1, S=2048, H_Q=32, H_KV=32, D=128, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (8388608, 262144, 128, 1)
+  K strides: (8388608, 262144, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 491.520 us
+    inductor              100.256 us
+    liger                 175.104 us
+    ai_claude              84.992 us
+
+  Layout: bshd
+  Q strides: (8388608, 128, 4096, 1)
+  K strides: (8388608, 128, 4096, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 500.416 us
+    inductor               87.040 us
+    liger                  83.808 us
+    liger_preserve        167.936 us
+    ai_claude              84.992 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: tie (ai_claude, inductor)
+
+  Peak allocated memory: 0.408 GiB
+  Peak reserved memory:  0.455 GiB
+
+[37/96] B=1, S=8192, H_Q=16, H_KV=4, D=64, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (8388608, 524288, 64, 1)
+  K strides: (2097152, 524288, 64, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 318.464 us
+    inductor               82.944 us
+    liger                 116.512 us
+    ai_claude              57.344 us
+
+  Layout: bshd
+  Q strides: (8388608, 64, 1024, 1)
+  K strides: (2097152, 64, 256, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 333.824 us
+    inductor               58.368 us
+    liger                  54.384 us
+    liger_preserve        108.544 us
+    ai_claude              56.320 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.357 GiB
+  Peak reserved memory:  0.455 GiB
+
+[38/96] B=1, S=8192, H_Q=16, H_KV=4, D=64, dtype=fp16
+
+  Layout: bshd
+  Q strides: (8388608, 64, 1024, 1)
+  K strides: (2097152, 64, 256, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 333.824 us
+    inductor               58.368 us
+    liger                  54.960 us
+    liger_preserve        107.520 us
+    ai_claude              56.320 us
+
+  Layout: bhsd
+  Q strides: (8388608, 524288, 64, 1)
+  K strides: (2097152, 524288, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 319.488 us
+    inductor               83.712 us
+    liger                 116.736 us
+    ai_claude              57.344 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.357 GiB
+  Peak reserved memory:  0.455 GiB
+
+[39/96] B=1, S=8192, H_Q=16, H_KV=4, D=128, dtype=bf16
+
+  Layout: bshd
+  Q strides: (16777216, 128, 2048, 1)
+  K strides: (4194304, 128, 512, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 655.360 us
+    inductor              115.712 us
+    liger                 105.472 us
+    liger_preserve        209.920 us
+    ai_claude             109.568 us
+
+  Layout: bhsd
+  Q strides: (16777216, 1048576, 128, 1)
+  K strides: (4194304, 1048576, 128, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 681.984 us
+    inductor              195.584 us
+    liger                 219.136 us
+    ai_claude             110.592 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.633 GiB
+  Peak reserved memory:  0.705 GiB
+
+[40/96] B=1, S=8192, H_Q=16, H_KV=4, D=128, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (16777216, 1048576, 128, 1)
+  K strides: (4194304, 1048576, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 682.240 us
+    inductor              195.584 us
+    liger                 219.136 us
+    ai_claude             110.592 us
+
+  Layout: bshd
+  Q strides: (16777216, 128, 2048, 1)
+  K strides: (4194304, 128, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 656.384 us
+    inductor              115.712 us
+    liger                 105.472 us
+    liger_preserve        209.920 us
+    ai_claude             109.504 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.633 GiB
+  Peak reserved memory:  0.705 GiB
+
+[41/96] B=1, S=8192, H_Q=32, H_KV=8, D=64, dtype=bf16
+
+  Layout: bshd
+  Q strides: (16777216, 64, 2048, 1)
+  K strides: (4194304, 64, 512, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 635.648 us
+    inductor              108.544 us
+    liger                 104.448 us
+    liger_preserve        208.112 us
+    ai_claude             106.496 us
+
+  Layout: bhsd
+  Q strides: (16777216, 524288, 64, 1)
+  K strides: (4194304, 524288, 64, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 612.352 us
+    inductor              163.840 us
+    liger                 219.136 us
+    ai_claude             106.496 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: tie (ai_claude, inductor)
+
+  Peak allocated memory: 0.629 GiB
+  Peak reserved memory:  0.705 GiB
+
+[42/96] B=1, S=8192, H_Q=32, H_KV=8, D=64, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (16777216, 524288, 64, 1)
+  K strides: (4194304, 524288, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 613.376 us
+    inductor              163.840 us
+    liger                 219.136 us
+    ai_claude             106.496 us
+
+  Layout: bshd
+  Q strides: (16777216, 64, 2048, 1)
+  K strides: (4194304, 64, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 635.904 us
+    inductor              108.544 us
+    liger                 104.448 us
+    liger_preserve        207.872 us
+    ai_claude             106.496 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: tie (ai_claude, inductor)
+
+  Peak allocated memory: 0.629 GiB
+  Peak reserved memory:  0.705 GiB
+
+[43/96] B=1, S=8192, H_Q=32, H_KV=8, D=128, dtype=bf16
+
+  Layout: bshd
+  Q strides: (33554432, 128, 4096, 1)
+  K strides: (8388608, 128, 1024, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                1284.096 us
+    inductor              211.968 us
+    liger                 204.800 us
+    liger_preserve        407.552 us
+    ai_claude             209.920 us
+
+  Layout: bhsd
+  Q strides: (33554432, 1048576, 128, 1)
+  K strides: (8388608, 1048576, 128, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                1334.272 us
+    inductor              385.024 us
+    liger                 423.936 us
+    ai_claude             210.080 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: tie (ai_claude, inductor)
+
+  Peak allocated memory: 1.258 GiB
+  Peak reserved memory:  1.330 GiB
+
+[44/96] B=1, S=8192, H_Q=32, H_KV=8, D=128, dtype=fp16
+
+  Layout: bshd
+  Q strides: (33554432, 128, 4096, 1)
+  K strides: (8388608, 128, 1024, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                1283.072 us
+    inductor              211.968 us
+    liger                 204.800 us
+    liger_preserve        407.552 us
+    ai_claude             209.920 us
+
+  Layout: bhsd
+  Q strides: (33554432, 1048576, 128, 1)
+  K strides: (8388608, 1048576, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                1336.320 us
+    inductor              385.024 us
+    liger                 424.960 us
+    ai_claude             209.920 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: tie (ai_claude, inductor)
+
+  Peak allocated memory: 1.258 GiB
+  Peak reserved memory:  1.330 GiB
+
+[45/96] B=1, S=8192, H_Q=32, H_KV=32, D=64, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (16777216, 524288, 64, 1)
+  K strides: (16777216, 524288, 64, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 960.512 us
+    inductor              240.608 us
+    liger                 342.016 us
+    ai_claude             166.912 us
+
+  Layout: bshd
+  Q strides: (16777216, 64, 2048, 1)
+  K strides: (16777216, 64, 2048, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 994.592 us
+    inductor              172.032 us
+    liger                 164.864 us
+    liger_preserve        327.680 us
+    ai_claude             165.888 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.816 GiB
+  Peak reserved memory:  1.330 GiB
+
+[46/96] B=1, S=8192, H_Q=32, H_KV=32, D=64, dtype=fp16
+
+  Layout: bshd
+  Q strides: (16777216, 64, 2048, 1)
+  K strides: (16777216, 64, 2048, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 997.344 us
+    inductor              172.752 us
+    liger                 164.864 us
+    liger_preserve        328.640 us
+    ai_claude             165.888 us
+
+  Layout: bhsd
+  Q strides: (16777216, 524288, 64, 1)
+  K strides: (16777216, 524288, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 961.536 us
+    inductor              240.640 us
+    liger                 343.040 us
+    ai_claude             166.912 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.816 GiB
+  Peak reserved memory:  1.330 GiB
+
+[47/96] B=1, S=8192, H_Q=32, H_KV=32, D=128, dtype=bf16
+
+  Layout: bshd
+  Q strides: (33554432, 128, 4096, 1)
+  K strides: (33554432, 128, 4096, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                2032.576 us
+    inductor              334.848 us
+    liger                 323.904 us
+    liger_preserve        646.304 us
+    ai_claude             328.704 us
+
+  Layout: bhsd
+  Q strides: (33554432, 1048576, 128, 1)
+  K strides: (33554432, 1048576, 128, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                2116.608 us
+    inductor              498.688 us
+    liger                 668.672 us
+    ai_claude             330.752 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: tie (ai_claude, inductor)
+
+  Peak allocated memory: 1.633 GiB
+  Peak reserved memory:  1.830 GiB
+
+[48/96] B=1, S=8192, H_Q=32, H_KV=32, D=128, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (33554432, 1048576, 128, 1)
+  K strides: (33554432, 1048576, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                2118.656 us
+    inductor              499.712 us
+    liger                 668.672 us
+    ai_claude             330.464 us
+
+  Layout: bshd
+  Q strides: (33554432, 128, 4096, 1)
+  K strides: (33554432, 128, 4096, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                2034.848 us
+    inductor              335.872 us
+    liger                 323.584 us
+    liger_preserve        646.144 us
+    ai_claude             328.704 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: tie (ai_claude, inductor)
+
+  Peak allocated memory: 1.633 GiB
+  Peak reserved memory:  1.830 GiB
+
+[49/96] B=4, S=128, H_Q=16, H_KV=4, D=64, dtype=bf16
+
+  Layout: bshd
+  Q strides: (131072, 64, 1024, 1)
+  K strides: (32768, 64, 256, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  44.736 us
+    inductor                9.216 us
+    liger                   7.168 us
+    liger_preserve         11.264 us
+    ai_claude               7.168 us
+
+  Layout: bhsd
+  Q strides: (131072, 8192, 64, 1)
+  K strides: (32768, 8192, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  40.960 us
+    inductor                9.216 us
+    liger                  14.336 us
+    ai_claude               7.168 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.257 GiB
+  Peak reserved memory:  1.830 GiB
+
+[50/96] B=4, S=128, H_Q=16, H_KV=4, D=64, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (131072, 8192, 64, 1)
+  K strides: (32768, 8192, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  40.960 us
+    inductor                9.216 us
+    liger                  14.336 us
+    ai_claude               7.168 us
+
+  Layout: bshd
+  Q strides: (131072, 64, 1024, 1)
+  K strides: (32768, 64, 256, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  44.912 us
+    inductor                9.216 us
+    liger                   7.168 us
+    liger_preserve         11.264 us
+    ai_claude               7.168 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.257 GiB
+  Peak reserved memory:  1.830 GiB
+
+[51/96] B=4, S=128, H_Q=16, H_KV=4, D=128, dtype=bf16
+
+  Layout: bshd
+  Q strides: (262144, 128, 2048, 1)
+  K strides: (65536, 128, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  60.416 us
+    inductor               11.264 us
+    liger                   9.216 us
+    liger_preserve         14.464 us
+    ai_claude              10.240 us
+
+  Layout: bhsd
+  Q strides: (262144, 16384, 128, 1)
+  K strides: (65536, 16384, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  55.296 us
+    inductor               11.264 us
+    liger                  18.368 us
+    ai_claude              10.240 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.263 GiB
+  Peak reserved memory:  1.830 GiB
+
+[52/96] B=4, S=128, H_Q=16, H_KV=4, D=128, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (262144, 16384, 128, 1)
+  K strides: (65536, 16384, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  55.296 us
+    inductor               11.264 us
+    liger                  18.368 us
+    ai_claude              10.240 us
+
+  Layout: bshd
+  Q strides: (262144, 128, 2048, 1)
+  K strides: (65536, 128, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  60.128 us
+    inductor               11.264 us
+    liger                   9.216 us
+    liger_preserve         14.368 us
+    ai_claude               9.216 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.263 GiB
+  Peak reserved memory:  1.830 GiB
+
+[53/96] B=4, S=128, H_Q=32, H_KV=8, D=64, dtype=bf16
+
+  Layout: bshd
+  Q strides: (262144, 64, 2048, 1)
+  K strides: (65536, 64, 512, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  59.392 us
+    inductor               11.296 us
+    liger                   9.216 us
+    liger_preserve         15.360 us
+    ai_claude              10.240 us
+
+  Layout: bhsd
+  Q strides: (262144, 8192, 64, 1)
+  K strides: (65536, 8192, 64, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  55.296 us
+    inductor               11.968 us
+    liger                  18.432 us
+    ai_claude              10.240 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.263 GiB
+  Peak reserved memory:  1.830 GiB
+
+[54/96] B=4, S=128, H_Q=32, H_KV=8, D=64, dtype=fp16
+
+  Layout: bshd
+  Q strides: (262144, 64, 2048, 1)
+  K strides: (65536, 64, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  59.392 us
+    inductor               11.264 us
+    liger                   9.216 us
+    liger_preserve         15.360 us
+    ai_claude              10.240 us
+
+  Layout: bhsd
+  Q strides: (262144, 8192, 64, 1)
+  K strides: (65536, 8192, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  54.272 us
+    inductor               11.264 us
+    liger                  18.432 us
+    ai_claude              10.240 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.263 GiB
+  Peak reserved memory:  1.830 GiB
+
+[55/96] B=4, S=128, H_Q=32, H_KV=8, D=128, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (524288, 16384, 128, 1)
+  K strides: (131072, 16384, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  92.160 us
+    inductor               17.408 us
+    liger                  29.696 us
+    ai_claude              16.384 us
+
+  Layout: bshd
+  Q strides: (524288, 128, 4096, 1)
+  K strides: (131072, 128, 1024, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  99.328 us
+    inductor               17.408 us
+    liger                  15.360 us
+    liger_preserve         25.600 us
+    ai_claude              16.384 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.276 GiB
+  Peak reserved memory:  1.830 GiB
+
+[56/96] B=4, S=128, H_Q=32, H_KV=8, D=128, dtype=fp16
+
+  Layout: bshd
+  Q strides: (524288, 128, 4096, 1)
+  K strides: (131072, 128, 1024, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  99.328 us
+    inductor               17.408 us
+    liger                  15.440 us
+    liger_preserve         25.600 us
+    ai_claude              16.384 us
+
+  Layout: bhsd
+  Q strides: (524288, 16384, 128, 1)
+  K strides: (131072, 16384, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  92.160 us
+    inductor               17.408 us
+    liger                  29.696 us
+    ai_claude              16.384 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.276 GiB
+  Peak reserved memory:  1.830 GiB
+
+[57/96] B=4, S=128, H_Q=32, H_KV=32, D=64, dtype=bf16
+
+  Layout: bshd
+  Q strides: (262144, 64, 2048, 1)
+  K strides: (262144, 64, 2048, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  76.800 us
+    inductor               13.312 us
+    liger                  12.288 us
+    liger_preserve         19.456 us
+    ai_claude              14.336 us
+
+  Layout: bhsd
+  Q strides: (262144, 8192, 64, 1)
+  K strides: (262144, 8192, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  70.656 us
+    inductor               13.312 us
+    liger                  24.576 us
+    ai_claude              14.336 us
+
+  Summary: bhsd
+    Mutation permitted:  inductor
+    Preservation required: inductor
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: inductor
+
+  Peak allocated memory: 0.270 GiB
+  Peak reserved memory:  1.830 GiB
+
+[58/96] B=4, S=128, H_Q=32, H_KV=32, D=64, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (262144, 8192, 64, 1)
+  K strides: (262144, 8192, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  70.656 us
+    inductor               13.312 us
+    liger                  24.656 us
+    ai_claude              14.336 us
+
+  Layout: bshd
+  Q strides: (262144, 64, 2048, 1)
+  K strides: (262144, 64, 2048, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  76.800 us
+    inductor               13.312 us
+    liger                  12.288 us
+    liger_preserve         19.456 us
+    ai_claude              14.336 us
+
+  Summary: bhsd
+    Mutation permitted:  inductor
+    Preservation required: inductor
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: inductor
+
+  Peak allocated memory: 0.270 GiB
+  Peak reserved memory:  1.830 GiB
+
+[59/96] B=4, S=128, H_Q=32, H_KV=32, D=128, dtype=bf16
+
+  Layout: bshd
+  Q strides: (524288, 128, 4096, 1)
+  K strides: (524288, 128, 4096, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 145.408 us
+    inductor               24.272 us
+    liger                  22.528 us
+    liger_preserve         44.032 us
+    ai_claude              23.552 us
+
+  Layout: bhsd
+  Q strides: (524288, 16384, 128, 1)
+  K strides: (524288, 16384, 128, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 134.336 us
+    inductor               24.576 us
+    liger                  48.128 us
+    ai_claude              23.552 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.289 GiB
+  Peak reserved memory:  1.830 GiB
+
+[60/96] B=4, S=128, H_Q=32, H_KV=32, D=128, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (524288, 16384, 128, 1)
+  K strides: (524288, 16384, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 134.256 us
+    inductor               24.576 us
+    liger                  48.128 us
+    ai_claude              23.552 us
+
+  Layout: bshd
+  Q strides: (524288, 128, 4096, 1)
+  K strides: (524288, 128, 4096, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 146.080 us
+    inductor               24.576 us
+    liger                  22.528 us
+    liger_preserve         44.032 us
+    ai_claude              23.552 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.289 GiB
+  Peak reserved memory:  1.830 GiB
+
+[61/96] B=4, S=512, H_Q=16, H_KV=4, D=64, dtype=bf16
+
+  Layout: bshd
+  Q strides: (524288, 64, 1024, 1)
+  K strides: (131072, 64, 256, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 101.376 us
+    inductor               17.408 us
+    liger                  16.384 us
+    liger_preserve         27.648 us
+    ai_claude              16.384 us
+
+  Layout: bhsd
+  Q strides: (524288, 32768, 64, 1)
+  K strides: (131072, 32768, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  94.208 us
+    inductor               17.408 us
+    liger                  31.744 us
+    ai_claude              16.384 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.276 GiB
+  Peak reserved memory:  1.830 GiB
+
+[62/96] B=4, S=512, H_Q=16, H_KV=4, D=64, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (524288, 32768, 64, 1)
+  K strides: (131072, 32768, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  94.208 us
+    inductor               17.408 us
+    liger                  31.744 us
+    ai_claude              16.384 us
+
+  Layout: bshd
+  Q strides: (524288, 64, 1024, 1)
+  K strides: (131072, 64, 256, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 101.376 us
+    inductor               17.408 us
+    liger                  16.384 us
+    liger_preserve         27.648 us
+    ai_claude              16.384 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.276 GiB
+  Peak reserved memory:  1.830 GiB
+
+[63/96] B=4, S=512, H_Q=16, H_KV=4, D=128, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (1048576, 65536, 128, 1)
+  K strides: (262144, 65536, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 166.912 us
+    inductor               29.696 us
+    liger                  60.416 us
+    ai_claude              28.672 us
+
+  Layout: bshd
+  Q strides: (1048576, 128, 2048, 1)
+  K strides: (262144, 128, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 174.080 us
+    inductor               30.720 us
+    liger                  28.672 us
+    liger_preserve         55.296 us
+    ai_claude              28.672 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.303 GiB
+  Peak reserved memory:  1.830 GiB
+
+[64/96] B=4, S=512, H_Q=16, H_KV=4, D=128, dtype=fp16
+
+  Layout: bshd
+  Q strides: (1048576, 128, 2048, 1)
+  K strides: (262144, 128, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 174.080 us
+    inductor               30.720 us
+    liger                  28.672 us
+    liger_preserve         55.296 us
+    ai_claude              28.672 us
+
+  Layout: bhsd
+  Q strides: (1048576, 65536, 128, 1)
+  K strides: (262144, 65536, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 166.912 us
+    inductor               30.720 us
+    liger                  60.416 us
+    ai_claude              28.672 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.303 GiB
+  Peak reserved memory:  1.830 GiB
+
+[65/96] B=4, S=512, H_Q=32, H_KV=8, D=64, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (1048576, 32768, 64, 1)
+  K strides: (262144, 32768, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 166.912 us
+    inductor               29.696 us
+    liger                  60.416 us
+    ai_claude              28.672 us
+
+  Layout: bshd
+  Q strides: (1048576, 64, 2048, 1)
+  K strides: (262144, 64, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 174.080 us
+    inductor               30.720 us
+    liger                  28.672 us
+    liger_preserve         55.296 us
+    ai_claude              28.672 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.303 GiB
+  Peak reserved memory:  1.830 GiB
+
+[66/96] B=4, S=512, H_Q=32, H_KV=8, D=64, dtype=fp16
+
+  Layout: bshd
+  Q strides: (1048576, 64, 2048, 1)
+  K strides: (262144, 64, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 174.064 us
+    inductor               30.720 us
+    liger                  28.672 us
+    liger_preserve         55.296 us
+    ai_claude              28.672 us
+
+  Layout: bhsd
+  Q strides: (1048576, 32768, 64, 1)
+  K strides: (262144, 32768, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 166.912 us
+    inductor               29.696 us
+    liger                  60.416 us
+    ai_claude              28.672 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.303 GiB
+  Peak reserved memory:  1.830 GiB
+
+[67/96] B=4, S=512, H_Q=32, H_KV=8, D=128, dtype=bf16
+
+  Layout: bshd
+  Q strides: (2097152, 128, 4096, 1)
+  K strides: (524288, 128, 1024, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 325.328 us
+    inductor               55.296 us
+    liger                  53.248 us
+    liger_preserve        107.520 us
+    ai_claude              54.272 us
+
+  Layout: bhsd
+  Q strides: (2097152, 65536, 128, 1)
+  K strides: (524288, 65536, 128, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 313.344 us
+    inductor               55.024 us
+    liger                 114.688 us
+    ai_claude              54.208 us
+
+  Summary: bhsd
+    Mutation permitted:  tie (ai_claude, inductor)
+    Preservation required: tie (ai_claude, inductor)
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: tie (ai_claude, inductor)
+
+  Peak allocated memory: 0.356 GiB
+  Peak reserved memory:  1.830 GiB
+
+[68/96] B=4, S=512, H_Q=32, H_KV=8, D=128, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (2097152, 65536, 128, 1)
+  K strides: (524288, 65536, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 313.168 us
+    inductor               55.120 us
+    liger                 113.664 us
+    ai_claude              54.272 us
+
+  Layout: bshd
+  Q strides: (2097152, 128, 4096, 1)
+  K strides: (524288, 128, 1024, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 324.608 us
+    inductor               55.296 us
+    liger                  53.248 us
+    liger_preserve        107.520 us
+    ai_claude              54.272 us
+
+  Summary: bhsd
+    Mutation permitted:  tie (ai_claude, inductor)
+    Preservation required: tie (ai_claude, inductor)
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: tie (ai_claude, inductor)
+
+  Peak allocated memory: 0.356 GiB
+  Peak reserved memory:  1.830 GiB
+
+[69/96] B=4, S=512, H_Q=32, H_KV=32, D=64, dtype=bf16
+
+  Layout: bshd
+  Q strides: (1048576, 64, 2048, 1)
+  K strides: (1048576, 64, 2048, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 270.336 us
+    inductor               45.344 us
+    liger                  44.032 us
+    liger_preserve         88.064 us
+    ai_claude              44.032 us
+
+  Layout: bhsd
+  Q strides: (1048576, 32768, 64, 1)
+  K strides: (1048576, 32768, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 263.168 us
+    inductor               45.056 us
+    liger                  93.680 us
+    ai_claude              44.032 us
+
+  Summary: bhsd
+    Mutation permitted:  tie (ai_claude, inductor)
+    Preservation required: tie (ai_claude, inductor)
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: tie (ai_claude, inductor)
+
+  Peak allocated memory: 0.328 GiB
+  Peak reserved memory:  1.830 GiB
+
+[70/96] B=4, S=512, H_Q=32, H_KV=32, D=64, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (1048576, 32768, 64, 1)
+  K strides: (1048576, 32768, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 263.168 us
+    inductor               45.056 us
+    liger                  94.208 us
+    ai_claude              44.032 us
+
+  Layout: bshd
+  Q strides: (1048576, 64, 2048, 1)
+  K strides: (1048576, 64, 2048, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 270.336 us
+    inductor               45.056 us
+    liger                  44.032 us
+    liger_preserve         88.064 us
+    ai_claude              44.032 us
+
+  Summary: bhsd
+    Mutation permitted:  tie (ai_claude, inductor)
+    Preservation required: tie (ai_claude, inductor)
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: tie (ai_claude, inductor)
+
+  Peak allocated memory: 0.328 GiB
+  Peak reserved memory:  1.830 GiB
+
+[71/96] B=4, S=512, H_Q=32, H_KV=32, D=128, dtype=bf16
+
+  Layout: bshd
+  Q strides: (2097152, 128, 4096, 1)
+  K strides: (2097152, 128, 4096, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 502.784 us
+    inductor               87.040 us
+    liger                  83.968 us
+    liger_preserve        167.648 us
+    ai_claude              83.968 us
+
+  Layout: bhsd
+  Q strides: (2097152, 65536, 128, 1)
+  K strides: (2097152, 65536, 128, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 489.472 us
+    inductor               86.016 us
+    liger                 176.224 us
+    ai_claude              83.968 us
+
+  Summary: bhsd
+    Mutation permitted:  tie (ai_claude, inductor)
+    Preservation required: tie (ai_claude, inductor)
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.407 GiB
+  Peak reserved memory:  1.830 GiB
+
+[72/96] B=4, S=512, H_Q=32, H_KV=32, D=128, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (2097152, 65536, 128, 1)
+  K strides: (2097152, 65536, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 490.496 us
+    inductor               86.016 us
+    liger                 176.128 us
+    ai_claude              83.968 us
+
+  Layout: bshd
+  Q strides: (2097152, 128, 4096, 1)
+  K strides: (2097152, 128, 4096, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 503.808 us
+    inductor               87.040 us
+    liger                  83.968 us
+    liger_preserve        167.936 us
+    ai_claude              83.968 us
+
+  Summary: bhsd
+    Mutation permitted:  tie (ai_claude, inductor)
+    Preservation required: tie (ai_claude, inductor)
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.407 GiB
+  Peak reserved memory:  1.830 GiB
+
+[73/96] B=4, S=2048, H_Q=16, H_KV=4, D=64, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (2097152, 131072, 64, 1)
+  K strides: (524288, 131072, 64, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 315.392 us
+    inductor               55.296 us
+    liger                 116.736 us
+    ai_claude              55.296 us
+
+  Layout: bshd
+  Q strides: (2097152, 64, 1024, 1)
+  K strides: (524288, 64, 256, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 329.728 us
+    inductor               57.344 us
+    liger                  54.272 us
+    liger_preserve        108.544 us
+    ai_claude              54.272 us
+
+  Summary: bhsd
+    Mutation permitted:  tie (inductor, ai_claude)
+    Preservation required: tie (inductor, ai_claude)
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.356 GiB
+  Peak reserved memory:  1.830 GiB
+
+[74/96] B=4, S=2048, H_Q=16, H_KV=4, D=64, dtype=fp16
+
+  Layout: bshd
+  Q strides: (2097152, 64, 1024, 1)
+  K strides: (524288, 64, 256, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 329.712 us
+    inductor               57.344 us
+    liger                  54.272 us
+    liger_preserve        108.320 us
+    ai_claude              54.272 us
+
+  Layout: bhsd
+  Q strides: (2097152, 131072, 64, 1)
+  K strides: (524288, 131072, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 315.392 us
+    inductor               55.296 us
+    liger                 116.736 us
+    ai_claude              54.304 us
+
+  Summary: bhsd
+    Mutation permitted:  tie (ai_claude, inductor)
+    Preservation required: tie (ai_claude, inductor)
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.356 GiB
+  Peak reserved memory:  1.830 GiB
+
+[75/96] B=4, S=2048, H_Q=16, H_KV=4, D=128, dtype=bf16
+
+  Layout: bshd
+  Q strides: (4194304, 128, 2048, 1)
+  K strides: (1048576, 128, 512, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 623.616 us
+    inductor              113.344 us
+    liger                 105.472 us
+    liger_preserve        209.920 us
+    ai_claude             104.448 us
+
+  Layout: bhsd
+  Q strides: (4194304, 262144, 128, 1)
+  K strides: (1048576, 262144, 128, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 606.208 us
+    inductor              116.736 us
+    liger                 222.080 us
+    ai_claude             106.496 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (ai_claude, liger)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.627 GiB
+  Peak reserved memory:  1.830 GiB
+
+[76/96] B=4, S=2048, H_Q=16, H_KV=4, D=128, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (4194304, 262144, 128, 1)
+  K strides: (1048576, 262144, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 608.000 us
+    inductor              115.712 us
+    liger                 222.208 us
+    ai_claude             106.496 us
+
+  Layout: bshd
+  Q strides: (4194304, 128, 2048, 1)
+  K strides: (1048576, 128, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 625.664 us
+    inductor              112.640 us
+    liger                 105.472 us
+    liger_preserve        209.920 us
+    ai_claude             104.448 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (ai_claude, liger)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.627 GiB
+  Peak reserved memory:  1.830 GiB
+
+[77/96] B=4, S=2048, H_Q=32, H_KV=8, D=64, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (4194304, 131072, 64, 1)
+  K strides: (1048576, 131072, 64, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 610.304 us
+    inductor              106.240 us
+    liger                 221.184 us
+    ai_claude             104.448 us
+
+  Layout: bshd
+  Q strides: (4194304, 64, 2048, 1)
+  K strides: (1048576, 64, 512, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 628.736 us
+    inductor              107.584 us
+    liger                 104.448 us
+    liger_preserve        207.872 us
+    ai_claude             104.448 us
+
+  Summary: bhsd
+    Mutation permitted:  tie (ai_claude, inductor)
+    Preservation required: tie (ai_claude, inductor)
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.626 GiB
+  Peak reserved memory:  1.830 GiB
+
+[78/96] B=4, S=2048, H_Q=32, H_KV=8, D=64, dtype=fp16
+
+  Layout: bshd
+  Q strides: (4194304, 64, 2048, 1)
+  K strides: (1048576, 64, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 627.712 us
+    inductor              108.288 us
+    liger                 104.448 us
+    liger_preserve        207.872 us
+    ai_claude             104.448 us
+
+  Layout: bhsd
+  Q strides: (4194304, 131072, 64, 1)
+  K strides: (1048576, 131072, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 609.280 us
+    inductor              106.320 us
+    liger                 221.184 us
+    ai_claude             104.448 us
+
+  Summary: bhsd
+    Mutation permitted:  tie (ai_claude, inductor)
+    Preservation required: tie (ai_claude, inductor)
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.626 GiB
+  Peak reserved memory:  1.830 GiB
+
+[79/96] B=4, S=2048, H_Q=32, H_KV=8, D=128, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (8388608, 262144, 128, 1)
+  K strides: (2097152, 262144, 128, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                1181.696 us
+    inductor              228.352 us
+    liger                 428.032 us
+    ai_claude             206.176 us
+
+  Layout: bshd
+  Q strides: (8388608, 128, 4096, 1)
+  K strides: (2097152, 128, 1024, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                1215.488 us
+    inductor              212.992 us
+    liger                 204.800 us
+    liger_preserve        407.552 us
+    ai_claude             205.824 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 1.252 GiB
+  Peak reserved memory:  1.830 GiB
+
+[80/96] B=4, S=2048, H_Q=32, H_KV=8, D=128, dtype=fp16
+
+  Layout: bshd
+  Q strides: (8388608, 128, 4096, 1)
+  K strides: (2097152, 128, 1024, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                1216.512 us
+    inductor              212.992 us
+    liger                 204.800 us
+    liger_preserve        407.552 us
+    ai_claude             205.824 us
+
+  Layout: bhsd
+  Q strides: (8388608, 262144, 128, 1)
+  K strides: (2097152, 262144, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                1185.664 us
+    inductor              226.304 us
+    liger                 428.032 us
+    ai_claude             206.848 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 1.252 GiB
+  Peak reserved memory:  1.830 GiB
+
+[81/96] B=4, S=2048, H_Q=32, H_KV=32, D=64, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (4194304, 131072, 64, 1)
+  K strides: (4194304, 131072, 64, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 957.568 us
+    inductor              174.176 us
+    liger                 346.112 us
+    ai_claude             164.864 us
+
+  Layout: bshd
+  Q strides: (4194304, 64, 2048, 1)
+  K strides: (4194304, 64, 2048, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 989.184 us
+    inductor              172.032 us
+    liger                 164.864 us
+    liger_preserve        327.680 us
+    ai_claude             163.840 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (ai_claude, liger)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.813 GiB
+  Peak reserved memory:  1.830 GiB
+
+[82/96] B=4, S=2048, H_Q=32, H_KV=32, D=64, dtype=fp16
+
+  Layout: bshd
+  Q strides: (4194304, 64, 2048, 1)
+  K strides: (4194304, 64, 2048, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 988.160 us
+    inductor              172.832 us
+    liger                 164.864 us
+    liger_preserve        328.704 us
+    ai_claude             163.840 us
+
+  Layout: bhsd
+  Q strides: (4194304, 131072, 64, 1)
+  K strides: (4194304, 131072, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 959.488 us
+    inductor              174.080 us
+    liger                 347.136 us
+    ai_claude             164.864 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (ai_claude, liger)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 0.813 GiB
+  Peak reserved memory:  1.830 GiB
+
+[83/96] B=4, S=2048, H_Q=32, H_KV=32, D=128, dtype=bf16
+
+  Layout: bshd
+  Q strides: (8388608, 128, 4096, 1)
+  K strides: (8388608, 128, 4096, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                1926.144 us
+    inductor              335.040 us
+    liger                 324.608 us
+    liger_preserve        646.144 us
+    ai_claude             324.608 us
+
+  Layout: bhsd
+  Q strides: (8388608, 262144, 128, 1)
+  K strides: (8388608, 262144, 128, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                1869.824 us
+    inductor              385.024 us
+    liger                 677.712 us
+    ai_claude             328.704 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 1.627 GiB
+  Peak reserved memory:  1.830 GiB
+
+[84/96] B=4, S=2048, H_Q=32, H_KV=32, D=128, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (8388608, 262144, 128, 1)
+  K strides: (8388608, 262144, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                1872.896 us
+    inductor              390.144 us
+    liger                 676.864 us
+    ai_claude             328.704 us
+
+  Layout: bshd
+  Q strides: (8388608, 128, 4096, 1)
+  K strides: (8388608, 128, 4096, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                1930.240 us
+    inductor              334.848 us
+    liger                 324.256 us
+    liger_preserve        646.144 us
+    ai_claude             324.864 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 1.627 GiB
+  Peak reserved memory:  1.830 GiB
+
+[85/96] B=4, S=8192, H_Q=16, H_KV=4, D=64, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (8388608, 524288, 64, 1)
+  K strides: (2097152, 524288, 64, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                1200.128 us
+    inductor              321.536 us
+    liger                 438.272 us
+    ai_claude             218.112 us
+
+  Layout: bshd
+  Q strides: (8388608, 64, 1024, 1)
+  K strides: (2097152, 64, 256, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                1243.136 us
+    inductor              223.248 us
+    liger                 206.848 us
+    liger_preserve        410.624 us
+    ai_claude             212.992 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 1.254 GiB
+  Peak reserved memory:  1.830 GiB
+
+[86/96] B=4, S=8192, H_Q=16, H_KV=4, D=64, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (8388608, 524288, 64, 1)
+  K strides: (2097152, 524288, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                1201.152 us
+    inductor              321.536 us
+    liger                 439.296 us
+    ai_claude             218.112 us
+
+  Layout: bshd
+  Q strides: (8388608, 64, 1024, 1)
+  K strides: (2097152, 64, 256, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                1252.864 us
+    inductor              223.232 us
+    liger                 206.848 us
+    liger_preserve        410.624 us
+    ai_claude             212.992 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 1.254 GiB
+  Peak reserved memory:  1.830 GiB
+
+[87/96] B=4, S=8192, H_Q=16, H_KV=4, D=128, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (16777216, 1048576, 128, 1)
+  K strides: (4194304, 1048576, 128, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                2649.088 us
+    inductor              764.928 us
+    liger                 856.064 us
+    ai_claude             423.936 us
+
+  Layout: bshd
+  Q strides: (16777216, 128, 2048, 1)
+  K strides: (4194304, 128, 512, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                2574.336 us
+    inductor              441.872 us
+    liger                 411.648 us
+    liger_preserve        813.184 us
+    ai_claude             422.912 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 2.508 GiB
+  Peak reserved memory:  3.080 GiB
+
+[88/96] B=4, S=8192, H_Q=16, H_KV=4, D=128, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (16777216, 1048576, 128, 1)
+  K strides: (4194304, 1048576, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                2651.424 us
+    inductor              764.928 us
+    liger                 856.864 us
+    ai_claude             423.936 us
+
+  Layout: bshd
+  Q strides: (16777216, 128, 2048, 1)
+  K strides: (4194304, 128, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                2580.480 us
+    inductor              441.344 us
+    liger                 411.648 us
+    liger_preserve        814.080 us
+    ai_claude             422.912 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 2.508 GiB
+  Peak reserved memory:  3.080 GiB
+
+[89/96] B=4, S=8192, H_Q=32, H_KV=8, D=64, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (16777216, 524288, 64, 1)
+  K strides: (4194304, 524288, 64, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                2384.896 us
+    inductor              634.880 us
+    liger                 857.088 us
+    ai_claude             417.792 us
+
+  Layout: bshd
+  Q strides: (16777216, 64, 2048, 1)
+  K strides: (4194304, 64, 512, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                2482.176 us
+    inductor              420.864 us
+    liger                 406.208 us
+    liger_preserve        806.928 us
+    ai_claude             411.648 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: tie (ai_claude, inductor)
+
+  Peak allocated memory: 2.504 GiB
+  Peak reserved memory:  3.080 GiB
+
+[90/96] B=4, S=8192, H_Q=32, H_KV=8, D=64, dtype=fp16
+
+  Layout: bshd
+  Q strides: (16777216, 64, 2048, 1)
+  K strides: (4194304, 64, 512, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                2476.032 us
+    inductor              420.848 us
+    liger                 406.240 us
+    liger_preserve        806.912 us
+    ai_claude             411.648 us
+
+  Layout: bhsd
+  Q strides: (16777216, 524288, 64, 1)
+  K strides: (4194304, 524288, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                2392.064 us
+    inductor              634.880 us
+    liger                 859.136 us
+    ai_claude             417.792 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: tie (ai_claude, inductor)
+
+  Peak allocated memory: 2.504 GiB
+  Peak reserved memory:  3.080 GiB
+
+[91/96] B=4, S=8192, H_Q=32, H_KV=8, D=128, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (33554432, 1048576, 128, 1)
+  K strides: (8388608, 1048576, 128, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                5304.320 us
+    inductor             1523.712 us
+    liger                1686.528 us
+    ai_claude             824.320 us
+
+  Layout: bshd
+  Q strides: (33554432, 128, 4096, 1)
+  K strides: (8388608, 128, 1024, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                5141.504 us
+    inductor              836.608 us
+    liger                 809.984 us
+    liger_preserve       1608.704 us
+    ai_claude             824.320 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: tie (ai_claude, inductor)
+
+  Peak allocated memory: 5.008 GiB
+  Peak reserved memory:  6.080 GiB
+
+[92/96] B=4, S=8192, H_Q=32, H_KV=8, D=128, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (33554432, 1048576, 128, 1)
+  K strides: (8388608, 1048576, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                5302.272 us
+    inductor             1523.664 us
+    liger                1689.776 us
+    ai_claude             824.320 us
+
+  Layout: bshd
+  Q strides: (33554432, 128, 4096, 1)
+  K strides: (8388608, 128, 1024, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                5165.056 us
+    inductor              836.608 us
+    liger                 809.984 us
+    liger_preserve       1608.800 us
+    ai_claude             824.320 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: tie (ai_claude, inductor)
+
+  Peak allocated memory: 5.008 GiB
+  Peak reserved memory:  6.080 GiB
+
+[93/96] B=4, S=8192, H_Q=32, H_KV=32, D=64, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (16777216, 524288, 64, 1)
+  K strides: (16777216, 524288, 64, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                3812.352 us
+    inductor              948.224 us
+    liger                1357.824 us
+    ai_claude             671.744 us
+
+  Layout: bshd
+  Q strides: (16777216, 64, 2048, 1)
+  K strides: (16777216, 64, 2048, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                3953.664 us
+    inductor              677.888 us
+    liger                 647.168 us
+    liger_preserve       1288.192 us
+    ai_claude             654.336 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 3.254 GiB
+  Peak reserved memory:  6.080 GiB
+
+[94/96] B=4, S=8192, H_Q=32, H_KV=32, D=64, dtype=fp16
+
+  Layout: bhsd
+  Q strides: (16777216, 524288, 64, 1)
+  K strides: (16777216, 524288, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                3816.448 us
+    inductor              951.296 us
+    liger                1361.920 us
+    ai_claude             672.608 us
+
+  Layout: bshd
+  Q strides: (16777216, 64, 2048, 1)
+  K strides: (16777216, 64, 2048, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                3958.784 us
+    inductor              677.056 us
+    liger                 648.192 us
+    liger_preserve       1288.192 us
+    ai_claude             654.336 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: ai_claude
+
+  Peak allocated memory: 3.254 GiB
+  Peak reserved memory:  6.080 GiB
+
+[95/96] B=4, S=8192, H_Q=32, H_KV=32, D=128, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (33554432, 1048576, 128, 1)
+  K strides: (33554432, 1048576, 128, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                8490.080 us
+    inductor             1970.176 us
+    liger                2677.760 us
+    ai_claude            1323.008 us
+
+  Layout: bshd
+  Q strides: (33554432, 128, 4096, 1)
+  K strides: (33554432, 128, 4096, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                8201.216 us
+    inductor             1324.032 us
+    liger                1288.192 us
+    liger_preserve       2563.072 us
+    ai_claude            1309.184 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: tie (ai_claude, inductor)
+
+  Peak allocated memory: 6.508 GiB
+  Peak reserved memory:  8.080 GiB
+
+[96/96] B=4, S=8192, H_Q=32, H_KV=32, D=128, dtype=fp16
+
+  Layout: bshd
+  Q strides: (33554432, 128, 4096, 1)
+  K strides: (33554432, 128, 4096, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                8253.440 us
+    inductor             1323.008 us
+    liger                1288.240 us
+    liger_preserve       2563.968 us
+    ai_claude            1308.672 us
+
+  Layout: bhsd
+  Q strides: (33554432, 1048576, 128, 1)
+  K strides: (33554432, 1048576, 128, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    ai_claude          correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                8518.656 us
+    inductor             1979.392 us
+    liger                2683.744 us
+    ai_claude            1323.008 us
+
+  Summary: bhsd
+    Mutation permitted:  ai_claude
+    Preservation required: ai_claude
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, ai_claude)
+    Preservation required: tie (ai_claude, inductor)
+
+  Peak allocated memory: 6.508 GiB
+  Peak reserved memory:  8.080 GiB
+
+Results saved to /home/sameermurthy/Liger-Kernel/experiments/adaptive_selection/results/rope_layout_direct_ai_claude.csv

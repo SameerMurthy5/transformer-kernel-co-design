@@ -1,0 +1,308 @@
+------------------ --------------------------------------------------------------
+Kernel Name        _swiglu_forward_kernel                                        
+------------------ --------------------------------------------------------------
+Address            Source                                                        
+0x79a4fb28a800           MOV R1, c[0x0][0x28]                                    
+0x79a4fb28a810           S2UR UR6, SR_CTAID.X                                    
+0x79a4fb28a820           S2R R25, SR_TID.X                                       
+0x79a4fb28a830           ULDC UR4, c[0x0][0x178]                                 
+0x79a4fb28a840           USHF.R.S32.HI UR7, URZ, 0x1f, UR4                       
+0x79a4fb28a850           ULDC.64 UR8, c[0x0][0x160]                              
+0x79a4fb28a860           UIMAD.WIDE.U32 UR4, UR6, UR4, URZ                       
+0x79a4fb28a870           SHF.L.U32 R25, R25, 0x3, RZ                             
+0x79a4fb28a880           UIMAD UR7, UR7, UR6, URZ                                
+0x79a4fb28a890           USHF.L.U32 UR6, UR4, 0x1, URZ                           
+0x79a4fb28a8a0           LOP3.LUT R25, R25, 0x7f8, RZ, 0xc0, !PT                 
+0x79a4fb28a8b0           UIADD3 UR7, UR5, UR7, URZ                               
+0x79a4fb28a8c0           UIADD3 UR5, UP0, UR6, UR8, URZ                          
+0x79a4fb28a8d0           USHF.L.U64.HI UR7, UR4, 0x1, UR7                        
+0x79a4fb28a8e0           UIADD3.X UR4, UR7, UR9, URZ, UP0, !UPT                  
+0x79a4fb28a8f0           MOV R2, UR5                                             
+0x79a4fb28a900           ULDC.64 UR8, c[0x0][0x118]                              
+0x79a4fb28a910           MOV R3, UR4                                             
+0x79a4fb28a920           ULDC.64 UR4, c[0x0][0x168]                              
+0x79a4fb28a930           IMAD.WIDE.U32 R2, R25, 0x2, R2                          
+0x79a4fb28a940           LDG.E.128 R20, [R2.64]                                  
+0x79a4fb28a950           LDG.E.128 R4, [R2.64+0x1000]                            
+0x79a4fb28a960           UIADD3 UR4, UP0, UR6, UR4, URZ                          
+0x79a4fb28a970           UIADD3.X UR5, UR7, UR5, URZ, UP0, !UPT                  
+0x79a4fb28a980           MOV R8, UR4                                             
+0x79a4fb28a990           MOV R9, UR5                                             
+0x79a4fb28a9a0           ULDC.64 UR4, c[0x0][0x170]                              
+0x79a4fb28a9b0           IMAD.WIDE.U32 R8, R25, 0x2, R8                          
+0x79a4fb28a9c0           LDG.E.128 R12, [R8.64]                                  
+0x79a4fb28a9d0           UIADD3 UR4, UP0, UR6, UR4, URZ                          
+0x79a4fb28a9e0           UIADD3.X UR5, UR7, UR5, URZ, UP0, !UPT                  
+0x79a4fb28a9f0           HADD2.F32 R24, -RZ, R20.H1_H1                           
+0x79a4fb28aa00           HADD2.F32 R0, -RZ, R20.H0_H0                            
+0x79a4fb28aa10           HADD2.F32 R19, -RZ, R21.H1_H1                           
+0x79a4fb28aa20           FFMA R10, R24, -c[0x0][0x17c], RZ                       
+0x79a4fb28aa30           HADD2.F32 R18, -RZ, R22.H1_H1                           
+0x79a4fb28aa40           FFMA R2, R0, -c[0x0][0x17c], RZ                         
+0x79a4fb28aa50           HADD2.F32 R17, -RZ, R22.H0_H0                           
+0x79a4fb28aa60           FMUL R20, R10, 1.4426950216293334961                    
+0x79a4fb28aa70           FFMA R3, R19, -c[0x0][0x17c], RZ                        
+0x79a4fb28aa80           LDG.E.128 R8, [R8.64+0x1000]                            
+0x79a4fb28aa90           FMUL R16, R2, 1.4426950216293334961                     
+0x79a4fb28aaa0           HADD2.F32 R2, -RZ, R21.H0_H0                            
+0x79a4fb28aab0           FSETP.GEU.AND P3, PT, R20, -126, PT                     
+0x79a4fb28aac0           FMUL R27, R3, 1.4426950216293334961                     
+0x79a4fb28aad0           FSETP.GEU.AND P1, PT, R16, -126, PT                     
+0x79a4fb28aae0           FFMA R3, R2, -c[0x0][0x17c], RZ                         
+0x79a4fb28aaf0           FSETP.GEU.AND P0, PT, R27, -126, PT                     
+0x79a4fb28ab00           FMUL R26, R3, 1.4426950216293334961                     
+0x79a4fb28ab10           FFMA R3, R18, -c[0x0][0x17c], RZ                        
+0x79a4fb28ab20     @!P3  FMUL R20, R20, 0.5                                      
+0x79a4fb28ab30           FSETP.GEU.AND P2, PT, R26, -126, PT                     
+0x79a4fb28ab40           FMUL R30, R3, 1.4426950216293334961                     
+0x79a4fb28ab50     @!P1  FMUL R16, R16, 0.5                                      
+0x79a4fb28ab60           MUFU.EX2 R20, R20                                       
+0x79a4fb28ab70           FFMA R28, R17, -c[0x0][0x17c], RZ                       
+0x79a4fb28ab80           HADD2.F32 R3, -RZ, R23.H0_H0                            
+0x79a4fb28ab90     @!P0  FMUL R27, R27, 0.5                                      
+0x79a4fb28aba0           MUFU.EX2 R21, R16                                       
+0x79a4fb28abb0           FMUL R29, R28, 1.4426950216293334961                    
+0x79a4fb28abc0           HADD2.F32 R16, -RZ, R23.H1_H1                           
+0x79a4fb28abd0           MUFU.EX2 R22, R27                                       
+0x79a4fb28abe0           FFMA R28, R3, -c[0x0][0x17c], RZ                        
+0x79a4fb28abf0           FFMA R23, R16, -c[0x0][0x17c], RZ                       
+0x79a4fb28ac00           FSETP.GEU.AND P6, PT, R30, -126, PT                     
+0x79a4fb28ac10     @!P2  FMUL R26, R26, 0.5                                      
+0x79a4fb28ac20           FMUL R27, R23, 1.4426950216293334961                    
+0x79a4fb28ac30           FMUL R32, R28, 1.4426950216293334961                    
+0x79a4fb28ac40     @!P3  FMUL R20, R20, R20                                      
+0x79a4fb28ac50           FSETP.GEU.AND P3, PT, R27, -126, PT                     
+0x79a4fb28ac60           MUFU.EX2 R26, R26                                       
+0x79a4fb28ac70           FSETP.GEU.AND P4, PT, R32, -126, PT                     
+0x79a4fb28ac80     @!P6  FMUL R30, R30, 0.5                                      
+0x79a4fb28ac90     @!P0  FMUL R22, R22, R22                                      
+0x79a4fb28aca0           MUFU.EX2 R28, R30                                       
+0x79a4fb28acb0           FADD R22, R22, 1                                        
+0x79a4fb28acc0     @!P3  FMUL R27, R27, 0.5                                      
+0x79a4fb28acd0     @!P4  FMUL R32, R32, 0.5                                      
+0x79a4fb28ace0           FSETP.GEU.AND P5, PT, R29, -126, PT                     
+0x79a4fb28acf0     @!P2  FMUL R26, R26, R26                                      
+0x79a4fb28ad00           MUFU.EX2 R27, R27                                       
+0x79a4fb28ad10           FSETP.GT.AND P2, PT, R22, 8.50705917302346158658e+37, PT
+0x79a4fb28ad20           FADD R20, R20, 1                                        
+0x79a4fb28ad30           MUFU.EX2 R32, R32                                       
+0x79a4fb28ad40           FADD R26, R26, 1                                        
+0x79a4fb28ad50     @!P1  FMUL R21, R21, R21                                      
+0x79a4fb28ad60           FSETP.GT.AND P1, PT, R20, 8.50705917302346158658e+37, PT
+0x79a4fb28ad70     @!P6  FMUL R28, R28, R28                                      
+0x79a4fb28ad80     @!P5  FMUL R29, R29, 0.5                                      
+0x79a4fb28ad90           FSETP.GT.AND P6, PT, R26, 8.50705917302346158658e+37, PT
+0x79a4fb28ada0     @P2   FMUL R22, R22, 0.25                                     
+0x79a4fb28adb0           FADD R28, R28, 1                                        
+0x79a4fb28adc0     @!P3  FMUL R27, R27, R27                                      
+0x79a4fb28add0           FADD R21, R21, 1                                        
+0x79a4fb28ade0           MUFU.EX2 R29, R29                                       
+0x79a4fb28adf0           FADD R27, R27, 1                                        
+0x79a4fb28ae00     @!P4  FMUL R32, R32, R32                                      
+0x79a4fb28ae10           FSETP.GT.AND P4, PT, R28, 8.50705917302346158658e+37, PT
+0x79a4fb28ae20           MUFU.RCP R31, R22                                       
+0x79a4fb28ae30           FSETP.GT.AND P0, PT, R21, 8.50705917302346158658e+37, PT
+0x79a4fb28ae40     @P1   FMUL R20, R20, 0.25                                     
+0x79a4fb28ae50           MOV R22, 0x3e800000                                     
+0x79a4fb28ae60     @P6   FMUL R26, R26, 0.25                                     
+0x79a4fb28ae70           FSEL R34, R22, 1, P1                                    
+0x79a4fb28ae80           FSETP.GT.AND P1, PT, R27, 8.50705917302346158658e+37, PT
+0x79a4fb28ae90           MUFU.RCP R26, R26                                       
+0x79a4fb28aea0     @P4   FMUL R28, R28, 0.25                                     
+0x79a4fb28aeb0     @!P5  FMUL R29, R29, R29                                      
+0x79a4fb28aec0     @P0   FMUL R21, R21, 0.25                                     
+0x79a4fb28aed0           MUFU.RCP R23, R20                                       
+0x79a4fb28aee0           FADD R29, R29, 1                                        
+0x79a4fb28aef0     @P1   FMUL R27, R27, 0.25                                     
+0x79a4fb28af00           MUFU.RCP R28, R28                                       
+0x79a4fb28af10           FSETP.GT.AND P5, PT, R29, 8.50705917302346158658e+37, PT
+0x79a4fb28af20           FSEL R33, R22, 1, P6                                    
+0x79a4fb28af30           MUFU.RCP R30, R21                                       
+0x79a4fb28af40           FADD R32, R32, 1                                        
+0x79a4fb28af50           MOV R20, UR4                                            
+0x79a4fb28af60           FMUL R26, R26, R33                                      
+0x79a4fb28af70           MUFU.RCP R27, R27                                       
+0x79a4fb28af80           MOV R21, UR5                                            
+0x79a4fb28af90           FMUL R23, R23, R34                                      
+0x79a4fb28afa0           FSEL R33, R22, 1, P4                                    
+0x79a4fb28afb0           FMUL R24, R24, c[0x0][0x17c]                            
+0x79a4fb28afc0           FSETP.GT.AND P3, PT, R32, 8.50705917302346158658e+37, PT
+0x79a4fb28afd0           IMAD.WIDE.U32 R20, R25, 0x2, R20                        
+0x79a4fb28afe0           FSEL R25, R22, 1, P0                                    
+0x79a4fb28aff0           FMUL R23, R24, R23                                      
+0x79a4fb28b000           FMUL R28, R28, R33                                      
+0x79a4fb28b010           FSEL R24, R22, 1, P1                                    
+0x79a4fb28b020           FMUL R33, R0, c[0x0][0x17c]                             
+0x79a4fb28b030     @P5   FMUL R29, R29, 0.25                                     
+0x79a4fb28b040           FMUL R30, R30, R25                                      
+0x79a4fb28b050           HADD2.F32 R0, -RZ, R4.H1_H1                             
+0x79a4fb28b060           FMUL R27, R27, R24                                      
+0x79a4fb28b070           FMUL R24, R33, R30                                      
+0x79a4fb28b080           MUFU.RCP R29, R29                                       
+0x79a4fb28b090           FFMA R30, R0, -c[0x0][0x17c], RZ                        
+0x79a4fb28b0a0     @P3   FMUL R32, R32, 0.25                                     
+0x79a4fb28b0b0           FSEL R34, R22, 1, P2                                    
+0x79a4fb28b0c0           FMUL R30, R30, 1.4426950216293334961                    
+0x79a4fb28b0d0           MUFU.RCP R25, R32                                       
+0x79a4fb28b0e0           FMUL R31, R31, R34                                      
+0x79a4fb28b0f0           FSETP.GEU.AND P2, PT, R30, -126, PT                     
+0x79a4fb28b100           FMUL R33, R18, c[0x0][0x17c]                            
+0x79a4fb28b110           FSEL R34, R22, 1, P5                                    
+0x79a4fb28b120           FMUL R32, R19, c[0x0][0x17c]                            
+0x79a4fb28b130           FMUL R19, R32, R31                                      
+0x79a4fb28b140           FMUL R31, R2, c[0x0][0x17c]                             
+0x79a4fb28b150           HADD2.F32 R2, -RZ, R4.H0_H0                             
+0x79a4fb28b160           FMUL R18, R17, c[0x0][0x17c]                            
+0x79a4fb28b170           FMUL R29, R29, R34                                      
+0x79a4fb28b180           FMUL R17, R33, R28                                      
+0x79a4fb28b190           HADD2.F32 R4, -RZ, R5.H1_H1                             
+0x79a4fb28b1a0           FFMA R28, R2, -c[0x0][0x17c], RZ                        
+0x79a4fb28b1b0           HADD2.F32 R5, -RZ, R5.H0_H0                             
+0x79a4fb28b1c0           FMUL R18, R18, R29                                      
+0x79a4fb28b1d0           FMUL R32, R3, c[0x0][0x17c]                             
+0x79a4fb28b1e0           FMUL R29, R28, 1.4426950216293334961                    
+0x79a4fb28b1f0     @!P2  FMUL R30, R30, 0.5                                      
+0x79a4fb28b200           FMUL R28, R16, c[0x0][0x17c]                            
+0x79a4fb28b210           HADD2.F32 R3, -RZ, R6.H1_H1                             
+0x79a4fb28b220           FMUL R26, R31, R26                                      
+0x79a4fb28b230           FFMA R16, R5, -c[0x0][0x17c], RZ                        
+0x79a4fb28b240           FFMA R31, R4, -c[0x0][0x17c], RZ                        
+0x79a4fb28b250           FSEL R36, R22, 1, P3                                    
+0x79a4fb28b260           FMUL R28, R28, R27                                      
+0x79a4fb28b270           FMUL R27, R16, 1.4426950216293334961                    
+0x79a4fb28b280           MUFU.EX2 R30, R30                                       
+0x79a4fb28b290           FFMA R33, R3, -c[0x0][0x17c], RZ                        
+0x79a4fb28b2a0           FMUL R31, R31, 1.4426950216293334961                    
+0x79a4fb28b2b0           HADD2.F32 R16, -RZ, R6.H0_H0                            
+0x79a4fb28b2c0           FMUL R25, R25, R36                                      
+0x79a4fb28b2d0           HADD2.F32 R6, -RZ, R7.H0_H0                             
+0x79a4fb28b2e0           FSETP.GEU.AND P1, PT, R29, -126, PT                     
+0x79a4fb28b2f0           HADD2.F32 R7, -RZ, R7.H1_H1                             
+0x79a4fb28b300           FMUL R33, R33, 1.4426950216293334961                    
+0x79a4fb28b310           FSETP.GEU.AND P0, PT, R31, -126, PT                     
+0x79a4fb28b320           FMUL R25, R32, R25                                      
+0x79a4fb28b330           FFMA R32, R7, -c[0x0][0x17c], RZ                        
+0x79a4fb28b340           FSETP.GEU.AND P5, PT, R33, -126, PT                     
+0x79a4fb28b350           FFMA R34, R16, -c[0x0][0x17c], RZ                       
+0x79a4fb28b360           F2FP.PACK_AB R19, R19, R26                              
+0x79a4fb28b370           FFMA R26, R6, -c[0x0][0x17c], RZ                        
+0x79a4fb28b380           FSETP.GEU.AND P3, PT, R27, -126, PT                     
+0x79a4fb28b390           FMUL R32, R32, 1.4426950216293334961                    
+0x79a4fb28b3a0           FMUL R34, R34, 1.4426950216293334961                    
+0x79a4fb28b3b0           FMUL R26, R26, 1.4426950216293334961                    
+0x79a4fb28b3c0     @!P1  FMUL R29, R29, 0.5                                      
+0x79a4fb28b3d0     @!P2  FMUL R30, R30, R30                                      
+0x79a4fb28b3e0           FSETP.GEU.AND P2, PT, R32, -126, PT                     
+0x79a4fb28b3f0     @!P0  FMUL R31, R31, 0.5                                      
+0x79a4fb28b400           FSETP.GEU.AND P6, PT, R34, -126, PT                     
+0x79a4fb28b410           FSETP.GEU.AND P4, PT, R26, -126, PT                     
+0x79a4fb28b420           MUFU.EX2 R29, R29                                       
+0x79a4fb28b430           F2FP.PACK_AB R23, R23, R24                              
+0x79a4fb28b440     @!P5  FMUL R33, R33, 0.5                                      
+0x79a4fb28b450     @!P3  FMUL R27, R27, 0.5                                      
+0x79a4fb28b460           MUFU.EX2 R24, R31                                       
+0x79a4fb28b470     @!P2  FMUL R32, R32, 0.5                                      
+0x79a4fb28b480     @!P6  FMUL R34, R34, 0.5                                      
+0x79a4fb28b490           MUFU.EX2 R33, R33                                       
+0x79a4fb28b4a0     @!P4  FMUL R26, R26, 0.5                                      
+0x79a4fb28b4b0           FADD R36, R30, 1                                        
+0x79a4fb28b4c0           MUFU.EX2 R27, R27                                       
+0x79a4fb28b4d0     @!P1  FMUL R29, R29, R29                                      
+0x79a4fb28b4e0     @!P0  FMUL R24, R24, R24                                      
+0x79a4fb28b4f0           FSETP.GT.AND P1, PT, R36, 8.50705917302346158658e+37, PT
+0x79a4fb28b500           MUFU.EX2 R32, R32                                       
+0x79a4fb28b510           FADD R35, R29, 1                                        
+0x79a4fb28b520           FADD R29, R24, 1                                        
+0x79a4fb28b530           MUFU.EX2 R31, R34                                       
+0x79a4fb28b540     @!P5  FMUL R33, R33, R33                                      
+0x79a4fb28b550           MUFU.EX2 R30, R26                                       
+0x79a4fb28b560           FSETP.GT.AND P0, PT, R35, 8.50705917302346158658e+37, PT
+0x79a4fb28b570     @!P3  FMUL R27, R27, R27                                      
+0x79a4fb28b580           FSETP.GT.AND P3, PT, R29, 8.50705917302346158658e+37, PT
+0x79a4fb28b590           FADD R33, R33, 1                                        
+0x79a4fb28b5a0     @!P2  FMUL R32, R32, R32                                      
+0x79a4fb28b5b0           FADD R34, R27, 1                                        
+0x79a4fb28b5c0     @P1   FMUL R36, R36, 0.25                                     
+0x79a4fb28b5d0     @!P6  FMUL R31, R31, R31                                      
+0x79a4fb28b5e0           FSETP.GT.AND P5, PT, R33, 8.50705917302346158658e+37, PT
+0x79a4fb28b5f0           HMUL2 R12, R12, R23                                     
+0x79a4fb28b600           FSETP.GT.AND P6, PT, R34, 8.50705917302346158658e+37, PT
+0x79a4fb28b610           FADD R23, R32, 1                                        
+0x79a4fb28b620     @!P4  FMUL R30, R30, R30                                      
+0x79a4fb28b630           FADD R27, R31, 1                                        
+0x79a4fb28b640           MUFU.RCP R24, R36                                       
+0x79a4fb28b650           FADD R30, R30, 1                                        
+0x79a4fb28b660           HMUL2 R13, R13, R19                                     
+0x79a4fb28b670     @P0   FMUL R35, R35, 0.25                                     
+0x79a4fb28b680           FSEL R19, R22, 1, P1                                    
+0x79a4fb28b690     @P3   FMUL R29, R29, 0.25                                     
+0x79a4fb28b6a0           FSETP.GT.AND P1, PT, R23, 8.50705917302346158658e+37, PT
+0x79a4fb28b6b0           FSETP.GT.AND P4, PT, R27, 8.50705917302346158658e+37, PT
+0x79a4fb28b6c0           FSETP.GT.AND P2, PT, R30, 8.50705917302346158658e+37, PT
+0x79a4fb28b6d0           MUFU.RCP R26, R35                                       
+0x79a4fb28b6e0     @P5   FMUL R33, R33, 0.25                                     
+0x79a4fb28b6f0     @P6   FMUL R34, R34, 0.25                                     
+0x79a4fb28b700           MUFU.RCP R29, R29                                       
+0x79a4fb28b710           FMUL R24, R24, R19                                      
+0x79a4fb28b720     @P1   FMUL R23, R23, 0.25                                     
+0x79a4fb28b730     @P4   FMUL R27, R27, 0.25                                     
+0x79a4fb28b740           MUFU.RCP R32, R33                                       
+0x79a4fb28b750     @P2   FMUL R30, R30, 0.25                                     
+0x79a4fb28b760           FSEL R19, R22, 1, P0                                    
+0x79a4fb28b770           MUFU.RCP R31, R34                                       
+0x79a4fb28b780           FMUL R26, R26, R19                                      
+0x79a4fb28b790           FSEL R19, R22, 1, P5                                    
+0x79a4fb28b7a0           FSEL R34, R22, 1, P3                                    
+0x79a4fb28b7b0           MUFU.RCP R23, R23                                       
+0x79a4fb28b7c0           FMUL R32, R32, R19                                      
+0x79a4fb28b7d0           FMUL R29, R29, R34                                      
+0x79a4fb28b7e0           FSEL R34, R22, 1, P6                                    
+0x79a4fb28b7f0           MUFU.RCP R27, R27                                       
+0x79a4fb28b800           FMUL R19, R0, c[0x0][0x17c]                             
+0x79a4fb28b810           MUFU.RCP R30, R30                                       
+0x79a4fb28b820           FMUL R31, R31, R34                                      
+0x79a4fb28b830           FSEL R34, R22, 1, P4                                    
+0x79a4fb28b840           FMUL R24, R19, R24                                      
+0x79a4fb28b850           FSEL R33, R22, 1, P2                                    
+0x79a4fb28b860           FMUL R19, R2, c[0x0][0x17c]                             
+0x79a4fb28b870           FSEL R22, R22, 1, P1                                    
+0x79a4fb28b880           FMUL R2, R5, c[0x0][0x17c]                              
+0x79a4fb28b890           FMUL R5, R3, c[0x0][0x17c]                              
+0x79a4fb28b8a0           FMUL R3, R19, R26                                       
+0x79a4fb28b8b0           FMUL R27, R27, R34                                      
+0x79a4fb28b8c0           FMUL R0, R23, R22                                       
+0x79a4fb28b8d0           FMUL R4, R4, c[0x0][0x17c]                              
+0x79a4fb28b8e0           FMUL R16, R16, c[0x0][0x17c]                            
+0x79a4fb28b8f0           FMUL R23, R6, c[0x0][0x17c]                             
+0x79a4fb28b900           FMUL R19, R7, c[0x0][0x17c]                             
+0x79a4fb28b910           FMUL R30, R30, R33                                      
+0x79a4fb28b920           FMUL R29, R4, R29                                       
+0x79a4fb28b930           FMUL R2, R2, R31                                        
+0x79a4fb28b940           FMUL R5, R5, R32                                        
+0x79a4fb28b950           FMUL R16, R16, R27                                      
+0x79a4fb28b960           FMUL R23, R23, R30                                      
+0x79a4fb28b970           FMUL R0, R19, R0                                        
+0x79a4fb28b980           F2FP.PACK_AB R7, R17, R18                               
+0x79a4fb28b990           F2FP.PACK_AB R25, R28, R25                              
+0x79a4fb28b9a0           F2FP.PACK_AB R4, R24, R3                                
+0x79a4fb28b9b0           F2FP.PACK_AB R2, R29, R2                                
+0x79a4fb28b9c0           F2FP.PACK_AB R5, R5, R16                                
+0x79a4fb28b9d0           F2FP.PACK_AB R0, R0, R23                                
+0x79a4fb28b9e0           HMUL2 R14, R14, R7                                      
+0x79a4fb28b9f0           HMUL2 R15, R15, R25                                     
+0x79a4fb28ba00           HMUL2 R8, R8, R4                                        
+0x79a4fb28ba10           HMUL2 R9, R9, R2                                        
+0x79a4fb28ba20           HMUL2 R10, R10, R5                                      
+0x79a4fb28ba30           HMUL2 R11, R11, R0                                      
+0x79a4fb28ba40           STG.E.128 [R20.64], R12                                 
+0x79a4fb28ba50           STG.E.128 [R20.64+0x1000], R8                           
+0x79a4fb28ba60           EXIT                                                    
+0x79a4fb28ba70           BRA 0x79a4fb28ba70                                      
+0x79a4fb28ba80           NOP                                                     
+0x79a4fb28ba90           NOP                                                     
+0x79a4fb28baa0           NOP                                                     
+0x79a4fb28bab0           NOP                                                     
+0x79a4fb28bac0           NOP                                                     
+0x79a4fb28bad0           NOP                                                     
+0x79a4fb28bae0           NOP                                                     
+0x79a4fb28baf0           NOP                                                     

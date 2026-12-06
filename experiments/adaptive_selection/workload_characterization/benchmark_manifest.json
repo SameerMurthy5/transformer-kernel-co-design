@@ -1,0 +1,3242 @@
+[
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 16,
+    "width": 256,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/decode": 12
+    },
+    "id": "rmsnorm-001"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 8,
+    "width": 256,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/decode": 12
+    },
+    "id": "rmsnorm-002"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 1,
+    "width": 2560,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/decode": 27
+    },
+    "id": "rmsnorm-003"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 2,
+    "width": 2560,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/decode": 27
+    },
+    "id": "rmsnorm-004"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 4,
+    "width": 2560,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/decode": 27
+    },
+    "id": "rmsnorm-005"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 32,
+    "width": 256,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/decode": 6
+    },
+    "id": "rmsnorm-006"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 4,
+    "width": 256,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/decode": 6
+    },
+    "id": "rmsnorm-007"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 1024,
+    "width": 256,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": {
+      "shape": [
+        1,
+        8,
+        128,
+        256
+      ],
+      "stride": [
+        262144,
+        256,
+        2048,
+        1
+      ]
+    },
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/prefill": 2
+    },
+    "id": "rmsnorm-008"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 16384,
+    "width": 256,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": {
+      "shape": [
+        4,
+        8,
+        512,
+        256
+      ],
+      "stride": [
+        1048576,
+        256,
+        2048,
+        1
+      ]
+    },
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/prefill": 2
+    },
+    "id": "rmsnorm-009"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 2056,
+    "width": 256,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": {
+      "shape": [
+        2,
+        4,
+        257,
+        256
+      ],
+      "stride": [
+        263168,
+        256,
+        1024,
+        1
+      ]
+    },
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/prefill": 2
+    },
+    "id": "rmsnorm-010"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 4112,
+    "width": 256,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": {
+      "shape": [
+        2,
+        8,
+        257,
+        256
+      ],
+      "stride": [
+        526336,
+        256,
+        2048,
+        1
+      ]
+    },
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/prefill": 2
+    },
+    "id": "rmsnorm-011"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 512,
+    "width": 256,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": {
+      "shape": [
+        1,
+        4,
+        128,
+        256
+      ],
+      "stride": [
+        131072,
+        256,
+        1024,
+        1
+      ]
+    },
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/prefill": 2
+    },
+    "id": "rmsnorm-012"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 8192,
+    "width": 256,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": {
+      "shape": [
+        4,
+        4,
+        512,
+        256
+      ],
+      "stride": [
+        524288,
+        256,
+        1024,
+        1
+      ]
+    },
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/prefill": 2
+    },
+    "id": "rmsnorm-013"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 128,
+    "width": 2560,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/prefill": 9
+    },
+    "id": "rmsnorm-014"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 2048,
+    "width": 2560,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/prefill": 9
+    },
+    "id": "rmsnorm-015"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 514,
+    "width": 2560,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/prefill": 9
+    },
+    "id": "rmsnorm-016"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 16,
+    "width": 256,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/decode": 12
+    },
+    "id": "rmsnorm-017"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 8,
+    "width": 256,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/decode": 12
+    },
+    "id": "rmsnorm-018"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 1,
+    "width": 2560,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/decode": 27
+    },
+    "id": "rmsnorm-019"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 2,
+    "width": 2560,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/decode": 27
+    },
+    "id": "rmsnorm-020"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 4,
+    "width": 2560,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/decode": 27
+    },
+    "id": "rmsnorm-021"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 32,
+    "width": 256,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/decode": 6
+    },
+    "id": "rmsnorm-022"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 4,
+    "width": 256,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/decode": 6
+    },
+    "id": "rmsnorm-023"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 1024,
+    "width": 256,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": {
+      "shape": [
+        1,
+        8,
+        128,
+        256
+      ],
+      "stride": [
+        262144,
+        256,
+        2048,
+        1
+      ]
+    },
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/prefill": 2
+    },
+    "id": "rmsnorm-024"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 16384,
+    "width": 256,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": {
+      "shape": [
+        4,
+        8,
+        512,
+        256
+      ],
+      "stride": [
+        1048576,
+        256,
+        2048,
+        1
+      ]
+    },
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/prefill": 2
+    },
+    "id": "rmsnorm-025"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 2056,
+    "width": 256,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": {
+      "shape": [
+        2,
+        4,
+        257,
+        256
+      ],
+      "stride": [
+        263168,
+        256,
+        1024,
+        1
+      ]
+    },
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/prefill": 2
+    },
+    "id": "rmsnorm-026"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 4112,
+    "width": 256,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": {
+      "shape": [
+        2,
+        8,
+        257,
+        256
+      ],
+      "stride": [
+        526336,
+        256,
+        2048,
+        1
+      ]
+    },
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/prefill": 2
+    },
+    "id": "rmsnorm-027"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 512,
+    "width": 256,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": {
+      "shape": [
+        1,
+        4,
+        128,
+        256
+      ],
+      "stride": [
+        131072,
+        256,
+        1024,
+        1
+      ]
+    },
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/prefill": 2
+    },
+    "id": "rmsnorm-028"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 8192,
+    "width": 256,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": {
+      "shape": [
+        4,
+        4,
+        512,
+        256
+      ],
+      "stride": [
+        524288,
+        256,
+        1024,
+        1
+      ]
+    },
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/prefill": 2
+    },
+    "id": "rmsnorm-029"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 128,
+    "width": 2560,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/prefill": 9
+    },
+    "id": "rmsnorm-030"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 2048,
+    "width": 2560,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/prefill": 9
+    },
+    "id": "rmsnorm-031"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 514,
+    "width": 2560,
+    "epsilon": 1e-06,
+    "casting": "gemma",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "gemma3_text/prefill": 9
+    },
+    "id": "rmsnorm-032"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 1,
+    "width": 4096,
+    "epsilon": 1e-05,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "llama/decode": 15
+    },
+    "id": "rmsnorm-033"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 2,
+    "width": 4096,
+    "epsilon": 1e-05,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "llama/decode": 15
+    },
+    "id": "rmsnorm-034"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 4,
+    "width": 4096,
+    "epsilon": 1e-05,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "llama/decode": 15
+    },
+    "id": "rmsnorm-035"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 128,
+    "width": 4096,
+    "epsilon": 1e-05,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "llama/prefill": 5
+    },
+    "id": "rmsnorm-036"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 2048,
+    "width": 4096,
+    "epsilon": 1e-05,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "llama/prefill": 5
+    },
+    "id": "rmsnorm-037"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 514,
+    "width": 4096,
+    "epsilon": 1e-05,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "llama/prefill": 5
+    },
+    "id": "rmsnorm-038"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 16,
+    "width": 128,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/decode": 12
+    },
+    "id": "rmsnorm-039"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 32,
+    "width": 128,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/decode": 12
+    },
+    "id": "rmsnorm-040"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 1,
+    "width": 1024,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/decode": 15
+    },
+    "id": "rmsnorm-041"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 2,
+    "width": 1024,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/decode": 15
+    },
+    "id": "rmsnorm-042"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 4,
+    "width": 1024,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/decode": 15
+    },
+    "id": "rmsnorm-043"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 64,
+    "width": 128,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/decode": 6
+    },
+    "id": "rmsnorm-044"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 8,
+    "width": 128,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/decode": 6
+    },
+    "id": "rmsnorm-045"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 1024,
+    "width": 128,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "rmsnorm-046"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 16384,
+    "width": 128,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "rmsnorm-047"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 2048,
+    "width": 128,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "rmsnorm-048"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 32768,
+    "width": 128,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "rmsnorm-049"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 4112,
+    "width": 128,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "rmsnorm-050"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 8224,
+    "width": 128,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "rmsnorm-051"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 514,
+    "width": 1024,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 5
+    },
+    "id": "rmsnorm-052"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 1,
+    "width": 4096,
+    "epsilon": 1e-05,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "llama/decode": 15
+    },
+    "id": "rmsnorm-053"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 2,
+    "width": 4096,
+    "epsilon": 1e-05,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "llama/decode": 15
+    },
+    "id": "rmsnorm-054"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 4,
+    "width": 4096,
+    "epsilon": 1e-05,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "llama/decode": 15
+    },
+    "id": "rmsnorm-055"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 128,
+    "width": 4096,
+    "epsilon": 1e-05,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "llama/prefill": 5
+    },
+    "id": "rmsnorm-056"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 2048,
+    "width": 4096,
+    "epsilon": 1e-05,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "llama/prefill": 5
+    },
+    "id": "rmsnorm-057"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 514,
+    "width": 4096,
+    "epsilon": 1e-05,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "llama/prefill": 5
+    },
+    "id": "rmsnorm-058"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 16,
+    "width": 128,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/decode": 12
+    },
+    "id": "rmsnorm-059"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 32,
+    "width": 128,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/decode": 12
+    },
+    "id": "rmsnorm-060"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 1,
+    "width": 1024,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/decode": 15
+    },
+    "id": "rmsnorm-061"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 2,
+    "width": 1024,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/decode": 15
+    },
+    "id": "rmsnorm-062"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 4,
+    "width": 1024,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/decode": 15
+    },
+    "id": "rmsnorm-063"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 64,
+    "width": 128,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/decode": 6
+    },
+    "id": "rmsnorm-064"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 8,
+    "width": 128,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/decode": 6
+    },
+    "id": "rmsnorm-065"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 1024,
+    "width": 128,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "rmsnorm-066"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 16384,
+    "width": 128,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "rmsnorm-067"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 2048,
+    "width": 128,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "rmsnorm-068"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 32768,
+    "width": 128,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "rmsnorm-069"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 4112,
+    "width": 128,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "rmsnorm-070"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 8224,
+    "width": 128,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "rmsnorm-071"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 514,
+    "width": 1024,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 5
+    },
+    "id": "rmsnorm-072"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 128,
+    "width": 1024,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": true,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 5
+    },
+    "id": "rmsnorm-073"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "bf16",
+    "n": 2048,
+    "width": 1024,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": true,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 5
+    },
+    "id": "rmsnorm-074"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 128,
+    "width": 1024,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": true,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 5
+    },
+    "id": "rmsnorm-075"
+  },
+  {
+    "operator": "rmsnorm",
+    "dtype": "fp16",
+    "n": 2048,
+    "width": 1024,
+    "epsilon": 1e-06,
+    "casting": "llama",
+    "strided": null,
+    "covered": true,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 5
+    },
+    "id": "rmsnorm-076"
+  },
+  {
+    "operator": "rope",
+    "dtype": "bf16",
+    "q_shape": [
+      1,
+      32,
+      1,
+      128
+    ],
+    "k_shape": [
+      1,
+      8,
+      1,
+      128
+    ],
+    "q_stride": [
+      4096,
+      128,
+      4096,
+      1
+    ],
+    "k_stride": [
+      1024,
+      128,
+      1024,
+      1
+    ],
+    "layout": "both_singleton",
+    "cos_shape": [
+      1,
+      1,
+      128
+    ],
+    "cos_stride": [
+      128,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 128,
+    "frequencies": {
+      "llama/decode": 6
+    },
+    "id": "rope-001"
+  },
+  {
+    "operator": "rope",
+    "dtype": "bf16",
+    "q_shape": [
+      2,
+      32,
+      1,
+      128
+    ],
+    "k_shape": [
+      2,
+      8,
+      1,
+      128
+    ],
+    "q_stride": [
+      4096,
+      128,
+      4096,
+      1
+    ],
+    "k_stride": [
+      1024,
+      128,
+      1024,
+      1
+    ],
+    "layout": "both_singleton",
+    "cos_shape": [
+      1,
+      1,
+      128
+    ],
+    "cos_stride": [
+      128,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 257,
+    "frequencies": {
+      "llama/decode": 6
+    },
+    "id": "rope-002"
+  },
+  {
+    "operator": "rope",
+    "dtype": "bf16",
+    "q_shape": [
+      4,
+      32,
+      1,
+      128
+    ],
+    "k_shape": [
+      4,
+      8,
+      1,
+      128
+    ],
+    "q_stride": [
+      4096,
+      128,
+      4096,
+      1
+    ],
+    "k_stride": [
+      1024,
+      128,
+      1024,
+      1
+    ],
+    "layout": "both_singleton",
+    "cos_shape": [
+      1,
+      1,
+      128
+    ],
+    "cos_stride": [
+      128,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 512,
+    "frequencies": {
+      "llama/decode": 6
+    },
+    "id": "rope-003"
+  },
+  {
+    "operator": "rope",
+    "dtype": "bf16",
+    "q_shape": [
+      1,
+      16,
+      1,
+      128
+    ],
+    "k_shape": [
+      1,
+      8,
+      1,
+      128
+    ],
+    "q_stride": [
+      2048,
+      128,
+      2048,
+      1
+    ],
+    "k_stride": [
+      1024,
+      128,
+      1024,
+      1
+    ],
+    "layout": "both_singleton",
+    "cos_shape": [
+      1,
+      1,
+      128
+    ],
+    "cos_stride": [
+      128,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 128,
+    "frequencies": {
+      "qwen3/decode": 6
+    },
+    "id": "rope-004"
+  },
+  {
+    "operator": "rope",
+    "dtype": "bf16",
+    "q_shape": [
+      2,
+      16,
+      1,
+      128
+    ],
+    "k_shape": [
+      2,
+      8,
+      1,
+      128
+    ],
+    "q_stride": [
+      2048,
+      128,
+      2048,
+      1
+    ],
+    "k_stride": [
+      1024,
+      128,
+      1024,
+      1
+    ],
+    "layout": "both_singleton",
+    "cos_shape": [
+      1,
+      1,
+      128
+    ],
+    "cos_stride": [
+      128,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 257,
+    "frequencies": {
+      "qwen3/decode": 6
+    },
+    "id": "rope-005"
+  },
+  {
+    "operator": "rope",
+    "dtype": "bf16",
+    "q_shape": [
+      4,
+      16,
+      1,
+      128
+    ],
+    "k_shape": [
+      4,
+      8,
+      1,
+      128
+    ],
+    "q_stride": [
+      2048,
+      128,
+      2048,
+      1
+    ],
+    "k_stride": [
+      1024,
+      128,
+      1024,
+      1
+    ],
+    "layout": "both_singleton",
+    "cos_shape": [
+      1,
+      1,
+      128
+    ],
+    "cos_stride": [
+      128,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 512,
+    "frequencies": {
+      "qwen3/decode": 6
+    },
+    "id": "rope-006"
+  },
+  {
+    "operator": "rope",
+    "dtype": "fp16",
+    "q_shape": [
+      1,
+      32,
+      1,
+      128
+    ],
+    "k_shape": [
+      1,
+      8,
+      1,
+      128
+    ],
+    "q_stride": [
+      4096,
+      128,
+      4096,
+      1
+    ],
+    "k_stride": [
+      1024,
+      128,
+      1024,
+      1
+    ],
+    "layout": "both_singleton",
+    "cos_shape": [
+      1,
+      1,
+      128
+    ],
+    "cos_stride": [
+      128,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 128,
+    "frequencies": {
+      "llama/decode": 6
+    },
+    "id": "rope-007"
+  },
+  {
+    "operator": "rope",
+    "dtype": "fp16",
+    "q_shape": [
+      2,
+      32,
+      1,
+      128
+    ],
+    "k_shape": [
+      2,
+      8,
+      1,
+      128
+    ],
+    "q_stride": [
+      4096,
+      128,
+      4096,
+      1
+    ],
+    "k_stride": [
+      1024,
+      128,
+      1024,
+      1
+    ],
+    "layout": "both_singleton",
+    "cos_shape": [
+      1,
+      1,
+      128
+    ],
+    "cos_stride": [
+      128,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 257,
+    "frequencies": {
+      "llama/decode": 6
+    },
+    "id": "rope-008"
+  },
+  {
+    "operator": "rope",
+    "dtype": "fp16",
+    "q_shape": [
+      4,
+      32,
+      1,
+      128
+    ],
+    "k_shape": [
+      4,
+      8,
+      1,
+      128
+    ],
+    "q_stride": [
+      4096,
+      128,
+      4096,
+      1
+    ],
+    "k_stride": [
+      1024,
+      128,
+      1024,
+      1
+    ],
+    "layout": "both_singleton",
+    "cos_shape": [
+      1,
+      1,
+      128
+    ],
+    "cos_stride": [
+      128,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 512,
+    "frequencies": {
+      "llama/decode": 6
+    },
+    "id": "rope-009"
+  },
+  {
+    "operator": "rope",
+    "dtype": "fp16",
+    "q_shape": [
+      1,
+      16,
+      1,
+      128
+    ],
+    "k_shape": [
+      1,
+      8,
+      1,
+      128
+    ],
+    "q_stride": [
+      2048,
+      128,
+      2048,
+      1
+    ],
+    "k_stride": [
+      1024,
+      128,
+      1024,
+      1
+    ],
+    "layout": "both_singleton",
+    "cos_shape": [
+      1,
+      1,
+      128
+    ],
+    "cos_stride": [
+      128,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 128,
+    "frequencies": {
+      "qwen3/decode": 6
+    },
+    "id": "rope-010"
+  },
+  {
+    "operator": "rope",
+    "dtype": "fp16",
+    "q_shape": [
+      2,
+      16,
+      1,
+      128
+    ],
+    "k_shape": [
+      2,
+      8,
+      1,
+      128
+    ],
+    "q_stride": [
+      2048,
+      128,
+      2048,
+      1
+    ],
+    "k_stride": [
+      1024,
+      128,
+      1024,
+      1
+    ],
+    "layout": "both_singleton",
+    "cos_shape": [
+      1,
+      1,
+      128
+    ],
+    "cos_stride": [
+      128,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 257,
+    "frequencies": {
+      "qwen3/decode": 6
+    },
+    "id": "rope-011"
+  },
+  {
+    "operator": "rope",
+    "dtype": "fp16",
+    "q_shape": [
+      4,
+      16,
+      1,
+      128
+    ],
+    "k_shape": [
+      4,
+      8,
+      1,
+      128
+    ],
+    "q_stride": [
+      2048,
+      128,
+      2048,
+      1
+    ],
+    "k_stride": [
+      1024,
+      128,
+      1024,
+      1
+    ],
+    "layout": "both_singleton",
+    "cos_shape": [
+      1,
+      1,
+      128
+    ],
+    "cos_stride": [
+      128,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 512,
+    "frequencies": {
+      "qwen3/decode": 6
+    },
+    "id": "rope-012"
+  },
+  {
+    "operator": "rope",
+    "dtype": "bf16",
+    "q_shape": [
+      1,
+      8,
+      1,
+      256
+    ],
+    "k_shape": [
+      1,
+      4,
+      1,
+      256
+    ],
+    "q_stride": [
+      2048,
+      256,
+      2048,
+      1
+    ],
+    "k_stride": [
+      1024,
+      256,
+      1024,
+      1
+    ],
+    "layout": "both_singleton",
+    "cos_shape": [
+      1,
+      1,
+      256
+    ],
+    "cos_stride": [
+      256,
+      256,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 128,
+    "frequencies": {
+      "gemma3_text/decode": 6
+    },
+    "id": "rope-013"
+  },
+  {
+    "operator": "rope",
+    "dtype": "bf16",
+    "q_shape": [
+      2,
+      8,
+      1,
+      256
+    ],
+    "k_shape": [
+      2,
+      4,
+      1,
+      256
+    ],
+    "q_stride": [
+      2048,
+      256,
+      2048,
+      1
+    ],
+    "k_stride": [
+      1024,
+      256,
+      1024,
+      1
+    ],
+    "layout": "both_singleton",
+    "cos_shape": [
+      1,
+      1,
+      256
+    ],
+    "cos_stride": [
+      256,
+      256,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 257,
+    "frequencies": {
+      "gemma3_text/decode": 6
+    },
+    "id": "rope-014"
+  },
+  {
+    "operator": "rope",
+    "dtype": "bf16",
+    "q_shape": [
+      4,
+      8,
+      1,
+      256
+    ],
+    "k_shape": [
+      4,
+      4,
+      1,
+      256
+    ],
+    "q_stride": [
+      2048,
+      256,
+      2048,
+      1
+    ],
+    "k_stride": [
+      1024,
+      256,
+      1024,
+      1
+    ],
+    "layout": "both_singleton",
+    "cos_shape": [
+      1,
+      1,
+      256
+    ],
+    "cos_stride": [
+      256,
+      256,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 512,
+    "frequencies": {
+      "gemma3_text/decode": 6
+    },
+    "id": "rope-015"
+  },
+  {
+    "operator": "rope",
+    "dtype": "fp16",
+    "q_shape": [
+      1,
+      8,
+      1,
+      256
+    ],
+    "k_shape": [
+      1,
+      4,
+      1,
+      256
+    ],
+    "q_stride": [
+      2048,
+      256,
+      2048,
+      1
+    ],
+    "k_stride": [
+      1024,
+      256,
+      1024,
+      1
+    ],
+    "layout": "both_singleton",
+    "cos_shape": [
+      1,
+      1,
+      256
+    ],
+    "cos_stride": [
+      256,
+      256,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 128,
+    "frequencies": {
+      "gemma3_text/decode": 6
+    },
+    "id": "rope-016"
+  },
+  {
+    "operator": "rope",
+    "dtype": "fp16",
+    "q_shape": [
+      2,
+      8,
+      1,
+      256
+    ],
+    "k_shape": [
+      2,
+      4,
+      1,
+      256
+    ],
+    "q_stride": [
+      2048,
+      256,
+      2048,
+      1
+    ],
+    "k_stride": [
+      1024,
+      256,
+      1024,
+      1
+    ],
+    "layout": "both_singleton",
+    "cos_shape": [
+      1,
+      1,
+      256
+    ],
+    "cos_stride": [
+      256,
+      256,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 257,
+    "frequencies": {
+      "gemma3_text/decode": 6
+    },
+    "id": "rope-017"
+  },
+  {
+    "operator": "rope",
+    "dtype": "fp16",
+    "q_shape": [
+      4,
+      8,
+      1,
+      256
+    ],
+    "k_shape": [
+      4,
+      4,
+      1,
+      256
+    ],
+    "q_stride": [
+      2048,
+      256,
+      2048,
+      1
+    ],
+    "k_stride": [
+      1024,
+      256,
+      1024,
+      1
+    ],
+    "layout": "both_singleton",
+    "cos_shape": [
+      1,
+      1,
+      256
+    ],
+    "cos_stride": [
+      256,
+      256,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 512,
+    "frequencies": {
+      "gemma3_text/decode": 6
+    },
+    "id": "rope-018"
+  },
+  {
+    "operator": "rope",
+    "dtype": "bf16",
+    "q_shape": [
+      1,
+      16,
+      128,
+      128
+    ],
+    "k_shape": [
+      1,
+      8,
+      128,
+      128
+    ],
+    "q_stride": [
+      262144,
+      128,
+      2048,
+      1
+    ],
+    "k_stride": [
+      131072,
+      128,
+      1024,
+      1
+    ],
+    "layout": "bshd",
+    "cos_shape": [
+      1,
+      128,
+      128
+    ],
+    "cos_stride": [
+      16384,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 0,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "rope-019"
+  },
+  {
+    "operator": "rope",
+    "dtype": "fp16",
+    "q_shape": [
+      1,
+      16,
+      128,
+      128
+    ],
+    "k_shape": [
+      1,
+      8,
+      128,
+      128
+    ],
+    "q_stride": [
+      262144,
+      128,
+      2048,
+      1
+    ],
+    "k_stride": [
+      131072,
+      128,
+      1024,
+      1
+    ],
+    "layout": "bshd",
+    "cos_shape": [
+      1,
+      128,
+      128
+    ],
+    "cos_stride": [
+      16384,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 0,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "rope-020"
+  },
+  {
+    "operator": "rope",
+    "dtype": "bf16",
+    "q_shape": [
+      1,
+      32,
+      128,
+      128
+    ],
+    "k_shape": [
+      1,
+      8,
+      128,
+      128
+    ],
+    "q_stride": [
+      524288,
+      128,
+      4096,
+      1
+    ],
+    "k_stride": [
+      131072,
+      128,
+      1024,
+      1
+    ],
+    "layout": "bshd",
+    "cos_shape": [
+      1,
+      128,
+      128
+    ],
+    "cos_stride": [
+      16384,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": true,
+    "representative_position": 0,
+    "frequencies": {
+      "llama/prefill": 2
+    },
+    "id": "rope-021"
+  },
+  {
+    "operator": "rope",
+    "dtype": "fp16",
+    "q_shape": [
+      1,
+      32,
+      128,
+      128
+    ],
+    "k_shape": [
+      1,
+      8,
+      128,
+      128
+    ],
+    "q_stride": [
+      524288,
+      128,
+      4096,
+      1
+    ],
+    "k_stride": [
+      131072,
+      128,
+      1024,
+      1
+    ],
+    "layout": "bshd",
+    "cos_shape": [
+      1,
+      128,
+      128
+    ],
+    "cos_stride": [
+      16384,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": true,
+    "representative_position": 0,
+    "frequencies": {
+      "llama/prefill": 2
+    },
+    "id": "rope-022"
+  },
+  {
+    "operator": "rope",
+    "dtype": "bf16",
+    "q_shape": [
+      1,
+      8,
+      128,
+      256
+    ],
+    "k_shape": [
+      1,
+      4,
+      128,
+      256
+    ],
+    "q_stride": [
+      262144,
+      256,
+      2048,
+      1
+    ],
+    "k_stride": [
+      131072,
+      256,
+      1024,
+      1
+    ],
+    "layout": "bshd",
+    "cos_shape": [
+      1,
+      128,
+      256
+    ],
+    "cos_stride": [
+      32768,
+      256,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 0,
+    "frequencies": {
+      "gemma3_text/prefill": 2
+    },
+    "id": "rope-023"
+  },
+  {
+    "operator": "rope",
+    "dtype": "fp16",
+    "q_shape": [
+      1,
+      8,
+      128,
+      256
+    ],
+    "k_shape": [
+      1,
+      4,
+      128,
+      256
+    ],
+    "q_stride": [
+      262144,
+      256,
+      2048,
+      1
+    ],
+    "k_stride": [
+      131072,
+      256,
+      1024,
+      1
+    ],
+    "layout": "bshd",
+    "cos_shape": [
+      1,
+      128,
+      256
+    ],
+    "cos_stride": [
+      32768,
+      256,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 0,
+    "frequencies": {
+      "gemma3_text/prefill": 2
+    },
+    "id": "rope-024"
+  },
+  {
+    "operator": "rope",
+    "dtype": "bf16",
+    "q_shape": [
+      2,
+      32,
+      257,
+      128
+    ],
+    "k_shape": [
+      2,
+      8,
+      257,
+      128
+    ],
+    "q_stride": [
+      1052672,
+      128,
+      4096,
+      1
+    ],
+    "k_stride": [
+      263168,
+      128,
+      1024,
+      1
+    ],
+    "layout": "bshd",
+    "cos_shape": [
+      1,
+      257,
+      128
+    ],
+    "cos_stride": [
+      32896,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 0,
+    "frequencies": {
+      "llama/prefill": 2
+    },
+    "id": "rope-025"
+  },
+  {
+    "operator": "rope",
+    "dtype": "bf16",
+    "q_shape": [
+      2,
+      16,
+      257,
+      128
+    ],
+    "k_shape": [
+      2,
+      8,
+      257,
+      128
+    ],
+    "q_stride": [
+      526336,
+      128,
+      2048,
+      1
+    ],
+    "k_stride": [
+      263168,
+      128,
+      1024,
+      1
+    ],
+    "layout": "bshd",
+    "cos_shape": [
+      1,
+      257,
+      128
+    ],
+    "cos_stride": [
+      32896,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 0,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "rope-026"
+  },
+  {
+    "operator": "rope",
+    "dtype": "fp16",
+    "q_shape": [
+      2,
+      32,
+      257,
+      128
+    ],
+    "k_shape": [
+      2,
+      8,
+      257,
+      128
+    ],
+    "q_stride": [
+      1052672,
+      128,
+      4096,
+      1
+    ],
+    "k_stride": [
+      263168,
+      128,
+      1024,
+      1
+    ],
+    "layout": "bshd",
+    "cos_shape": [
+      1,
+      257,
+      128
+    ],
+    "cos_stride": [
+      32896,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 0,
+    "frequencies": {
+      "llama/prefill": 2
+    },
+    "id": "rope-027"
+  },
+  {
+    "operator": "rope",
+    "dtype": "fp16",
+    "q_shape": [
+      2,
+      16,
+      257,
+      128
+    ],
+    "k_shape": [
+      2,
+      8,
+      257,
+      128
+    ],
+    "q_stride": [
+      526336,
+      128,
+      2048,
+      1
+    ],
+    "k_stride": [
+      263168,
+      128,
+      1024,
+      1
+    ],
+    "layout": "bshd",
+    "cos_shape": [
+      1,
+      257,
+      128
+    ],
+    "cos_stride": [
+      32896,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 0,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "rope-028"
+  },
+  {
+    "operator": "rope",
+    "dtype": "bf16",
+    "q_shape": [
+      2,
+      8,
+      257,
+      256
+    ],
+    "k_shape": [
+      2,
+      4,
+      257,
+      256
+    ],
+    "q_stride": [
+      526336,
+      256,
+      2048,
+      1
+    ],
+    "k_stride": [
+      263168,
+      256,
+      1024,
+      1
+    ],
+    "layout": "bshd",
+    "cos_shape": [
+      1,
+      257,
+      256
+    ],
+    "cos_stride": [
+      65792,
+      256,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 0,
+    "frequencies": {
+      "gemma3_text/prefill": 2
+    },
+    "id": "rope-029"
+  },
+  {
+    "operator": "rope",
+    "dtype": "fp16",
+    "q_shape": [
+      2,
+      8,
+      257,
+      256
+    ],
+    "k_shape": [
+      2,
+      4,
+      257,
+      256
+    ],
+    "q_stride": [
+      526336,
+      256,
+      2048,
+      1
+    ],
+    "k_stride": [
+      263168,
+      256,
+      1024,
+      1
+    ],
+    "layout": "bshd",
+    "cos_shape": [
+      1,
+      257,
+      256
+    ],
+    "cos_stride": [
+      65792,
+      256,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 0,
+    "frequencies": {
+      "gemma3_text/prefill": 2
+    },
+    "id": "rope-030"
+  },
+  {
+    "operator": "rope",
+    "dtype": "bf16",
+    "q_shape": [
+      4,
+      16,
+      512,
+      128
+    ],
+    "k_shape": [
+      4,
+      8,
+      512,
+      128
+    ],
+    "q_stride": [
+      1048576,
+      128,
+      2048,
+      1
+    ],
+    "k_stride": [
+      524288,
+      128,
+      1024,
+      1
+    ],
+    "layout": "bshd",
+    "cos_shape": [
+      1,
+      512,
+      128
+    ],
+    "cos_stride": [
+      65536,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 0,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "rope-031"
+  },
+  {
+    "operator": "rope",
+    "dtype": "fp16",
+    "q_shape": [
+      4,
+      16,
+      512,
+      128
+    ],
+    "k_shape": [
+      4,
+      8,
+      512,
+      128
+    ],
+    "q_stride": [
+      1048576,
+      128,
+      2048,
+      1
+    ],
+    "k_stride": [
+      524288,
+      128,
+      1024,
+      1
+    ],
+    "layout": "bshd",
+    "cos_shape": [
+      1,
+      512,
+      128
+    ],
+    "cos_stride": [
+      65536,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 0,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "rope-032"
+  },
+  {
+    "operator": "rope",
+    "dtype": "bf16",
+    "q_shape": [
+      4,
+      32,
+      512,
+      128
+    ],
+    "k_shape": [
+      4,
+      8,
+      512,
+      128
+    ],
+    "q_stride": [
+      2097152,
+      128,
+      4096,
+      1
+    ],
+    "k_stride": [
+      524288,
+      128,
+      1024,
+      1
+    ],
+    "layout": "bshd",
+    "cos_shape": [
+      1,
+      512,
+      128
+    ],
+    "cos_stride": [
+      65536,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": true,
+    "representative_position": 0,
+    "frequencies": {
+      "llama/prefill": 2
+    },
+    "id": "rope-033"
+  },
+  {
+    "operator": "rope",
+    "dtype": "fp16",
+    "q_shape": [
+      4,
+      32,
+      512,
+      128
+    ],
+    "k_shape": [
+      4,
+      8,
+      512,
+      128
+    ],
+    "q_stride": [
+      2097152,
+      128,
+      4096,
+      1
+    ],
+    "k_stride": [
+      524288,
+      128,
+      1024,
+      1
+    ],
+    "layout": "bshd",
+    "cos_shape": [
+      1,
+      512,
+      128
+    ],
+    "cos_stride": [
+      65536,
+      128,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": true,
+    "representative_position": 0,
+    "frequencies": {
+      "llama/prefill": 2
+    },
+    "id": "rope-034"
+  },
+  {
+    "operator": "rope",
+    "dtype": "bf16",
+    "q_shape": [
+      4,
+      8,
+      512,
+      256
+    ],
+    "k_shape": [
+      4,
+      4,
+      512,
+      256
+    ],
+    "q_stride": [
+      1048576,
+      256,
+      2048,
+      1
+    ],
+    "k_stride": [
+      524288,
+      256,
+      1024,
+      1
+    ],
+    "layout": "bshd",
+    "cos_shape": [
+      1,
+      512,
+      256
+    ],
+    "cos_stride": [
+      131072,
+      256,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 0,
+    "frequencies": {
+      "gemma3_text/prefill": 2
+    },
+    "id": "rope-035"
+  },
+  {
+    "operator": "rope",
+    "dtype": "fp16",
+    "q_shape": [
+      4,
+      8,
+      512,
+      256
+    ],
+    "k_shape": [
+      4,
+      4,
+      512,
+      256
+    ],
+    "q_stride": [
+      1048576,
+      256,
+      2048,
+      1
+    ],
+    "k_stride": [
+      524288,
+      256,
+      1024,
+      1
+    ],
+    "layout": "bshd",
+    "cos_shape": [
+      1,
+      512,
+      256
+    ],
+    "cos_stride": [
+      131072,
+      256,
+      1
+    ],
+    "mutation_safe": true,
+    "covered": false,
+    "representative_position": 0,
+    "frequencies": {
+      "gemma3_text/prefill": 2
+    },
+    "id": "rope-036"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "bf16",
+    "n": 1,
+    "width": 14336,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "llama/decode": 6
+    },
+    "id": "swiglu-001"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "bf16",
+    "n": 2,
+    "width": 14336,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "llama/decode": 6
+    },
+    "id": "swiglu-002"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "bf16",
+    "n": 4,
+    "width": 14336,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "llama/decode": 6
+    },
+    "id": "swiglu-003"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "bf16",
+    "n": 514,
+    "width": 14336,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "llama/prefill": 2
+    },
+    "id": "swiglu-004"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "bf16",
+    "n": 1,
+    "width": 3072,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/decode": 6
+    },
+    "id": "swiglu-005"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "bf16",
+    "n": 2,
+    "width": 3072,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/decode": 6
+    },
+    "id": "swiglu-006"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "bf16",
+    "n": 4,
+    "width": 3072,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/decode": 6
+    },
+    "id": "swiglu-007"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "bf16",
+    "n": 128,
+    "width": 3072,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "swiglu-008"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "bf16",
+    "n": 2048,
+    "width": 3072,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "swiglu-009"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "bf16",
+    "n": 514,
+    "width": 3072,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "swiglu-010"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "fp16",
+    "n": 1,
+    "width": 14336,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "llama/decode": 6
+    },
+    "id": "swiglu-011"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "fp16",
+    "n": 2,
+    "width": 14336,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "llama/decode": 6
+    },
+    "id": "swiglu-012"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "fp16",
+    "n": 4,
+    "width": 14336,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "llama/decode": 6
+    },
+    "id": "swiglu-013"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "fp16",
+    "n": 514,
+    "width": 14336,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "llama/prefill": 2
+    },
+    "id": "swiglu-014"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "fp16",
+    "n": 1,
+    "width": 3072,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/decode": 6
+    },
+    "id": "swiglu-015"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "fp16",
+    "n": 2,
+    "width": 3072,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/decode": 6
+    },
+    "id": "swiglu-016"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "fp16",
+    "n": 4,
+    "width": 3072,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/decode": 6
+    },
+    "id": "swiglu-017"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "fp16",
+    "n": 128,
+    "width": 3072,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "swiglu-018"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "fp16",
+    "n": 2048,
+    "width": 3072,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "swiglu-019"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "fp16",
+    "n": 514,
+    "width": 3072,
+    "covered": false,
+    "representative_position": null,
+    "frequencies": {
+      "qwen3/prefill": 2
+    },
+    "id": "swiglu-020"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "bf16",
+    "n": 128,
+    "width": 14336,
+    "covered": true,
+    "representative_position": null,
+    "frequencies": {
+      "llama/prefill": 2
+    },
+    "id": "swiglu-021"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "bf16",
+    "n": 2048,
+    "width": 14336,
+    "covered": true,
+    "representative_position": null,
+    "frequencies": {
+      "llama/prefill": 2
+    },
+    "id": "swiglu-022"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "fp16",
+    "n": 128,
+    "width": 14336,
+    "covered": true,
+    "representative_position": null,
+    "frequencies": {
+      "llama/prefill": 2
+    },
+    "id": "swiglu-023"
+  },
+  {
+    "operator": "swiglu",
+    "dtype": "fp16",
+    "n": 2048,
+    "width": 14336,
+    "covered": true,
+    "representative_position": null,
+    "frequencies": {
+      "llama/prefill": 2
+    },
+    "id": "swiglu-024"
+  }
+]

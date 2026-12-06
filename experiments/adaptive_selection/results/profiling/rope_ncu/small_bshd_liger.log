@@ -1,0 +1,5 @@
+==PROF== Connected to process 19184 (/home/sameermurthy/miniconda3/envs/liger-project/bin/python3.11)
+NVIDIA GeForce RTX 3090 | small | bshd | liger | validation={'q_output_layout': 'bshd', 'k_output_layout': 'bshd', 'output_layout_preserved': True, 'aliases_input_storage': True, 'correct': True, 'q_correct': True, 'k_correct': True, 'mutated': True, 'q_mutated': True, 'k_mutated': True, 'cos_mutated': False, 'sin_mutated': False, 'q_alias': True, 'k_alias': True, 'q_output_stride': (131072, 64, 1024, 1), 'k_output_stride': (32768, 64, 256, 1), 'q_max_abs_error': 0.001964569091796875, 'q_mean_abs_error': 0.00016468267131131142, 'k_max_abs_error': 0.0018219947814941406, 'k_mean_abs_error': 0.00016778698773123324}
+==PROF== Profiling "_triton_rope" - 0: 0%....50%....100% - 15 passes
+==PROF== Disconnected from process 19184
+==PROF== Report: /home/sameermurthy/Liger-Kernel/experiments/adaptive_selection/results/profiling/rope_ncu/small_bshd_liger.ncu-rep

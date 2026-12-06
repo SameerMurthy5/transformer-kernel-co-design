@@ -1,0 +1,8 @@
+workload,layout,backend,kernel_count,gpu_memcpy_count,gpu_kernel_total_us,gpu_memcpy_total_us,gpu_span_us,inter_activity_gap_us,launch_api_total_us,memcpy_api_total_us,copy_kernel_total_us,gpu_kernel_sequence,gpu_memcpy_sequence,cuda_launch_sequence,cuda_memcpy_sequence
+medium,bhsd,inductor,2,0,52.800999999999995,0,53.505,0.704,7.01,0,0.0,triton_poi_fused_add_cat_mul_0 (40.960 µs) + triton_poi_fused_add_cat_mul_1 (11.873 µs),,cuLaunchKernel (4.050 µs) + cuLaunchKernel (2.960 µs),
+medium,bhsd,liger,3,0,112.961,0,114.689,1.472,8.74,0,61.184,elementwise_kernel (46.784 µs) + elementwise_kernel (14.464 µs) + _triton_rope (51.777 µs),,cudaLaunchKernel_v7000 (3.300 µs) + cudaLaunchKernel_v7000 (2.710 µs) + cuLaunchKernelEx (2.730 µs),
+medium,bhsd,ai_claude,1,0,52.224,0,52.224,0,2.82,0,0.0,_rope_fwd_kernel (52.224 µs),,cuLaunchKernelEx (2.820 µs),
+medium,bshd,inductor,2,0,54.881,0,55.553,0.704,6.02,0,0.0,triton_poi_fused_add_cat_mul_0 (43.200 µs) + triton_poi_fused_add_cat_mul_1 (11.744 µs),,cuLaunchKernel (3.170 µs) + cuLaunchKernel (2.850 µs),
+medium,bshd,liger,1,0,51.937,0,51.937,0,4.17,0,0.0,_triton_rope (51.937 µs),,cuLaunchKernelEx (4.170 µs),
+medium,bshd,liger_preserve,1,2,51.585,53.281,106.561,1.504,3.18,8.151,0.0,_triton_rope (51.585 µs),Device-to-device memcpy (41.504 µs) + Device-to-device memcpy (11.552 µs),cuLaunchKernelEx (3.180 µs),cudaMemcpyAsync_v3020 (4.710 µs) + cudaMemcpyAsync_v3020 (3.441 µs)
+medium,bshd,ai_claude,1,0,52.224,0,52.224,0,3.83,0,0.0,_rope_fwd_kernel (52.224 µs),,cuLaunchKernelEx (3.830 µs),

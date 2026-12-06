@@ -1,0 +1,112 @@
+GPU: NVIDIA GeForce RTX 3090
+Pilot mode: True
+Shape configurations: 3
+Layout workloads: 6
+Expected CSV rows: 21
+
+[1/3] B=1, S=128, H_Q=16, H_KV=4, D=64, dtype=fp16
+
+  Layout: bshd
+  Q strides: (131072, 64, 1024, 1)
+  K strides: (32768, 64, 256, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  36.864 us
+    inductor               20.480 us
+    liger                  19.680 us
+    liger_preserve         25.600 us
+
+  Layout: bhsd
+  Q strides: (131072, 8192, 64, 1)
+  K strides: (32768, 8192, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                  34.880 us
+    inductor               20.480 us
+    liger                  25.728 us
+
+  Summary: bhsd
+    Mutation permitted:  inductor
+    Preservation required: inductor
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: inductor
+
+  Peak allocated memory: 0.008 GiB
+  Peak reserved memory:  0.025 GiB
+
+[2/3] B=1, S=2048, H_Q=32, H_KV=8, D=128, dtype=bf16
+
+  Layout: bshd
+  Q strides: (8388608, 128, 4096, 1)
+  K strides: (2097152, 128, 1024, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 318.464 us
+    inductor               56.320 us
+    liger                  53.248 us
+    liger_preserve        106.816 us
+
+  Layout: bhsd
+  Q strides: (8388608, 262144, 128, 1)
+  K strides: (2097152, 262144, 128, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                 311.296 us
+    inductor               60.416 us
+    liger                 112.640 us
+
+  Summary: bhsd
+    Mutation permitted:  inductor
+    Preservation required: inductor
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: inductor
+
+  Peak allocated memory: 0.314 GiB
+  Peak reserved memory:  0.334 GiB
+
+[3/3] B=4, S=8192, H_Q=32, H_KV=32, D=128, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (33554432, 1048576, 128, 1)
+  K strides: (33554432, 1048576, 128, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                8471.552 us
+    inductor             1974.272 us
+    liger                2670.592 us
+
+  Layout: bshd
+  Q strides: (33554432, 128, 4096, 1)
+  K strides: (33554432, 128, 4096, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager                8186.880 us
+    inductor             1328.128 us
+    liger                1287.296 us
+    liger_preserve       2562.048 us
+
+  Summary: bhsd
+    Mutation permitted:  inductor
+    Preservation required: inductor
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: inductor
+
+  Peak allocated memory: 6.508 GiB
+  Peak reserved memory:  7.209 GiB
+
+Results saved to /home/sameermurthy/Liger-Kernel/experiments/adaptive_selection/results/rope_layout_pilot.csv

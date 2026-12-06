@@ -1,0 +1,7 @@
+==PROF== Connected to process 132448 (/home/sameermurthy/miniconda3/envs/liger-project/bin/python3.11)
+==PROF== Connected to process 132512 (/home/sameermurthy/miniconda3/envs/liger-project/bin/python3.11)
+{"workload": "small", "n": 128, "width": 4096, "dtype": "fp16", "backend": "inductor", "gpu": "NVIDIA GeForce RTX 3090", "checks": {"output_shape": [128, 4096], "output_dtype": "torch.float16", "output_stride": [4096, 1], "output_contiguous": true, "aliases_gate": false, "aliases_up": false, "gate_mutated": false, "up_mutated": false, "correct": true, "max_abs_error": 0.0031576156616210938, "mean_abs_error": 5.5995951697696e-05}, "contract_ok": true}
+==PROF== Profiling "triton_poi_fused_mul_silu_0" - 0: 0%....50%....100% - 15 passes
+==PROF== Disconnected from process 132512
+==PROF== Disconnected from process 132448
+==PROF== Report: /home/sameermurthy/Liger-Kernel/experiments/adaptive_selection/results/profiling/swiglu/ncu/small_inductor.ncu-rep

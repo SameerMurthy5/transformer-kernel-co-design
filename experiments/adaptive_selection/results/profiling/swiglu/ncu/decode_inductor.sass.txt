@@ -1,0 +1,68 @@
+------------------ -------------------------------------------------------------
+Kernel Name        triton_poi_fused_mul_silu_0                                  
+------------------ -------------------------------------------------------------
+Address            Source                                                       
+0x7a51ff28a800           MOV R1, c[0x0][0x28]                                   
+0x7a51ff28a810           S2R R0, SR_TID.X                                       
+0x7a51ff28a820           MOV R11, 0x2                                           
+0x7a51ff28a830           ULDC.64 UR4, c[0x0][0x118]                             
+0x7a51ff28a840           S2R R3, SR_CTAID.X                                     
+0x7a51ff28a850           SHF.L.U32 R0, R0, 0x1, RZ                              
+0x7a51ff28a860           LOP3.LUT R0, R0, 0xfe, RZ, 0xc0, !PT                   
+0x7a51ff28a870           LEA R0, R3, R0, 0x8                                    
+0x7a51ff28a880           IMAD.WIDE R2, R0, R11, c[0x0][0x160]                   
+0x7a51ff28a890           LDG.E R2, [R2.64]                                      
+0x7a51ff28a8a0           IMAD.WIDE R4, R0, R11, c[0x0][0x168]                   
+0x7a51ff28a8b0           LDG.E R4, [R4.64]                                      
+0x7a51ff28a8c0           MOV R10, 0x3e800000                                    
+0x7a51ff28a8d0           HADD2.F32 R7, -RZ, R2.H0_H0                            
+0x7a51ff28a8e0           HADD2.F32 R6, -RZ, R2.H1_H1                            
+0x7a51ff28a8f0           FADD R8, RZ, -R7                                       
+0x7a51ff28a900           FADD R9, RZ, -R6                                       
+0x7a51ff28a910           FMUL R8, R8, 1.4426950216293334961                     
+0x7a51ff28a920           FMUL R9, R9, 1.4426950216293334961                     
+0x7a51ff28a930           FSETP.GEU.AND P0, PT, R8, -126, PT                     
+0x7a51ff28a940           FSETP.GEU.AND P1, PT, R9, -126, PT                     
+0x7a51ff28a950     @!P0  FMUL R8, R8, 0.5                                       
+0x7a51ff28a960     @!P1  FMUL R9, R9, 0.5                                       
+0x7a51ff28a970           MUFU.EX2 R2, R8                                        
+0x7a51ff28a980           MUFU.EX2 R3, R9                                        
+0x7a51ff28a990     @!P0  FMUL R2, R2, R2                                        
+0x7a51ff28a9a0           FADD R5, R2, 1                                         
+0x7a51ff28a9b0     @!P1  FMUL R3, R3, R3                                        
+0x7a51ff28a9c0           FSETP.GT.AND P0, PT, R5, 8.50705917302346158658e+37, PT
+0x7a51ff28a9d0           FADD R3, R3, 1                                         
+0x7a51ff28a9e0           FSEL R2, R10, 1, P0                                    
+0x7a51ff28a9f0           FSETP.GT.AND P1, PT, R3, 8.50705917302346158658e+37, PT
+0x7a51ff28aa00           FSEL R10, R10, 1, P1                                   
+0x7a51ff28aa10     @P0   FMUL R5, R5, 0.25                                      
+0x7a51ff28aa20           MUFU.RCP R5, R5                                        
+0x7a51ff28aa30     @P1   FMUL R3, R3, 0.25                                      
+0x7a51ff28aa40           MUFU.RCP R3, R3                                        
+0x7a51ff28aa50           FMUL R8, R5, R2                                        
+0x7a51ff28aa60           HADD2.F32 R2, -RZ, R4.H0_H0                            
+0x7a51ff28aa70           HADD2.F32 R4, -RZ, R4.H1_H1                            
+0x7a51ff28aa80           FMUL R7, R7, R8                                        
+0x7a51ff28aa90           FMUL R9, R3, R10                                       
+0x7a51ff28aaa0           FMUL R7, R2, R7                                        
+0x7a51ff28aab0           IMAD.WIDE R2, R0, R11, c[0x0][0x170]                   
+0x7a51ff28aac0           FMUL R9, R6, R9                                        
+0x7a51ff28aad0           FMUL R4, R4, R9                                        
+0x7a51ff28aae0           F2FP.PACK_AB R7, R4, R7                                
+0x7a51ff28aaf0           STG.E [R2.64], R7                                      
+0x7a51ff28ab00           EXIT                                                   
+0x7a51ff28ab10           BRA 0x7a51ff28ab10                                     
+0x7a51ff28ab20           NOP                                                    
+0x7a51ff28ab30           NOP                                                    
+0x7a51ff28ab40           NOP                                                    
+0x7a51ff28ab50           NOP                                                    
+0x7a51ff28ab60           NOP                                                    
+0x7a51ff28ab70           NOP                                                    
+0x7a51ff28ab80           NOP                                                    
+0x7a51ff28ab90           NOP                                                    
+0x7a51ff28aba0           NOP                                                    
+0x7a51ff28abb0           NOP                                                    
+0x7a51ff28abc0           NOP                                                    
+0x7a51ff28abd0           NOP                                                    
+0x7a51ff28abe0           NOP                                                    
+0x7a51ff28abf0           NOP                                                    

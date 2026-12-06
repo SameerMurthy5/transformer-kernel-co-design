@@ -1,0 +1,16 @@
+==PROF== Connected to process 16907 (/home/sameermurthy/miniconda3/envs/liger-project/bin/python3.11)
+NVIDIA GeForce RTX 3090 | large | bhsd | ai_claude | validation={'q_output_layout': 'bhsd', 'k_output_layout': 'bhsd', 'output_layout_preserved': True, 'aliases_input_storage': False, 'correct': True, 'q_correct': True, 'k_correct': True, 'mutated': False, 'q_mutated': False, 'k_mutated': False, 'cos_mutated': False, 'sin_mutated': False, 'q_alias': False, 'k_alias': False, 'q_output_stride': (33554432, 1048576, 128, 1), 'k_output_stride': (33554432, 1048576, 128, 1), 'q_max_abs_error': 0.015625, 'q_mean_abs_error': 0.001122171524912119, 'k_max_abs_error': 0.015625, 'k_mean_abs_error': 0.0011221475433558226}
+==PROF== Profiling "_rope_fwd_kernel" - 0: Application replay pass 1
+==PROF== Disconnected from process 16907
+==PROF== Connected to process 16957 (/home/sameermurthy/miniconda3/envs/liger-project/bin/python3.11)
+NVIDIA GeForce RTX 3090 | large | bhsd | ai_claude | validation={'q_output_layout': 'bhsd', 'k_output_layout': 'bhsd', 'output_layout_preserved': True, 'aliases_input_storage': False, 'correct': True, 'q_correct': True, 'k_correct': True, 'mutated': False, 'q_mutated': False, 'k_mutated': False, 'cos_mutated': False, 'sin_mutated': False, 'q_alias': False, 'k_alias': False, 'q_output_stride': (33554432, 1048576, 128, 1), 'k_output_stride': (33554432, 1048576, 128, 1), 'q_max_abs_error': 0.015625, 'q_mean_abs_error': 0.001122171524912119, 'k_max_abs_error': 0.015625, 'k_mean_abs_error': 0.0011221475433558226}
+==PROF== Profiling "_rope_fwd_kernel" - 0: Application replay pass 2
+==PROF== Disconnected from process 16957
+==PROF== Connected to process 17027 (/home/sameermurthy/miniconda3/envs/liger-project/bin/python3.11)
+NVIDIA GeForce RTX 3090 | large | bhsd | ai_claude | validation={'q_output_layout': 'bhsd', 'k_output_layout': 'bhsd', 'output_layout_preserved': True, 'aliases_input_storage': False, 'correct': True, 'q_correct': True, 'k_correct': True, 'mutated': False, 'q_mutated': False, 'k_mutated': False, 'cos_mutated': False, 'sin_mutated': False, 'q_alias': False, 'k_alias': False, 'q_output_stride': (33554432, 1048576, 128, 1), 'k_output_stride': (33554432, 1048576, 128, 1), 'q_max_abs_error': 0.015625, 'q_mean_abs_error': 0.001122171524912119, 'k_max_abs_error': 0.015625, 'k_mean_abs_error': 0.0011221475433558226}
+==PROF== Profiling "_rope_fwd_kernel" - 0: Application replay pass 3
+==ERROR== Failed to profile "_rope_fwd_kernel" in process 17027
+==PROF== Trying to shutdown target application
+==ERROR== An error occurred while trying to profile.
+==ERROR== Unexpected number of profiled kernels. Application replay requires that the execution, combined with selected filters, guarantees a consistent set of kernels in all passes.
+==ERROR== Check the --app-replay-match option for different matching strategies.

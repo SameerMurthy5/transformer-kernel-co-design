@@ -1,0 +1,559 @@
+workload,layout,backend,kernel_index,role,kernel,reason,cycles_per_issue
+small,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,barrier,0.0
+small,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,branch_resolving,0.13
+small,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,dispatch_stall,0.43
+small,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,drain,0.37
+small,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,imc_miss,7.67
+small,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,lg_throttle,1.0
+small,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,long_scoreboard,13.07
+small,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,math_pipe_throttle,1.02
+small,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,membar,0.0
+small,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,mio_throttle,0.0
+small,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,misc,0.01
+small,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,no_instruction,0.81
+small,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,not_selected,1.23
+small,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,selected,1.0
+small,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,short_scoreboard,0.37
+small,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,sleeping,0.0
+small,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,tex_throttle,0.0
+small,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,wait,1.0
+small,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,barrier,0.0
+small,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,branch_resolving,0.13
+small,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,dispatch_stall,0.16
+small,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,drain,0.35
+small,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,imc_miss,10.12
+small,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,lg_throttle,0.0
+small,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,long_scoreboard,7.77
+small,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,math_pipe_throttle,0.13
+small,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,membar,0.0
+small,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,mio_throttle,0.0
+small,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,misc,0.01
+small,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,no_instruction,0.77
+small,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,not_selected,0.16
+small,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,selected,1.0
+small,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,short_scoreboard,0.38
+small,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,sleeping,0.0
+small,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,tex_throttle,0.0
+small,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,wait,1.0
+small,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",barrier,0.0
+small,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",branch_resolving,0.2
+small,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",dispatch_stall,0.23
+small,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",drain,0.12
+small,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",imc_miss,6.03
+small,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",lg_throttle,0.0
+small,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",long_scoreboard,9.5
+small,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",math_pipe_throttle,0.27
+small,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",membar,0.0
+small,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",mio_throttle,0.0
+small,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",misc,0.01
+small,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",no_instruction,0.91
+small,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",not_selected,0.34
+small,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",selected,1.0
+small,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",short_scoreboard,0.15
+small,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",sleeping,0.0
+small,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",tex_throttle,0.0
+small,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",wait,2.65
+small,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",barrier,0.0
+small,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",branch_resolving,0.19
+small,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",dispatch_stall,0.13
+small,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",drain,0.12
+small,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",imc_miss,6.85
+small,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",lg_throttle,0.0
+small,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",long_scoreboard,9.22
+small,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",math_pipe_throttle,0.0
+small,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",membar,0.0
+small,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",mio_throttle,0.0
+small,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",misc,0.01
+small,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",no_instruction,1.54
+small,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",not_selected,0.0
+small,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",selected,1.0
+small,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",short_scoreboard,0.12
+small,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",sleeping,0.0
+small,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",tex_throttle,0.0
+small,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 10)]::operator ()() const::[lambda(c10::Half) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",wait,2.52
+small,bhsd,liger,3,rotation,_triton_rope,barrier,0.0
+small,bhsd,liger,3,rotation,_triton_rope,branch_resolving,0.08
+small,bhsd,liger,3,rotation,_triton_rope,dispatch_stall,0.22
+small,bhsd,liger,3,rotation,_triton_rope,drain,0.39
+small,bhsd,liger,3,rotation,_triton_rope,imc_miss,7.05
+small,bhsd,liger,3,rotation,_triton_rope,lg_throttle,0.1
+small,bhsd,liger,3,rotation,_triton_rope,long_scoreboard,7.34
+small,bhsd,liger,3,rotation,_triton_rope,math_pipe_throttle,0.16
+small,bhsd,liger,3,rotation,_triton_rope,membar,0.0
+small,bhsd,liger,3,rotation,_triton_rope,mio_throttle,0.0
+small,bhsd,liger,3,rotation,_triton_rope,misc,0.01
+small,bhsd,liger,3,rotation,_triton_rope,no_instruction,0.5
+small,bhsd,liger,3,rotation,_triton_rope,not_selected,0.16
+small,bhsd,liger,3,rotation,_triton_rope,selected,1.0
+small,bhsd,liger,3,rotation,_triton_rope,short_scoreboard,0.3
+small,bhsd,liger,3,rotation,_triton_rope,sleeping,0.0
+small,bhsd,liger,3,rotation,_triton_rope,tex_throttle,0.0
+small,bhsd,liger,3,rotation,_triton_rope,wait,1.38
+small,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,barrier,0.71
+small,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,branch_resolving,0.04
+small,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,dispatch_stall,0.06
+small,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,drain,0.24
+small,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,imc_miss,3.4
+small,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,lg_throttle,0.0
+small,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,long_scoreboard,3.54
+small,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,math_pipe_throttle,0.0
+small,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,membar,0.0
+small,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,mio_throttle,0.0
+small,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,misc,0.01
+small,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,no_instruction,0.34
+small,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,not_selected,0.0
+small,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,selected,1.0
+small,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,short_scoreboard,0.2
+small,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,sleeping,0.0
+small,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,tex_throttle,0.0
+small,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,wait,1.34
+small,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,barrier,0.0
+small,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,branch_resolving,0.13
+small,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,dispatch_stall,0.63
+small,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,drain,0.39
+small,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,imc_miss,7.79
+small,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,lg_throttle,0.96
+small,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,long_scoreboard,10.18
+small,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,math_pipe_throttle,0.79
+small,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,membar,0.0
+small,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,mio_throttle,0.0
+small,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,misc,0.01
+small,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,no_instruction,0.87
+small,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,not_selected,1.33
+small,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,selected,1.0
+small,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,short_scoreboard,0.36
+small,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,sleeping,0.0
+small,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,tex_throttle,0.0
+small,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,wait,1.09
+small,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,barrier,0.0
+small,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,branch_resolving,0.13
+small,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,dispatch_stall,0.16
+small,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,drain,0.37
+small,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,imc_miss,10.01
+small,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,lg_throttle,0.03
+small,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,long_scoreboard,7.75
+small,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,math_pipe_throttle,0.1
+small,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,membar,0.0
+small,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,mio_throttle,0.0
+small,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,misc,0.01
+small,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,no_instruction,0.76
+small,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,not_selected,0.15
+small,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,selected,1.0
+small,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,short_scoreboard,0.38
+small,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,sleeping,0.0
+small,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,tex_throttle,0.0
+small,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,wait,1.02
+small,bshd,liger,1,rotation,_triton_rope,barrier,0.0
+small,bshd,liger,1,rotation,_triton_rope,branch_resolving,0.08
+small,bshd,liger,1,rotation,_triton_rope,dispatch_stall,0.22
+small,bshd,liger,1,rotation,_triton_rope,drain,0.35
+small,bshd,liger,1,rotation,_triton_rope,imc_miss,7.05
+small,bshd,liger,1,rotation,_triton_rope,lg_throttle,0.1
+small,bshd,liger,1,rotation,_triton_rope,long_scoreboard,7.65
+small,bshd,liger,1,rotation,_triton_rope,math_pipe_throttle,0.16
+small,bshd,liger,1,rotation,_triton_rope,membar,0.0
+small,bshd,liger,1,rotation,_triton_rope,mio_throttle,0.0
+small,bshd,liger,1,rotation,_triton_rope,misc,0.01
+small,bshd,liger,1,rotation,_triton_rope,no_instruction,0.5
+small,bshd,liger,1,rotation,_triton_rope,not_selected,0.16
+small,bshd,liger,1,rotation,_triton_rope,selected,1.0
+small,bshd,liger,1,rotation,_triton_rope,short_scoreboard,0.3
+small,bshd,liger,1,rotation,_triton_rope,sleeping,0.0
+small,bshd,liger,1,rotation,_triton_rope,tex_throttle,0.0
+small,bshd,liger,1,rotation,_triton_rope,wait,1.38
+small,bshd,liger_preserve,1,rotation,_triton_rope,barrier,0.0
+small,bshd,liger_preserve,1,rotation,_triton_rope,branch_resolving,0.08
+small,bshd,liger_preserve,1,rotation,_triton_rope,dispatch_stall,0.22
+small,bshd,liger_preserve,1,rotation,_triton_rope,drain,0.38
+small,bshd,liger_preserve,1,rotation,_triton_rope,imc_miss,7.05
+small,bshd,liger_preserve,1,rotation,_triton_rope,lg_throttle,0.1
+small,bshd,liger_preserve,1,rotation,_triton_rope,long_scoreboard,7.23
+small,bshd,liger_preserve,1,rotation,_triton_rope,math_pipe_throttle,0.16
+small,bshd,liger_preserve,1,rotation,_triton_rope,membar,0.0
+small,bshd,liger_preserve,1,rotation,_triton_rope,mio_throttle,0.0
+small,bshd,liger_preserve,1,rotation,_triton_rope,misc,0.01
+small,bshd,liger_preserve,1,rotation,_triton_rope,no_instruction,0.5
+small,bshd,liger_preserve,1,rotation,_triton_rope,not_selected,0.16
+small,bshd,liger_preserve,1,rotation,_triton_rope,selected,1.0
+small,bshd,liger_preserve,1,rotation,_triton_rope,short_scoreboard,0.3
+small,bshd,liger_preserve,1,rotation,_triton_rope,sleeping,0.0
+small,bshd,liger_preserve,1,rotation,_triton_rope,tex_throttle,0.0
+small,bshd,liger_preserve,1,rotation,_triton_rope,wait,1.38
+small,bshd,ai_claude,1,rotation,_rope_fwd_kernel,barrier,0.7
+small,bshd,ai_claude,1,rotation,_rope_fwd_kernel,branch_resolving,0.03
+small,bshd,ai_claude,1,rotation,_rope_fwd_kernel,dispatch_stall,0.06
+small,bshd,ai_claude,1,rotation,_rope_fwd_kernel,drain,0.24
+small,bshd,ai_claude,1,rotation,_rope_fwd_kernel,imc_miss,3.29
+small,bshd,ai_claude,1,rotation,_rope_fwd_kernel,lg_throttle,0.0
+small,bshd,ai_claude,1,rotation,_rope_fwd_kernel,long_scoreboard,3.76
+small,bshd,ai_claude,1,rotation,_rope_fwd_kernel,math_pipe_throttle,0.0
+small,bshd,ai_claude,1,rotation,_rope_fwd_kernel,membar,0.0
+small,bshd,ai_claude,1,rotation,_rope_fwd_kernel,mio_throttle,0.0
+small,bshd,ai_claude,1,rotation,_rope_fwd_kernel,misc,0.01
+small,bshd,ai_claude,1,rotation,_rope_fwd_kernel,no_instruction,0.33
+small,bshd,ai_claude,1,rotation,_rope_fwd_kernel,not_selected,0.0
+small,bshd,ai_claude,1,rotation,_rope_fwd_kernel,selected,1.0
+small,bshd,ai_claude,1,rotation,_rope_fwd_kernel,short_scoreboard,0.2
+small,bshd,ai_claude,1,rotation,_rope_fwd_kernel,sleeping,0.0
+small,bshd,ai_claude,1,rotation,_rope_fwd_kernel,tex_throttle,0.0
+small,bshd,ai_claude,1,rotation,_rope_fwd_kernel,wait,1.34
+medium,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,barrier,0.0
+medium,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,branch_resolving,0.14
+medium,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,dispatch_stall,0.48
+medium,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,drain,0.39
+medium,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,imc_miss,0.17
+medium,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,lg_throttle,0.14
+medium,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,long_scoreboard,15.7
+medium,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,math_pipe_throttle,0.65
+medium,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,membar,0.0
+medium,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,mio_throttle,0.05
+medium,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,misc,0.0
+medium,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,no_instruction,0.13
+medium,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,not_selected,1.02
+medium,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,selected,1.0
+medium,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,short_scoreboard,0.47
+medium,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,sleeping,0.0
+medium,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,tex_throttle,0.0
+medium,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,wait,1.04
+medium,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,barrier,0.0
+medium,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,branch_resolving,0.13
+medium,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,dispatch_stall,0.54
+medium,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,drain,0.4
+medium,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,imc_miss,0.69
+medium,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,lg_throttle,0.34
+medium,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,long_scoreboard,13.03
+medium,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,math_pipe_throttle,0.8
+medium,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,membar,0.0
+medium,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,mio_throttle,0.05
+medium,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,misc,0.0
+medium,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,no_instruction,0.19
+medium,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,not_selected,1.25
+medium,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,selected,1.0
+medium,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,short_scoreboard,0.47
+medium,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,sleeping,0.0
+medium,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,tex_throttle,0.0
+medium,bhsd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,wait,1.04
+medium,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",barrier,0.0
+medium,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",branch_resolving,0.22
+medium,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",dispatch_stall,0.38
+medium,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",drain,0.13
+medium,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",imc_miss,0.26
+medium,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",lg_throttle,0.0
+medium,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",long_scoreboard,13.36
+medium,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",math_pipe_throttle,0.69
+medium,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",membar,0.0
+medium,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",mio_throttle,0.0
+medium,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",misc,0.0
+medium,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",no_instruction,0.14
+medium,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",not_selected,0.92
+medium,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",selected,1.0
+medium,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",short_scoreboard,0.14
+medium,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",sleeping,0.0
+medium,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",tex_throttle,0.0
+medium,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",wait,2.82
+medium,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",barrier,0.0
+medium,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",branch_resolving,0.22
+medium,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",dispatch_stall,0.44
+medium,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",drain,0.12
+medium,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",imc_miss,0.97
+medium,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",lg_throttle,0.0
+medium,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",long_scoreboard,11.83
+medium,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",math_pipe_throttle,0.92
+medium,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",membar,0.0
+medium,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",mio_throttle,0.0
+medium,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",misc,0.0
+medium,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",no_instruction,0.25
+medium,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",not_selected,1.18
+medium,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",selected,1.0
+medium,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",short_scoreboard,0.15
+medium,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",sleeping,0.0
+medium,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",tex_throttle,0.0
+medium,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",wait,2.82
+medium,bhsd,liger,3,rotation,_triton_rope,barrier,0.0
+medium,bhsd,liger,3,rotation,_triton_rope,branch_resolving,0.06
+medium,bhsd,liger,3,rotation,_triton_rope,dispatch_stall,0.54
+medium,bhsd,liger,3,rotation,_triton_rope,drain,11.17
+medium,bhsd,liger,3,rotation,_triton_rope,imc_miss,1.14
+medium,bhsd,liger,3,rotation,_triton_rope,lg_throttle,64.82
+medium,bhsd,liger,3,rotation,_triton_rope,long_scoreboard,82.74
+medium,bhsd,liger,3,rotation,_triton_rope,math_pipe_throttle,0.59
+medium,bhsd,liger,3,rotation,_triton_rope,membar,0.0
+medium,bhsd,liger,3,rotation,_triton_rope,mio_throttle,19.48
+medium,bhsd,liger,3,rotation,_triton_rope,misc,0.0
+medium,bhsd,liger,3,rotation,_triton_rope,no_instruction,0.18
+medium,bhsd,liger,3,rotation,_triton_rope,not_selected,1.49
+medium,bhsd,liger,3,rotation,_triton_rope,selected,1.0
+medium,bhsd,liger,3,rotation,_triton_rope,short_scoreboard,3.99
+medium,bhsd,liger,3,rotation,_triton_rope,sleeping,0.0
+medium,bhsd,liger,3,rotation,_triton_rope,tex_throttle,0.0
+medium,bhsd,liger,3,rotation,_triton_rope,wait,1.4
+medium,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,barrier,6.03
+medium,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,branch_resolving,0.03
+medium,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,dispatch_stall,0.16
+medium,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,drain,1.39
+medium,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,imc_miss,0.27
+medium,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,lg_throttle,0.21
+medium,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,long_scoreboard,15.65
+medium,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,math_pipe_throttle,0.14
+medium,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,membar,0.0
+medium,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,mio_throttle,1.71
+medium,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,misc,0.0
+medium,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,no_instruction,0.06
+medium,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,not_selected,0.27
+medium,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,selected,1.0
+medium,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,short_scoreboard,1.0
+medium,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,sleeping,0.0
+medium,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,tex_throttle,0.0
+medium,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,wait,1.28
+medium,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,barrier,0.0
+medium,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,branch_resolving,0.14
+medium,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,dispatch_stall,0.51
+medium,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,drain,0.43
+medium,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,imc_miss,0.18
+medium,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,lg_throttle,0.15
+medium,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,long_scoreboard,17.29
+medium,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,math_pipe_throttle,0.64
+medium,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,membar,0.0
+medium,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,mio_throttle,0.05
+medium,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,misc,0.0
+medium,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,no_instruction,0.14
+medium,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,not_selected,1.08
+medium,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,selected,1.0
+medium,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,short_scoreboard,0.49
+medium,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,sleeping,0.0
+medium,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,tex_throttle,0.0
+medium,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,wait,1.12
+medium,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,barrier,0.0
+medium,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,branch_resolving,0.06
+medium,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,dispatch_stall,0.21
+medium,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,drain,0.29
+medium,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,imc_miss,0.87
+medium,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,lg_throttle,0.21
+medium,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,long_scoreboard,23.22
+medium,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,math_pipe_throttle,0.33
+medium,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,membar,0.0
+medium,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,mio_throttle,0.1
+medium,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,misc,0.0
+medium,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,no_instruction,0.13
+medium,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,not_selected,0.52
+medium,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,selected,1.0
+medium,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,short_scoreboard,0.21
+medium,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,sleeping,0.0
+medium,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,tex_throttle,0.0
+medium,bshd,inductor,2,rotation,triton_poi_fused_add_cat_mul_1,wait,0.5
+medium,bshd,liger,1,rotation,_triton_rope,barrier,0.0
+medium,bshd,liger,1,rotation,_triton_rope,branch_resolving,0.06
+medium,bshd,liger,1,rotation,_triton_rope,dispatch_stall,0.55
+medium,bshd,liger,1,rotation,_triton_rope,drain,11.44
+medium,bshd,liger,1,rotation,_triton_rope,imc_miss,1.17
+medium,bshd,liger,1,rotation,_triton_rope,lg_throttle,65.79
+medium,bshd,liger,1,rotation,_triton_rope,long_scoreboard,81.7
+medium,bshd,liger,1,rotation,_triton_rope,math_pipe_throttle,0.6
+medium,bshd,liger,1,rotation,_triton_rope,membar,0.0
+medium,bshd,liger,1,rotation,_triton_rope,mio_throttle,19.46
+medium,bshd,liger,1,rotation,_triton_rope,misc,0.0
+medium,bshd,liger,1,rotation,_triton_rope,no_instruction,0.18
+medium,bshd,liger,1,rotation,_triton_rope,not_selected,1.49
+medium,bshd,liger,1,rotation,_triton_rope,selected,1.0
+medium,bshd,liger,1,rotation,_triton_rope,short_scoreboard,4.0
+medium,bshd,liger,1,rotation,_triton_rope,sleeping,0.0
+medium,bshd,liger,1,rotation,_triton_rope,tex_throttle,0.0
+medium,bshd,liger,1,rotation,_triton_rope,wait,1.4
+medium,bshd,liger_preserve,1,rotation,_triton_rope,barrier,0.0
+medium,bshd,liger_preserve,1,rotation,_triton_rope,branch_resolving,0.06
+medium,bshd,liger_preserve,1,rotation,_triton_rope,dispatch_stall,0.54
+medium,bshd,liger_preserve,1,rotation,_triton_rope,drain,11.34
+medium,bshd,liger_preserve,1,rotation,_triton_rope,imc_miss,1.2
+medium,bshd,liger_preserve,1,rotation,_triton_rope,lg_throttle,64.48
+medium,bshd,liger_preserve,1,rotation,_triton_rope,long_scoreboard,82.57
+medium,bshd,liger_preserve,1,rotation,_triton_rope,math_pipe_throttle,0.6
+medium,bshd,liger_preserve,1,rotation,_triton_rope,membar,0.0
+medium,bshd,liger_preserve,1,rotation,_triton_rope,mio_throttle,20.02
+medium,bshd,liger_preserve,1,rotation,_triton_rope,misc,0.0
+medium,bshd,liger_preserve,1,rotation,_triton_rope,no_instruction,0.19
+medium,bshd,liger_preserve,1,rotation,_triton_rope,not_selected,1.49
+medium,bshd,liger_preserve,1,rotation,_triton_rope,selected,1.0
+medium,bshd,liger_preserve,1,rotation,_triton_rope,short_scoreboard,3.99
+medium,bshd,liger_preserve,1,rotation,_triton_rope,sleeping,0.0
+medium,bshd,liger_preserve,1,rotation,_triton_rope,tex_throttle,0.0
+medium,bshd,liger_preserve,1,rotation,_triton_rope,wait,1.4
+medium,bshd,ai_claude,1,rotation,_rope_fwd_kernel,barrier,6.74
+medium,bshd,ai_claude,1,rotation,_rope_fwd_kernel,branch_resolving,0.03
+medium,bshd,ai_claude,1,rotation,_rope_fwd_kernel,dispatch_stall,0.16
+medium,bshd,ai_claude,1,rotation,_rope_fwd_kernel,drain,1.46
+medium,bshd,ai_claude,1,rotation,_rope_fwd_kernel,imc_miss,0.27
+medium,bshd,ai_claude,1,rotation,_rope_fwd_kernel,lg_throttle,0.25
+medium,bshd,ai_claude,1,rotation,_rope_fwd_kernel,long_scoreboard,14.53
+medium,bshd,ai_claude,1,rotation,_rope_fwd_kernel,math_pipe_throttle,0.14
+medium,bshd,ai_claude,1,rotation,_rope_fwd_kernel,membar,0.0
+medium,bshd,ai_claude,1,rotation,_rope_fwd_kernel,mio_throttle,1.7
+medium,bshd,ai_claude,1,rotation,_rope_fwd_kernel,misc,0.0
+medium,bshd,ai_claude,1,rotation,_rope_fwd_kernel,no_instruction,0.06
+medium,bshd,ai_claude,1,rotation,_rope_fwd_kernel,not_selected,0.27
+medium,bshd,ai_claude,1,rotation,_rope_fwd_kernel,selected,1.0
+medium,bshd,ai_claude,1,rotation,_rope_fwd_kernel,short_scoreboard,1.09
+medium,bshd,ai_claude,1,rotation,_rope_fwd_kernel,sleeping,0.0
+medium,bshd,ai_claude,1,rotation,_rope_fwd_kernel,tex_throttle,0.0
+medium,bshd,ai_claude,1,rotation,_rope_fwd_kernel,wait,1.29
+large,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,barrier,0.0
+large,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,branch_resolving,0.1
+large,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,dispatch_stall,0.42
+large,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,drain,1.4
+large,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,imc_miss,0.01
+large,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,lg_throttle,2.9
+large,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,long_scoreboard,38.98
+large,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,math_pipe_throttle,0.43
+large,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,membar,0.0
+large,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,mio_throttle,0.89
+large,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,misc,0.0
+large,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,no_instruction,0.08
+large,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,not_selected,0.79
+large,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,selected,1.0
+large,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,short_scoreboard,0.79
+large,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,sleeping,0.0
+large,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,tex_throttle,0.0
+large,bhsd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,wait,0.81
+large,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",barrier,0.0
+large,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",branch_resolving,0.18
+large,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",dispatch_stall,0.46
+large,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",drain,0.1
+large,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",imc_miss,0.01
+large,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",lg_throttle,0.0
+large,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",long_scoreboard,11.1
+large,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",math_pipe_throttle,0.83
+large,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",membar,0.0
+large,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",mio_throttle,0.0
+large,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",misc,0.0
+large,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",no_instruction,0.15
+large,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",not_selected,1.1
+large,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",selected,1.0
+large,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",short_scoreboard,0.11
+large,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",sleeping,0.0
+large,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",tex_throttle,0.0
+large,bhsd,liger,1,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",wait,2.83
+large,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",barrier,0.0
+large,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",branch_resolving,0.18
+large,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",dispatch_stall,0.46
+large,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",drain,0.1
+large,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",imc_miss,0.01
+large,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",lg_throttle,0.0
+large,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",long_scoreboard,11.08
+large,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",math_pipe_throttle,0.83
+large,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",membar,0.0
+large,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",mio_throttle,0.0
+large,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",misc,0.0
+large,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",no_instruction,0.15
+large,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",not_selected,1.1
+large,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",selected,1.0
+large,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",short_scoreboard,0.11
+large,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",sleeping,0.0
+large,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",tex_throttle,0.0
+large,bhsd,liger,2,layout conversion,"void at::elementwise_kernel<128, 4, void at::gpu_kernel_impl_nocast<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 12)]::operator ()() const::[lambda(c10::BFloat16) (instance 1)]>(at::TensorIteratorBase &, const T1 &)::[lambda(int) (instance 1)]>(int, T3)",wait,2.83
+large,bhsd,liger,3,rotation,_triton_rope,barrier,0.0
+large,bhsd,liger,3,rotation,_triton_rope,branch_resolving,0.06
+large,bhsd,liger,3,rotation,_triton_rope,dispatch_stall,0.11
+large,bhsd,liger,3,rotation,_triton_rope,drain,18.39
+large,bhsd,liger,3,rotation,_triton_rope,imc_miss,0.07
+large,bhsd,liger,3,rotation,_triton_rope,lg_throttle,112.17
+large,bhsd,liger,3,rotation,_triton_rope,long_scoreboard,64.69
+large,bhsd,liger,3,rotation,_triton_rope,math_pipe_throttle,0.11
+large,bhsd,liger,3,rotation,_triton_rope,membar,0.0
+large,bhsd,liger,3,rotation,_triton_rope,mio_throttle,49.2
+large,bhsd,liger,3,rotation,_triton_rope,misc,0.0
+large,bhsd,liger,3,rotation,_triton_rope,no_instruction,0.06
+large,bhsd,liger,3,rotation,_triton_rope,not_selected,0.59
+large,bhsd,liger,3,rotation,_triton_rope,selected,1.0
+large,bhsd,liger,3,rotation,_triton_rope,short_scoreboard,9.75
+large,bhsd,liger,3,rotation,_triton_rope,sleeping,0.0
+large,bhsd,liger,3,rotation,_triton_rope,tex_throttle,0.0
+large,bhsd,liger,3,rotation,_triton_rope,wait,1.42
+large,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,barrier,0.97
+large,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,branch_resolving,0.02
+large,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,dispatch_stall,0.17
+large,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,drain,0.29
+large,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,imc_miss,0.02
+large,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,lg_throttle,0.39
+large,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,long_scoreboard,54.97
+large,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,math_pipe_throttle,0.06
+large,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,membar,0.0
+large,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,mio_throttle,0.09
+large,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,misc,0.0
+large,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,no_instruction,0.04
+large,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,not_selected,0.09
+large,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,selected,1.0
+large,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,short_scoreboard,0.16
+large,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,sleeping,0.0
+large,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,tex_throttle,0.0
+large,bhsd,ai_claude,1,rotation,_rope_fwd_kernel,wait,0.74
+large,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,barrier,0.0
+large,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,branch_resolving,0.09
+large,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,dispatch_stall,0.55
+large,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,drain,0.84
+large,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,imc_miss,0.01
+large,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,lg_throttle,1.57
+large,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,long_scoreboard,25.9
+large,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,math_pipe_throttle,0.61
+large,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,membar,0.0
+large,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,mio_throttle,0.57
+large,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,misc,0.0
+large,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,no_instruction,0.08
+large,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,not_selected,1.06
+large,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,selected,1.0
+large,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,short_scoreboard,0.61
+large,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,sleeping,0.0
+large,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,tex_throttle,0.0
+large,bshd,inductor,1,rotation,triton_poi_fused_add_cat_mul_0,wait,0.76
+large,bshd,liger,1,rotation,_triton_rope,barrier,0.0
+large,bshd,liger,1,rotation,_triton_rope,branch_resolving,0.06
+large,bshd,liger,1,rotation,_triton_rope,dispatch_stall,0.11
+large,bshd,liger,1,rotation,_triton_rope,drain,18.4
+large,bshd,liger,1,rotation,_triton_rope,imc_miss,0.06
+large,bshd,liger,1,rotation,_triton_rope,lg_throttle,112.14
+large,bshd,liger,1,rotation,_triton_rope,long_scoreboard,66.58
+large,bshd,liger,1,rotation,_triton_rope,math_pipe_throttle,0.11
+large,bshd,liger,1,rotation,_triton_rope,membar,0.0
+large,bshd,liger,1,rotation,_triton_rope,mio_throttle,49.14
+large,bshd,liger,1,rotation,_triton_rope,misc,0.0
+large,bshd,liger,1,rotation,_triton_rope,no_instruction,0.06
+large,bshd,liger,1,rotation,_triton_rope,not_selected,0.59
+large,bshd,liger,1,rotation,_triton_rope,selected,1.0
+large,bshd,liger,1,rotation,_triton_rope,short_scoreboard,9.72
+large,bshd,liger,1,rotation,_triton_rope,sleeping,0.0
+large,bshd,liger,1,rotation,_triton_rope,tex_throttle,0.0
+large,bshd,liger,1,rotation,_triton_rope,wait,1.42
+large,bshd,liger_preserve,1,rotation,_triton_rope,barrier,0.0
+large,bshd,liger_preserve,1,rotation,_triton_rope,branch_resolving,0.06
+large,bshd,liger_preserve,1,rotation,_triton_rope,dispatch_stall,0.11
+large,bshd,liger_preserve,1,rotation,_triton_rope,drain,18.47
+large,bshd,liger_preserve,1,rotation,_triton_rope,imc_miss,0.07
+large,bshd,liger_preserve,1,rotation,_triton_rope,lg_throttle,112.37
+large,bshd,liger_preserve,1,rotation,_triton_rope,long_scoreboard,64.92
+large,bshd,liger_preserve,1,rotation,_triton_rope,math_pipe_throttle,0.11
+large,bshd,liger_preserve,1,rotation,_triton_rope,membar,0.0
+large,bshd,liger_preserve,1,rotation,_triton_rope,mio_throttle,49.07
+large,bshd,liger_preserve,1,rotation,_triton_rope,misc,0.0
+large,bshd,liger_preserve,1,rotation,_triton_rope,no_instruction,0.06
+large,bshd,liger_preserve,1,rotation,_triton_rope,not_selected,0.59
+large,bshd,liger_preserve,1,rotation,_triton_rope,selected,1.0
+large,bshd,liger_preserve,1,rotation,_triton_rope,short_scoreboard,9.73
+large,bshd,liger_preserve,1,rotation,_triton_rope,sleeping,0.0
+large,bshd,liger_preserve,1,rotation,_triton_rope,tex_throttle,0.0
+large,bshd,liger_preserve,1,rotation,_triton_rope,wait,1.42
+large,bshd,ai_claude,1,rotation,_rope_fwd_kernel,barrier,1.31
+large,bshd,ai_claude,1,rotation,_rope_fwd_kernel,branch_resolving,0.02
+large,bshd,ai_claude,1,rotation,_rope_fwd_kernel,dispatch_stall,0.17
+large,bshd,ai_claude,1,rotation,_rope_fwd_kernel,drain,0.47
+large,bshd,ai_claude,1,rotation,_rope_fwd_kernel,imc_miss,0.02
+large,bshd,ai_claude,1,rotation,_rope_fwd_kernel,lg_throttle,1.31
+large,bshd,ai_claude,1,rotation,_rope_fwd_kernel,long_scoreboard,52.17
+large,bshd,ai_claude,1,rotation,_rope_fwd_kernel,math_pipe_throttle,0.06
+large,bshd,ai_claude,1,rotation,_rope_fwd_kernel,membar,0.0
+large,bshd,ai_claude,1,rotation,_rope_fwd_kernel,mio_throttle,0.25
+large,bshd,ai_claude,1,rotation,_rope_fwd_kernel,misc,0.0
+large,bshd,ai_claude,1,rotation,_rope_fwd_kernel,no_instruction,0.04
+large,bshd,ai_claude,1,rotation,_rope_fwd_kernel,not_selected,0.1
+large,bshd,ai_claude,1,rotation,_rope_fwd_kernel,selected,1.0
+large,bshd,ai_claude,1,rotation,_rope_fwd_kernel,short_scoreboard,0.26
+large,bshd,ai_claude,1,rotation,_rope_fwd_kernel,sleeping,0.0
+large,bshd,ai_claude,1,rotation,_rope_fwd_kernel,tex_throttle,0.0
+large,bshd,ai_claude,1,rotation,_rope_fwd_kernel,wait,0.74

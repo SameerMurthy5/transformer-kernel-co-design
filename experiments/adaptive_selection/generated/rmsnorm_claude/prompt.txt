@@ -1,0 +1,38 @@
+Generate a high-performance Triton GPU kernel for the forward pass of RMSNorm, targeting an NVIDIA GeForce RTX 3090.
+Mathematical specification
+Given an input tensor X of shape (N, H), a learnable weight vector W of shape (H,), and a constant epsilon, compute:
+Y = X / sqrt(mean(X², dim=-1, keepdim=True) + epsilon) * W
+Hardware and software environment
+
+* GPU: NVIDIA GeForce RTX 3090, Ampere architecture, 24 GB VRAM
+* PyTorch: 2.8.0
+* Triton: 3.4.0
+* Python: 3.11
+
+Target workload configurations
+
+* N: 128, 512, 2048, 8192
+* H: 1024, 2048, 4096, 8192
+* Datatypes: FP16 and BF16
+* Epsilon: 1e-6
+* Contiguous input tensors
+
+Requirements
+
+* Implement the operation using Triton.
+* Perform normalization and reduction arithmetic in FP32.
+* Return an output with the same shape and datatype as X.
+* Preserve all input tensors.
+* Return a contiguous output tensor.
+* Optimize for steady-state execution latency across the supplied workload configurations.
+* Support all listed configurations without requiring manual code changes.
+* Provide a callable Python wrapper with the signature `rmsnorm_triton(x, weight, eps=1e-6)`.
+
+Generation constraints
+
+* Generate the implementation independently from this specification.
+* Do not search for, inspect, or copy existing RMSNorm kernel implementations.
+* Do not execute benchmarks or use external performance feedback.
+* Produce one complete implementation.
+
+Return the complete Python implementation, followed by a brief explanation of your kernel design and optimization decisions.

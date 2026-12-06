@@ -1,0 +1,5 @@
+==PROF== Connected to process 17806 (/home/sameermurthy/miniconda3/envs/liger-project/bin/python3.11)
+NVIDIA GeForce RTX 3090 | large | bhsd | ai_claude | validation={'q_output_layout': 'bhsd', 'k_output_layout': 'bhsd', 'output_layout_preserved': True, 'aliases_input_storage': False, 'correct': True, 'q_correct': True, 'k_correct': True, 'mutated': False, 'q_mutated': False, 'k_mutated': False, 'cos_mutated': False, 'sin_mutated': False, 'q_alias': False, 'k_alias': False, 'q_output_stride': (33554432, 1048576, 128, 1), 'k_output_stride': (33554432, 1048576, 128, 1), 'q_max_abs_error': 0.015625, 'q_mean_abs_error': 0.001122171524912119, 'k_max_abs_error': 0.015625, 'k_mean_abs_error': 0.0011221475433558226}
+==PROF== Profiling "_rope_fwd_kernel" - 0: 0%....50%....100% - 15 passes
+==PROF== Disconnected from process 17806
+==PROF== Report: /home/sameermurthy/Liger-Kernel/experiments/adaptive_selection/results/profiling/rope_ncu/large_bhsd_ai_claude.ncu-rep

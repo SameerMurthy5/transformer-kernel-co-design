@@ -1,0 +1,143 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "sm_count": 82,
+  "torch": "2.8.0+cu128",
+  "triton": "3.4.0",
+  "cuda": "12.8",
+  "liger_commit": "cc29eda82744aece335c1ca4bd3ace5c9d768048",
+  "liger_module": "/home/sameermurthy/Liger-Kernel/src/liger_kernel/ops/rms_norm.py",
+  "liger_settings_module": "/home/sameermurthy/Liger-Kernel/src/liger_kernel/ops/utils.py",
+  "source_function": "sweep_rmsnorm.rmsnorm_pytorch",
+  "no_grad": true,
+  "compile": {
+    "backend": "inductor",
+    "fullgraph": true,
+    "dynamic": false
+  },
+  "snapshots_sha256": {
+    "liger_rms_norm.py": "a6ec6b0475dfbd60a2b68b9997ca72a09d27ce3e57ba0f22bc3d4ce5cb2f2112",
+    "liger_calculate_settings.txt": "104743b7c65432bce0cd9c5136759854169d379e3c5cd0cbdeb38e194963c6f7",
+    "claude_rmsnorm.py": "5ec47c8d00d03c9ca78a7eb745609c0fb86413cb1e60b21f035de455d70acca7"
+  },
+  "cases": [
+    {
+      "label": "decode_n1_h4096_fp16",
+      "n": 1,
+      "h": 4096,
+      "dtype": "fp16",
+      "epsilon": 1e-05,
+      "benchmark": "LLaMA trace rmsnorm-053",
+      "sources": {
+        "decode_n1_h4096_fp16.py": "1c1dd208f387843b35abebef60914fd00aa163d405ad19dc31f32c81b55277de"
+      },
+      "launches": [
+        {
+          "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_0",
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "tile_constants": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 2048
+          },
+          "warps": 16,
+          "stages": 1,
+          "registers_per_thread": 22,
+          "reported_spills": 0,
+          "shared_memory_bytes": 64
+        }
+      ]
+    },
+    {
+      "label": "head_norm_n32_h128_fp16",
+      "n": 32,
+      "h": 128,
+      "dtype": "fp16",
+      "epsilon": 1e-06,
+      "benchmark": "Qwen3 trace rmsnorm-060",
+      "sources": {
+        "head_norm_n32_h128_fp16.py": "88d26bb144faeb66e1aa26041424feaaffb7120bd5f7b461309589857bdff0c2"
+      },
+      "launches": [
+        {
+          "kernel": "triton_per_fused__to_copy_add_mean_mul_pow_rsqrt_0",
+          "grid": [
+            32,
+            1,
+            1
+          ],
+          "tile_constants": {
+            "XBLOCK": 1
+          },
+          "warps": 2,
+          "stages": 1,
+          "registers_per_thread": 20,
+          "reported_spills": 0,
+          "shared_memory_bytes": 8
+        }
+      ]
+    },
+    {
+      "label": "medium_n2048_h4096_bf16",
+      "n": 2048,
+      "h": 4096,
+      "dtype": "bf16",
+      "epsilon": 1e-06,
+      "benchmark": "synthetic four-backend sweep",
+      "sources": {
+        "medium_n2048_h4096_bf16.py": "c03661b7cc8173d6413f115fd04b592b41556b63c7bc714814867923e9735cff"
+      },
+      "launches": [
+        {
+          "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_0",
+          "grid": [
+            2048,
+            1,
+            1
+          ],
+          "tile_constants": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 2048
+          },
+          "warps": 16,
+          "stages": 1,
+          "registers_per_thread": 22,
+          "reported_spills": 0,
+          "shared_memory_bytes": 64
+        }
+      ]
+    },
+    {
+      "label": "large_n8192_h8192_bf16",
+      "n": 8192,
+      "h": 8192,
+      "dtype": "bf16",
+      "epsilon": 1e-06,
+      "benchmark": "synthetic four-backend sweep",
+      "sources": {
+        "large_n8192_h8192_bf16.py": "a8746dd30f4ee4283a4c24505653f0c1cbf2494cd8b1d655bc5a87b4f037c5f1"
+      },
+      "launches": [
+        {
+          "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_0",
+          "grid": [
+            8192,
+            1,
+            1
+          ],
+          "tile_constants": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 2048
+          },
+          "warps": 16,
+          "stages": 1,
+          "registers_per_thread": 23,
+          "reported_spills": 0,
+          "shared_memory_bytes": 64
+        }
+      ]
+    }
+  ]
+}

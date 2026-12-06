@@ -1,0 +1,8 @@
+{"workload": "small", "n": 128, "width": 4096, "dtype": "fp16", "backend": "ai_claude", "gpu": "NVIDIA GeForce RTX 3090", "checks": {"output_shape": [128, 4096], "output_dtype": "torch.float16", "output_stride": [4096, 1], "output_contiguous": true, "aliases_gate": false, "aliases_up": false, "gate_mutated": false, "up_mutated": false, "correct": true, "max_abs_error": 0.0031576156616210938, "mean_abs_error": 5.5995951697696e-05}, "contract_ok": true}
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/tmp/nsys-report-7cb2.qdstrm'
+[1/1] [0%                          ] small_ai_claude.nsys-repProcessing events...
+[1/1] [0%                          ] small_ai_claude.nsys-rep[1/1] [==========49%               ] small_ai_claude.nsys-rep[1/1] [========================98% ] small_ai_claude.nsys-rep[1/1] [========================100%] small_ai_claude.nsys-rep[1/1] [========================100%] small_ai_claude.nsys-rep
+Generated:
+	/home/sameermurthy/Liger-Kernel/experiments/adaptive_selection/results/profiling/swiglu/nsys/small_ai_claude.nsys-rep

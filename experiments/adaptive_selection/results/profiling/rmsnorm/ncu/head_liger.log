@@ -1,0 +1,5 @@
+==PROF== Connected to process 126221 (/home/sameermurthy/miniconda3/envs/liger-project/bin/python3.11)
+{"workload": "head", "n": 32, "h": 128, "dtype": "fp16", "epsilon": 1e-06, "benchmark": "Qwen3 trace rmsnorm-060", "backend": "liger", "gpu": "NVIDIA GeForce RTX 3090", "checks": {"correct": true, "max_abs_error": 0.0026717185974121094, "mean_abs_error": 0.0001890210114652291, "x_preserved": true, "weight_preserved": true, "output_shape": [32, 128], "output_dtype": "torch.float16", "output_stride": [128, 1], "output_contiguous": true}, "contract_ok": true}
+==PROF== Profiling "_rms_norm_forward_kernel" - 0: 0%....50%....100% - 15 passes
+==PROF== Disconnected from process 126221
+==PROF== Report: /home/sameermurthy/Liger-Kernel/experiments/adaptive_selection/results/profiling/rmsnorm/ncu/head_liger.ncu-rep

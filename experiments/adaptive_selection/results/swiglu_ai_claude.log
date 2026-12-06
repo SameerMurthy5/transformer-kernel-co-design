@@ -1,0 +1,162 @@
+NVIDIA GeForce RTX 3090 | 32 workloads | 128 expected rows
+N=128, I=4096, dtype=fp16
+      eager  10.528 µs  correct=True  eligible=False  status=ok
+   inductor  7.168 µs  correct=True  eligible=True  status=ok
+      liger  7.168 µs  correct=True  eligible=True  status=ok
+  ai_claude  7.168 µs  correct=True  eligible=True  status=ok
+N=128, I=4096, dtype=bf16
+      eager  10.272 µs  correct=True  eligible=False  status=ok
+   inductor  7.168 µs  correct=True  eligible=True  status=ok
+      liger  7.168 µs  correct=True  eligible=True  status=ok
+  ai_claude  7.168 µs  correct=True  eligible=True  status=ok
+N=128, I=8192, dtype=fp16
+      eager  15.360 µs  correct=True  eligible=False  status=ok
+   inductor  11.264 µs  correct=True  eligible=True  status=ok
+      liger  11.168 µs  correct=True  eligible=True  status=ok
+  ai_claude  11.264 µs  correct=True  eligible=True  status=ok
+N=128, I=8192, dtype=bf16
+      eager  15.248 µs  correct=True  eligible=False  status=ok
+   inductor  11.264 µs  correct=True  eligible=True  status=ok
+      liger  11.264 µs  correct=True  eligible=True  status=ok
+  ai_claude  11.264 µs  correct=True  eligible=True  status=ok
+N=128, I=11008, dtype=fp16
+      eager  18.432 µs  correct=True  eligible=False  status=ok
+   inductor  13.312 µs  correct=True  eligible=True  status=ok
+      liger  13.312 µs  correct=True  eligible=True  status=ok
+  ai_claude  13.312 µs  correct=True  eligible=True  status=ok
+N=128, I=11008, dtype=bf16
+      eager  18.432 µs  correct=True  eligible=False  status=ok
+   inductor  13.312 µs  correct=True  eligible=True  status=ok
+      liger  13.312 µs  correct=True  eligible=True  status=ok
+  ai_claude  13.312 µs  correct=True  eligible=True  status=ok
+N=128, I=14336, dtype=fp16
+      eager  23.552 µs  correct=True  eligible=False  status=ok
+   inductor  16.384 µs  correct=True  eligible=True  status=ok
+      liger  16.384 µs  correct=True  eligible=True  status=ok
+  ai_claude  16.384 µs  correct=True  eligible=True  status=ok
+N=128, I=14336, dtype=bf16
+      eager  23.552 µs  correct=True  eligible=False  status=ok
+   inductor  16.384 µs  correct=True  eligible=True  status=ok
+      liger  16.384 µs  correct=True  eligible=True  status=ok
+  ai_claude  16.384 µs  correct=True  eligible=True  status=ok
+N=512, I=4096, dtype=fp16
+      eager  27.424 µs  correct=True  eligible=False  status=ok
+   inductor  18.432 µs  correct=True  eligible=True  status=ok
+      liger  17.408 µs  correct=True  eligible=True  status=ok
+  ai_claude  18.432 µs  correct=True  eligible=True  status=ok
+N=512, I=4096, dtype=bf16
+      eager  27.456 µs  correct=True  eligible=False  status=ok
+   inductor  18.432 µs  correct=True  eligible=True  status=ok
+      liger  18.432 µs  correct=True  eligible=True  status=ok
+  ai_claude  18.432 µs  correct=True  eligible=True  status=ok
+N=512, I=8192, dtype=fp16
+      eager  56.128 µs  correct=True  eligible=False  status=ok
+   inductor  32.880 µs  correct=True  eligible=True  status=ok
+      liger  32.768 µs  correct=True  eligible=True  status=ok
+  ai_claude  32.768 µs  correct=True  eligible=True  status=ok
+N=512, I=8192, dtype=bf16
+      eager  56.320 µs  correct=True  eligible=False  status=ok
+   inductor  32.800 µs  correct=True  eligible=True  status=ok
+      liger  32.768 µs  correct=True  eligible=True  status=ok
+  ai_claude  32.768 µs  correct=True  eligible=True  status=ok
+N=512, I=11008, dtype=fp16
+      eager  72.704 µs  correct=True  eligible=False  status=ok
+   inductor  44.032 µs  correct=True  eligible=True  status=ok
+      liger  43.008 µs  correct=True  eligible=True  status=ok
+  ai_claude  43.072 µs  correct=True  eligible=True  status=ok
+N=512, I=11008, dtype=bf16
+      eager  72.704 µs  correct=True  eligible=False  status=ok
+   inductor  43.712 µs  correct=True  eligible=True  status=ok
+      liger  43.008 µs  correct=True  eligible=True  status=ok
+  ai_claude  43.008 µs  correct=True  eligible=True  status=ok
+N=512, I=14336, dtype=fp16
+      eager  93.184 µs  correct=True  eligible=False  status=ok
+   inductor  55.296 µs  correct=True  eligible=True  status=ok
+      liger  55.296 µs  correct=True  eligible=True  status=ok
+  ai_claude  55.296 µs  correct=True  eligible=True  status=ok
+N=512, I=14336, dtype=bf16
+      eager  93.184 µs  correct=True  eligible=False  status=ok
+   inductor  55.296 µs  correct=True  eligible=True  status=ok
+      liger  55.296 µs  correct=True  eligible=True  status=ok
+  ai_claude  55.296 µs  correct=True  eligible=True  status=ok
+N=2048, I=4096, dtype=fp16
+      eager  106.496 µs  correct=True  eligible=False  status=ok
+   inductor  63.168 µs  correct=True  eligible=True  status=ok
+      liger  62.464 µs  correct=True  eligible=True  status=ok
+  ai_claude  62.688 µs  correct=True  eligible=True  status=ok
+N=2048, I=4096, dtype=bf16
+      eager  106.496 µs  correct=True  eligible=False  status=ok
+   inductor  63.344 µs  correct=True  eligible=True  status=ok
+      liger  62.464 µs  correct=True  eligible=True  status=ok
+  ai_claude  62.464 µs  correct=True  eligible=True  status=ok
+N=2048, I=8192, dtype=fp16
+      eager  205.824 µs  correct=True  eligible=False  status=ok
+   inductor  121.856 µs  correct=True  eligible=True  status=ok
+      liger  121.856 µs  correct=True  eligible=True  status=ok
+  ai_claude  121.856 µs  correct=True  eligible=True  status=ok
+N=2048, I=8192, dtype=bf16
+      eager  204.800 µs  correct=True  eligible=False  status=ok
+   inductor  121.856 µs  correct=True  eligible=True  status=ok
+      liger  121.808 µs  correct=True  eligible=True  status=ok
+  ai_claude  121.856 µs  correct=True  eligible=True  status=ok
+N=2048, I=11008, dtype=fp16
+      eager  273.408 µs  correct=True  eligible=False  status=ok
+   inductor  162.816 µs  correct=True  eligible=True  status=ok
+      liger  161.792 µs  correct=True  eligible=True  status=ok
+  ai_claude  162.816 µs  correct=True  eligible=True  status=ok
+N=2048, I=11008, dtype=bf16
+      eager  273.408 µs  correct=True  eligible=False  status=ok
+   inductor  162.816 µs  correct=True  eligible=True  status=ok
+      liger  161.792 µs  correct=True  eligible=True  status=ok
+  ai_claude  161.856 µs  correct=True  eligible=True  status=ok
+N=2048, I=14336, dtype=fp16
+      eager  353.280 µs  correct=True  eligible=False  status=ok
+   inductor  210.944 µs  correct=True  eligible=True  status=ok
+      liger  210.880 µs  correct=True  eligible=True  status=ok
+  ai_claude  210.720 µs  correct=True  eligible=True  status=ok
+N=2048, I=14336, dtype=bf16
+      eager  353.280 µs  correct=True  eligible=False  status=ok
+   inductor  210.944 µs  correct=True  eligible=True  status=ok
+      liger  210.656 µs  correct=True  eligible=True  status=ok
+  ai_claude  209.920 µs  correct=True  eligible=True  status=ok
+N=8192, I=4096, dtype=fp16
+      eager  403.456 µs  correct=True  eligible=False  status=ok
+   inductor  239.728 µs  correct=True  eligible=True  status=ok
+      liger  239.616 µs  correct=True  eligible=True  status=ok
+  ai_claude  239.616 µs  correct=True  eligible=True  status=ok
+N=8192, I=4096, dtype=bf16
+      eager  403.456 µs  correct=True  eligible=False  status=ok
+   inductor  240.528 µs  correct=True  eligible=True  status=ok
+      liger  239.616 µs  correct=True  eligible=True  status=ok
+  ai_claude  239.616 µs  correct=True  eligible=True  status=ok
+N=8192, I=8192, dtype=fp16
+      eager  800.624 µs  correct=True  eligible=False  status=ok
+   inductor  476.160 µs  correct=True  eligible=True  status=ok
+      liger  477.184 µs  correct=True  eligible=True  status=ok
+  ai_claude  476.160 µs  correct=True  eligible=True  status=ok
+N=8192, I=8192, dtype=bf16
+      eager  797.696 µs  correct=True  eligible=False  status=ok
+   inductor  476.160 µs  correct=True  eligible=True  status=ok
+      liger  477.184 µs  correct=True  eligible=True  status=ok
+  ai_claude  477.088 µs  correct=True  eligible=True  status=ok
+N=8192, I=11008, dtype=fp16
+      eager  1070.512 µs  correct=True  eligible=False  status=ok
+   inductor  637.952 µs  correct=True  eligible=True  status=ok
+      liger  638.976 µs  correct=True  eligible=True  status=ok
+  ai_claude  638.976 µs  correct=True  eligible=True  status=ok
+N=8192, I=11008, dtype=bf16
+      eager  1071.104 µs  correct=True  eligible=False  status=ok
+   inductor  637.952 µs  correct=True  eligible=True  status=ok
+      liger  638.976 µs  correct=True  eligible=True  status=ok
+  ai_claude  638.976 µs  correct=True  eligible=True  status=ok
+N=8192, I=14336, dtype=fp16
+      eager  1391.616 µs  correct=True  eligible=False  status=ok
+   inductor  828.416 µs  correct=True  eligible=True  status=ok
+      liger  833.536 µs  correct=True  eligible=True  status=ok
+  ai_claude  831.488 µs  correct=True  eligible=True  status=ok
+N=8192, I=14336, dtype=bf16
+      eager  1391.616 µs  correct=True  eligible=False  status=ok
+   inductor  828.416 µs  correct=True  eligible=True  status=ok
+      liger  833.072 µs  correct=True  eligible=True  status=ok
+  ai_claude  831.488 µs  correct=True  eligible=True  status=ok
+Results saved to /home/sameermurthy/Liger-Kernel/experiments/adaptive_selection/results/swiglu_ai_claude.csv

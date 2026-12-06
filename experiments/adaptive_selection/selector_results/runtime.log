@@ -1,0 +1,11 @@
+rmsnorm_qwen3_decode_16x128
+rmsnorm_llama_prefill_2048x4096
+rmsnorm_gemma3_text_prefill_1024x256
+swiglu_llama_decode_2x14336
+swiglu_qwen3_prefill_2048x3072
+rope_gemma_decode_mutation
+rope_gemma_decode_preservation
+rope_gemma_prefill_mutation
+rope_gemma_prefill_preservation
+rope_synthetic_bhsd_large
+Measured 15000 synchronized calls and 15000 CPU stage samples

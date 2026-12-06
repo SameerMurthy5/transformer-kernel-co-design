@@ -1,0 +1,24 @@
+Design and optimization decisions
+
+What limits speed. The kernel reads 4 bytes and writes 2 bytes per element, and does about 5 FP32 operations. That is far too little math to matter, so memory bandwidth sets the speed. At the largest size (8192 × 14336) it moves about 704 MB, which takes roughly 0.75 ms at the 3090's ~936 GB/s. At the smallest size (128 × 4096) it moves about 3 MB, so launch overhead and per-block overhead dominate. Every decision below is about keeping memory busy or cutting overhead, not about the arithmetic.
+
+One flat 1D grid. The tensors are contiguous and the same shape, so the kernel treats them as one flat array of N·I elements and ignores rows. This removes all 2D index math. It also means I = 11008 needs no special handling, even though it isn't a power of two.
+
+No bounds checks for these shapes. Every target N·I is divisible by 2¹⁵, so the EVEN flag is true for all 32 configurations. The bounds checks are then removed at compile time and each thread does plain, aligned 128-bit loads and stores (8 fp16/bf16 values at a time). Sizes that don't divide evenly automatically use a masked version instead.
+
+Block size depends on problem size. The settings are cached per element count, so there is no runtime autotuning:
+
+Up to 2M elements: BLOCK = 1024 with 4 warps, so each thread does one 16-byte load per input. This gives 512 to 2048 blocks, enough to fill all 82 SMs several times even at N = 128.
+Up to 16M elements: BLOCK = 2048 with 4 warps, two 16-byte loads per input per thread.
+Above that: BLOCK = 4096 with 8 warps, which cuts the number of blocks and their scheduling overhead. With ~6 blocks per SM and two outstanding 16-byte loads per thread per input, there is far more data in flight than needed to keep memory saturated.
+num_stages=1, because there is no loop to pipeline.
+
+Cache hints only when they can't hurt. The 3090's L2 cache is 6 MB. When the total traffic exceeds 12 MB, the inputs are read once and never reused, so their loads get an evict_first hint. That leaves L2 space for the output, which the down-projection GEMM reads next in a real MLP. At N = 128 everything fits in L2, so the hint is off and repeated calls can still hit in cache. The output store always uses the default policy.
+
+Numerics. Both inputs are converted to FP32. SiLU is computed as g / (1 + exp2(-g·log2e)), which compiles to a single fast hardware exp instruction plus one division. This form gives the correct limits at ±∞ (g and −0) and produces no NaNs for finite inputs. The result is rounded to fp16/bf16 only once, at the store.
+
+Indexing. Offsets are 32-bit, and the kernel switches to 64-bit automatically only when N·I + BLOCK would overflow int32. None of the target shapes come close, so the cheaper path is always used.
+
+Wrapper overhead. The launch settings are cached with lru_cache, and the wrapper never syncs with the GPU or adds extra copies for contiguous inputs, so it can be captured in a CUDA graph. At the smallest shapes, Python/Triton launch time can be similar to the kernel's own run time. If your steady-state measurement includes that host overhead, capturing the call in a CUDA graph removes it.
+
+Input preservation. The kernel only reads gate and up. Non-contiguous inputs are copied with .contiguous(), never changed in place. The output is a new contiguous torch.empty tensor with the input's shape and dtype.

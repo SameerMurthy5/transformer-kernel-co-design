@@ -1,0 +1,9 @@
+model,phase,attention_type,rope_q,rope_k,rope_q_out,rope_k_out,sdpa_q,sdpa_k,mutation_safety,calls
+gemma3_text,decode,full_attention,both_singleton,both_singleton,both_singleton,both_singleton,both_singleton,bhsd,safe_in_observed_inference_path,18
+gemma3_text,decode,sliding_attention,both_singleton,both_singleton,both_singleton,both_singleton,both_singleton,bhsd,safe_in_observed_inference_path,18
+gemma3_text,prefill,full_attention,bshd,bshd,bshd,bshd,bshd,bhsd,safe_in_observed_inference_path,6
+gemma3_text,prefill,sliding_attention,bshd,bshd,bshd,bshd,bshd,bhsd,safe_in_observed_inference_path,6
+llama,decode,full_attention,both_singleton,both_singleton,both_singleton,both_singleton,both_singleton,bhsd,safe_in_observed_inference_path,36
+llama,prefill,full_attention,bshd,bshd,bshd,bshd,bshd,bhsd,safe_in_observed_inference_path,12
+qwen3,decode,full_attention,both_singleton,both_singleton,both_singleton,both_singleton,both_singleton,bhsd,safe_in_observed_inference_path,36
+qwen3,prefill,full_attention,bshd,bshd,bshd,bshd,bshd,bhsd,safe_in_observed_inference_path,12

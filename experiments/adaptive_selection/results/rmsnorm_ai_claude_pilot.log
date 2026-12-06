@@ -1,0 +1,16 @@
+N=128, H=1024, dtype=fp16
+  eager: 22.592 µs, eligible=False, status=ok
+  inductor: 4.384 µs, eligible=True, status=ok
+  liger: 4.912 µs, eligible=True, status=ok
+  ai_claude: 4.240 µs, eligible=True, status=ok
+N=2048, H=4096, dtype=bf16
+  eager: 378.880 µs, eligible=False, status=ok
+  inductor: 44.032 µs, eligible=True, status=ok
+  liger: 42.720 µs, eligible=True, status=ok
+  ai_claude: 43.008 µs, eligible=True, status=ok
+N=8192, H=8192, dtype=bf16
+  eager: 2873.344 µs, eligible=False, status=ok
+  inductor: 342.016 µs, eligible=True, status=ok
+  liger: 321.024 µs, eligible=True, status=ok
+  ai_claude: 321.536 µs, eligible=True, status=ok
+Results saved to /home/sameermurthy/Liger-Kernel/experiments/adaptive_selection/results/rmsnorm_ai_claude_pilot.csv

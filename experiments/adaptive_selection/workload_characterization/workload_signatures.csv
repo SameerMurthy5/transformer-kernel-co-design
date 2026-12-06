@@ -1,0 +1,149 @@
+model,phase,operator,dtype,signature,layout,synthetic_grid_match,calls
+gemma3_text,decode,geglu,bfloat16,"N=1, I=10240",contiguous,False,6
+gemma3_text,decode,geglu,bfloat16,"N=2, I=10240",contiguous,False,6
+gemma3_text,decode,geglu,bfloat16,"N=4, I=10240",contiguous,False,6
+gemma3_text,decode,geglu,float16,"N=1, I=10240",contiguous,False,6
+gemma3_text,decode,geglu,float16,"N=2, I=10240",contiguous,False,6
+gemma3_text,decode,geglu,float16,"N=4, I=10240",contiguous,False,6
+gemma3_text,decode,rmsnorm,bfloat16,"N=1, H=2560, row=token",contiguous,False,27
+gemma3_text,decode,rmsnorm,bfloat16,"N=16, H=256, row=token_head",contiguous,False,12
+gemma3_text,decode,rmsnorm,bfloat16,"N=2, H=2560, row=token",contiguous,False,27
+gemma3_text,decode,rmsnorm,bfloat16,"N=32, H=256, row=token_head",contiguous,False,6
+gemma3_text,decode,rmsnorm,bfloat16,"N=4, H=256, row=token_head",contiguous,False,6
+gemma3_text,decode,rmsnorm,bfloat16,"N=4, H=2560, row=token",contiguous,False,27
+gemma3_text,decode,rmsnorm,bfloat16,"N=8, H=256, row=token_head",contiguous,False,12
+gemma3_text,decode,rmsnorm,float16,"N=1, H=2560, row=token",contiguous,False,27
+gemma3_text,decode,rmsnorm,float16,"N=16, H=256, row=token_head",contiguous,False,12
+gemma3_text,decode,rmsnorm,float16,"N=2, H=2560, row=token",contiguous,False,27
+gemma3_text,decode,rmsnorm,float16,"N=32, H=256, row=token_head",contiguous,False,6
+gemma3_text,decode,rmsnorm,float16,"N=4, H=256, row=token_head",contiguous,False,6
+gemma3_text,decode,rmsnorm,float16,"N=4, H=2560, row=token",contiguous,False,27
+gemma3_text,decode,rmsnorm,float16,"N=8, H=256, row=token_head",contiguous,False,12
+gemma3_text,decode,rope,bfloat16,"B=1, S=1, HQ=8, HKV=4, D=256","Q=both_singleton, K=both_singleton",False,6
+gemma3_text,decode,rope,bfloat16,"B=2, S=1, HQ=8, HKV=4, D=256","Q=both_singleton, K=both_singleton",False,6
+gemma3_text,decode,rope,bfloat16,"B=4, S=1, HQ=8, HKV=4, D=256","Q=both_singleton, K=both_singleton",False,6
+gemma3_text,decode,rope,float16,"B=1, S=1, HQ=8, HKV=4, D=256","Q=both_singleton, K=both_singleton",False,6
+gemma3_text,decode,rope,float16,"B=2, S=1, HQ=8, HKV=4, D=256","Q=both_singleton, K=both_singleton",False,6
+gemma3_text,decode,rope,float16,"B=4, S=1, HQ=8, HKV=4, D=256","Q=both_singleton, K=both_singleton",False,6
+gemma3_text,prefill,geglu,bfloat16,"N=128, I=10240",contiguous,False,2
+gemma3_text,prefill,geglu,bfloat16,"N=2048, I=10240",contiguous,False,2
+gemma3_text,prefill,geglu,bfloat16,"N=514, I=10240",contiguous,False,2
+gemma3_text,prefill,geglu,float16,"N=128, I=10240",contiguous,False,2
+gemma3_text,prefill,geglu,float16,"N=2048, I=10240",contiguous,False,2
+gemma3_text,prefill,geglu,float16,"N=514, I=10240",contiguous,False,2
+gemma3_text,prefill,rmsnorm,bfloat16,"N=1024, H=256, row=token_head",strided,False,2
+gemma3_text,prefill,rmsnorm,bfloat16,"N=128, H=2560, row=token",contiguous,False,9
+gemma3_text,prefill,rmsnorm,bfloat16,"N=16384, H=256, row=token_head",strided,False,2
+gemma3_text,prefill,rmsnorm,bfloat16,"N=2048, H=2560, row=token",contiguous,False,9
+gemma3_text,prefill,rmsnorm,bfloat16,"N=2056, H=256, row=token_head",strided,False,2
+gemma3_text,prefill,rmsnorm,bfloat16,"N=4112, H=256, row=token_head",strided,False,2
+gemma3_text,prefill,rmsnorm,bfloat16,"N=512, H=256, row=token_head",strided,False,2
+gemma3_text,prefill,rmsnorm,bfloat16,"N=514, H=2560, row=token",contiguous,False,9
+gemma3_text,prefill,rmsnorm,bfloat16,"N=8192, H=256, row=token_head",strided,False,2
+gemma3_text,prefill,rmsnorm,float16,"N=1024, H=256, row=token_head",strided,False,2
+gemma3_text,prefill,rmsnorm,float16,"N=128, H=2560, row=token",contiguous,False,9
+gemma3_text,prefill,rmsnorm,float16,"N=16384, H=256, row=token_head",strided,False,2
+gemma3_text,prefill,rmsnorm,float16,"N=2048, H=2560, row=token",contiguous,False,9
+gemma3_text,prefill,rmsnorm,float16,"N=2056, H=256, row=token_head",strided,False,2
+gemma3_text,prefill,rmsnorm,float16,"N=4112, H=256, row=token_head",strided,False,2
+gemma3_text,prefill,rmsnorm,float16,"N=512, H=256, row=token_head",strided,False,2
+gemma3_text,prefill,rmsnorm,float16,"N=514, H=2560, row=token",contiguous,False,9
+gemma3_text,prefill,rmsnorm,float16,"N=8192, H=256, row=token_head",strided,False,2
+gemma3_text,prefill,rope,bfloat16,"B=1, S=128, HQ=8, HKV=4, D=256","Q=bshd, K=bshd",False,2
+gemma3_text,prefill,rope,bfloat16,"B=2, S=257, HQ=8, HKV=4, D=256","Q=bshd, K=bshd",False,2
+gemma3_text,prefill,rope,bfloat16,"B=4, S=512, HQ=8, HKV=4, D=256","Q=bshd, K=bshd",False,2
+gemma3_text,prefill,rope,float16,"B=1, S=128, HQ=8, HKV=4, D=256","Q=bshd, K=bshd",False,2
+gemma3_text,prefill,rope,float16,"B=2, S=257, HQ=8, HKV=4, D=256","Q=bshd, K=bshd",False,2
+gemma3_text,prefill,rope,float16,"B=4, S=512, HQ=8, HKV=4, D=256","Q=bshd, K=bshd",False,2
+llama,decode,rmsnorm,bfloat16,"N=1, H=4096, row=token",contiguous,False,15
+llama,decode,rmsnorm,bfloat16,"N=2, H=4096, row=token",contiguous,False,15
+llama,decode,rmsnorm,bfloat16,"N=4, H=4096, row=token",contiguous,False,15
+llama,decode,rmsnorm,float16,"N=1, H=4096, row=token",contiguous,False,15
+llama,decode,rmsnorm,float16,"N=2, H=4096, row=token",contiguous,False,15
+llama,decode,rmsnorm,float16,"N=4, H=4096, row=token",contiguous,False,15
+llama,decode,rope,bfloat16,"B=1, S=1, HQ=32, HKV=8, D=128","Q=both_singleton, K=both_singleton",False,6
+llama,decode,rope,bfloat16,"B=2, S=1, HQ=32, HKV=8, D=128","Q=both_singleton, K=both_singleton",False,6
+llama,decode,rope,bfloat16,"B=4, S=1, HQ=32, HKV=8, D=128","Q=both_singleton, K=both_singleton",False,6
+llama,decode,rope,float16,"B=1, S=1, HQ=32, HKV=8, D=128","Q=both_singleton, K=both_singleton",False,6
+llama,decode,rope,float16,"B=2, S=1, HQ=32, HKV=8, D=128","Q=both_singleton, K=both_singleton",False,6
+llama,decode,rope,float16,"B=4, S=1, HQ=32, HKV=8, D=128","Q=both_singleton, K=both_singleton",False,6
+llama,decode,swiglu,bfloat16,"N=1, I=14336",contiguous,False,6
+llama,decode,swiglu,bfloat16,"N=2, I=14336",contiguous,False,6
+llama,decode,swiglu,bfloat16,"N=4, I=14336",contiguous,False,6
+llama,decode,swiglu,float16,"N=1, I=14336",contiguous,False,6
+llama,decode,swiglu,float16,"N=2, I=14336",contiguous,False,6
+llama,decode,swiglu,float16,"N=4, I=14336",contiguous,False,6
+llama,prefill,rmsnorm,bfloat16,"N=128, H=4096, row=token",contiguous,True,5
+llama,prefill,rmsnorm,bfloat16,"N=2048, H=4096, row=token",contiguous,True,5
+llama,prefill,rmsnorm,bfloat16,"N=514, H=4096, row=token",contiguous,False,5
+llama,prefill,rmsnorm,float16,"N=128, H=4096, row=token",contiguous,True,5
+llama,prefill,rmsnorm,float16,"N=2048, H=4096, row=token",contiguous,True,5
+llama,prefill,rmsnorm,float16,"N=514, H=4096, row=token",contiguous,False,5
+llama,prefill,rope,bfloat16,"B=1, S=128, HQ=32, HKV=8, D=128","Q=bshd, K=bshd",True,2
+llama,prefill,rope,bfloat16,"B=2, S=257, HQ=32, HKV=8, D=128","Q=bshd, K=bshd",False,2
+llama,prefill,rope,bfloat16,"B=4, S=512, HQ=32, HKV=8, D=128","Q=bshd, K=bshd",True,2
+llama,prefill,rope,float16,"B=1, S=128, HQ=32, HKV=8, D=128","Q=bshd, K=bshd",True,2
+llama,prefill,rope,float16,"B=2, S=257, HQ=32, HKV=8, D=128","Q=bshd, K=bshd",False,2
+llama,prefill,rope,float16,"B=4, S=512, HQ=32, HKV=8, D=128","Q=bshd, K=bshd",True,2
+llama,prefill,swiglu,bfloat16,"N=128, I=14336",contiguous,True,2
+llama,prefill,swiglu,bfloat16,"N=2048, I=14336",contiguous,True,2
+llama,prefill,swiglu,bfloat16,"N=514, I=14336",contiguous,False,2
+llama,prefill,swiglu,float16,"N=128, I=14336",contiguous,True,2
+llama,prefill,swiglu,float16,"N=2048, I=14336",contiguous,True,2
+llama,prefill,swiglu,float16,"N=514, I=14336",contiguous,False,2
+qwen3,decode,rmsnorm,bfloat16,"N=1, H=1024, row=token",contiguous,False,15
+qwen3,decode,rmsnorm,bfloat16,"N=16, H=128, row=token_head",contiguous,False,12
+qwen3,decode,rmsnorm,bfloat16,"N=2, H=1024, row=token",contiguous,False,15
+qwen3,decode,rmsnorm,bfloat16,"N=32, H=128, row=token_head",contiguous,False,12
+qwen3,decode,rmsnorm,bfloat16,"N=4, H=1024, row=token",contiguous,False,15
+qwen3,decode,rmsnorm,bfloat16,"N=64, H=128, row=token_head",contiguous,False,6
+qwen3,decode,rmsnorm,bfloat16,"N=8, H=128, row=token_head",contiguous,False,6
+qwen3,decode,rmsnorm,float16,"N=1, H=1024, row=token",contiguous,False,15
+qwen3,decode,rmsnorm,float16,"N=16, H=128, row=token_head",contiguous,False,12
+qwen3,decode,rmsnorm,float16,"N=2, H=1024, row=token",contiguous,False,15
+qwen3,decode,rmsnorm,float16,"N=32, H=128, row=token_head",contiguous,False,12
+qwen3,decode,rmsnorm,float16,"N=4, H=1024, row=token",contiguous,False,15
+qwen3,decode,rmsnorm,float16,"N=64, H=128, row=token_head",contiguous,False,6
+qwen3,decode,rmsnorm,float16,"N=8, H=128, row=token_head",contiguous,False,6
+qwen3,decode,rope,bfloat16,"B=1, S=1, HQ=16, HKV=8, D=128","Q=both_singleton, K=both_singleton",False,6
+qwen3,decode,rope,bfloat16,"B=2, S=1, HQ=16, HKV=8, D=128","Q=both_singleton, K=both_singleton",False,6
+qwen3,decode,rope,bfloat16,"B=4, S=1, HQ=16, HKV=8, D=128","Q=both_singleton, K=both_singleton",False,6
+qwen3,decode,rope,float16,"B=1, S=1, HQ=16, HKV=8, D=128","Q=both_singleton, K=both_singleton",False,6
+qwen3,decode,rope,float16,"B=2, S=1, HQ=16, HKV=8, D=128","Q=both_singleton, K=both_singleton",False,6
+qwen3,decode,rope,float16,"B=4, S=1, HQ=16, HKV=8, D=128","Q=both_singleton, K=both_singleton",False,6
+qwen3,decode,swiglu,bfloat16,"N=1, I=3072",contiguous,False,6
+qwen3,decode,swiglu,bfloat16,"N=2, I=3072",contiguous,False,6
+qwen3,decode,swiglu,bfloat16,"N=4, I=3072",contiguous,False,6
+qwen3,decode,swiglu,float16,"N=1, I=3072",contiguous,False,6
+qwen3,decode,swiglu,float16,"N=2, I=3072",contiguous,False,6
+qwen3,decode,swiglu,float16,"N=4, I=3072",contiguous,False,6
+qwen3,prefill,rmsnorm,bfloat16,"N=1024, H=128, row=token_head",contiguous,False,2
+qwen3,prefill,rmsnorm,bfloat16,"N=128, H=1024, row=token",contiguous,True,5
+qwen3,prefill,rmsnorm,bfloat16,"N=16384, H=128, row=token_head",contiguous,False,2
+qwen3,prefill,rmsnorm,bfloat16,"N=2048, H=1024, row=token",contiguous,True,5
+qwen3,prefill,rmsnorm,bfloat16,"N=2048, H=128, row=token_head",contiguous,False,2
+qwen3,prefill,rmsnorm,bfloat16,"N=32768, H=128, row=token_head",contiguous,False,2
+qwen3,prefill,rmsnorm,bfloat16,"N=4112, H=128, row=token_head",contiguous,False,2
+qwen3,prefill,rmsnorm,bfloat16,"N=514, H=1024, row=token",contiguous,False,5
+qwen3,prefill,rmsnorm,bfloat16,"N=8224, H=128, row=token_head",contiguous,False,2
+qwen3,prefill,rmsnorm,float16,"N=1024, H=128, row=token_head",contiguous,False,2
+qwen3,prefill,rmsnorm,float16,"N=128, H=1024, row=token",contiguous,True,5
+qwen3,prefill,rmsnorm,float16,"N=16384, H=128, row=token_head",contiguous,False,2
+qwen3,prefill,rmsnorm,float16,"N=2048, H=1024, row=token",contiguous,True,5
+qwen3,prefill,rmsnorm,float16,"N=2048, H=128, row=token_head",contiguous,False,2
+qwen3,prefill,rmsnorm,float16,"N=32768, H=128, row=token_head",contiguous,False,2
+qwen3,prefill,rmsnorm,float16,"N=4112, H=128, row=token_head",contiguous,False,2
+qwen3,prefill,rmsnorm,float16,"N=514, H=1024, row=token",contiguous,False,5
+qwen3,prefill,rmsnorm,float16,"N=8224, H=128, row=token_head",contiguous,False,2
+qwen3,prefill,rope,bfloat16,"B=1, S=128, HQ=16, HKV=8, D=128","Q=bshd, K=bshd",False,2
+qwen3,prefill,rope,bfloat16,"B=2, S=257, HQ=16, HKV=8, D=128","Q=bshd, K=bshd",False,2
+qwen3,prefill,rope,bfloat16,"B=4, S=512, HQ=16, HKV=8, D=128","Q=bshd, K=bshd",False,2
+qwen3,prefill,rope,float16,"B=1, S=128, HQ=16, HKV=8, D=128","Q=bshd, K=bshd",False,2
+qwen3,prefill,rope,float16,"B=2, S=257, HQ=16, HKV=8, D=128","Q=bshd, K=bshd",False,2
+qwen3,prefill,rope,float16,"B=4, S=512, HQ=16, HKV=8, D=128","Q=bshd, K=bshd",False,2
+qwen3,prefill,swiglu,bfloat16,"N=128, I=3072",contiguous,False,2
+qwen3,prefill,swiglu,bfloat16,"N=2048, I=3072",contiguous,False,2
+qwen3,prefill,swiglu,bfloat16,"N=514, I=3072",contiguous,False,2
+qwen3,prefill,swiglu,float16,"N=128, I=3072",contiguous,False,2
+qwen3,prefill,swiglu,float16,"N=2048, I=3072",contiguous,False,2
+qwen3,prefill,swiglu,float16,"N=514, I=3072",contiguous,False,2

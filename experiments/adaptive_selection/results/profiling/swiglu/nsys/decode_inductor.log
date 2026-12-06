@@ -1,0 +1,8 @@
+{"workload": "decode", "n": 2, "width": 14336, "dtype": "fp16", "backend": "inductor", "gpu": "NVIDIA GeForce RTX 3090", "checks": {"output_shape": [2, 14336], "output_dtype": "torch.float16", "output_stride": [14336, 1], "output_contiguous": true, "aliases_gate": false, "aliases_up": false, "gate_mutated": false, "up_mutated": false, "correct": true, "max_abs_error": 0.00262451171875, "mean_abs_error": 5.630254599964246e-05}, "contract_ok": true}
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/tmp/nsys-report-bc91.qdstrm'
+[1/1] [0%                          ] decode_inductor.nsys-repProcessing events...
+[1/1] [0%                          ] decode_inductor.nsys-rep[1/1] [==========49%               ] decode_inductor.nsys-rep[1/1] [========================97% ] decode_inductor.nsys-rep[1/1] [========================100%] decode_inductor.nsys-rep[1/1] [========================100%] decode_inductor.nsys-rep
+Generated:
+	/home/sameermurthy/Liger-Kernel/experiments/adaptive_selection/results/profiling/swiglu/nsys/decode_inductor.nsys-rep

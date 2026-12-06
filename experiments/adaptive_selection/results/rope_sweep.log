@@ -1,0 +1,868 @@
+GPU: NVIDIA GeForce RTX 3090
+Total configurations: 96
+
+[1/96] B=1, S=128, H_Q=16, H_KV=4, D=64, dtype=bf16
+  eager: correct=True, mutated=False, q_mean_error=0.00146562, k_mean_error=0.00149351
+  inductor: correct=True, mutated=False, q_mean_error=0.00110371, k_mean_error=0.00111422
+  liger: correct=True, mutated=False, q_mean_error=0.00128468, k_mean_error=0.00130548
+  eager          31.536 us
+  inductor        6.144 us
+  liger          11.264 us
+  Winner: inductor
+
+[2/96] B=1, S=128, H_Q=16, H_KV=4, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019110, k_mean_error=0.00019062
+  inductor: correct=True, mutated=False, q_mean_error=0.00013919, k_mean_error=0.00013892
+  liger: correct=True, mutated=False, q_mean_error=0.00016542, k_mean_error=0.00016478
+  eager          31.360 us
+  inductor        6.144 us
+  liger          11.264 us
+  Winner: inductor
+
+[3/96] B=1, S=128, H_Q=16, H_KV=4, D=128, dtype=bf16
+  eager: correct=True, mutated=False, q_mean_error=0.00146459, k_mean_error=0.00146692
+  inductor: correct=True, mutated=False, q_mean_error=0.00110519, k_mean_error=0.00110884
+  liger: correct=True, mutated=False, q_mean_error=0.00128644, k_mean_error=0.00128898
+  eager          33.792 us
+  inductor        7.168 us
+  liger          11.264 us
+  Winner: inductor
+
+[4/96] B=1, S=128, H_Q=16, H_KV=4, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019040, k_mean_error=0.00019006
+  inductor: correct=True, mutated=False, q_mean_error=0.00013912, k_mean_error=0.00014006
+  liger: correct=True, mutated=False, q_mean_error=0.00016499, k_mean_error=0.00016483
+  eager          33.792 us
+  inductor        7.168 us
+  liger          11.392 us
+  Winner: inductor
+
+[5/96] B=1, S=128, H_Q=32, H_KV=8, D=64, dtype=bf16
+  eager: correct=True, mutated=False, q_mean_error=0.00146850, k_mean_error=0.00147397
+  inductor: correct=True, mutated=False, q_mean_error=0.00110476, k_mean_error=0.00110921
+  liger: correct=True, mutated=False, q_mean_error=0.00128701, k_mean_error=0.00128824
+  eager          33.792 us
+  inductor        7.168 us
+  liger          12.032 us
+  Winner: inductor
+
+[6/96] B=1, S=128, H_Q=32, H_KV=8, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019044, k_mean_error=0.00019259
+  inductor: correct=True, mutated=False, q_mean_error=0.00013874, k_mean_error=0.00014004
+  liger: correct=True, mutated=False, q_mean_error=0.00016458, k_mean_error=0.00016564
+  eager          33.792 us
+  inductor        7.200 us
+  liger          12.016 us
+  Winner: inductor
+
+[7/96] B=1, S=128, H_Q=32, H_KV=8, D=128, dtype=bf16
+  eager: correct=True, mutated=False, q_mean_error=0.00146549, k_mean_error=0.00146700
+  inductor: correct=True, mutated=False, q_mean_error=0.00110549, k_mean_error=0.00110531
+  liger: correct=True, mutated=False, q_mean_error=0.00128615, k_mean_error=0.00128610
+  eager          40.960 us
+  inductor        9.216 us
+  liger          14.336 us
+  Winner: inductor
+
+[8/96] B=1, S=128, H_Q=32, H_KV=8, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019101, k_mean_error=0.00019060
+  inductor: correct=True, mutated=False, q_mean_error=0.00013957, k_mean_error=0.00013924
+  liger: correct=True, mutated=False, q_mean_error=0.00016535, k_mean_error=0.00016472
+  eager          40.960 us
+  inductor        8.192 us
+  liger          14.336 us
+  Winner: inductor
+
+[9/96] B=1, S=128, H_Q=32, H_KV=32, D=64, dtype=bf16
+  eager: correct=True, mutated=False, q_mean_error=0.00147506, k_mean_error=0.00147189
+  inductor: correct=True, mutated=False, q_mean_error=0.00110693, k_mean_error=0.00110537
+  liger: correct=True, mutated=False, q_mean_error=0.00129272, k_mean_error=0.00128825
+  eager          36.864 us
+  inductor        6.144 us
+  liger          12.288 us
+  Winner: inductor
+
+[10/96] B=1, S=128, H_Q=32, H_KV=32, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019216, k_mean_error=0.00019147
+  inductor: correct=True, mutated=False, q_mean_error=0.00013996, k_mean_error=0.00013981
+  liger: correct=True, mutated=False, q_mean_error=0.00016613, k_mean_error=0.00016579
+  eager          36.864 us
+  inductor        6.144 us
+  liger          12.288 us
+  Winner: inductor
+
+[11/96] B=1, S=128, H_Q=32, H_KV=32, D=128, dtype=bf16
+  eager: correct=True, mutated=False, q_mean_error=0.00146985, k_mean_error=0.00146885
+  inductor: correct=True, mutated=False, q_mean_error=0.00110648, k_mean_error=0.00110686
+  liger: correct=True, mutated=False, q_mean_error=0.00128844, k_mean_error=0.00128862
+  eager          47.104 us
+  inductor        8.192 us
+  liger          17.088 us
+  Winner: inductor
+
+[12/96] B=1, S=128, H_Q=32, H_KV=32, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019081, k_mean_error=0.00019091
+  inductor: correct=True, mutated=False, q_mean_error=0.00013939, k_mean_error=0.00013915
+  liger: correct=True, mutated=False, q_mean_error=0.00016532, k_mean_error=0.00016505
+  eager          47.104 us
+  inductor        8.192 us
+  liger          17.408 us
+  Winner: inductor
+
+[13/96] B=1, S=512, H_Q=16, H_KV=4, D=64, dtype=bf16
+  eager: correct=True, mutated=False, q_mean_error=0.00156074, k_mean_error=0.00154968
+  inductor: correct=True, mutated=False, q_mean_error=0.00111979, k_mean_error=0.00111346
+  liger: correct=True, mutated=False, q_mean_error=0.00133989, k_mean_error=0.00133243
+  eager          40.960 us
+  inductor        9.216 us
+  liger          14.336 us
+  Winner: inductor
+
+[14/96] B=1, S=512, H_Q=16, H_KV=4, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019984, k_mean_error=0.00019946
+  inductor: correct=True, mutated=False, q_mean_error=0.00014041, k_mean_error=0.00014036
+  liger: correct=True, mutated=False, q_mean_error=0.00017007, k_mean_error=0.00016964
+  eager          40.960 us
+  inductor        8.928 us
+  liger          14.336 us
+  Winner: inductor
+
+[15/96] B=1, S=512, H_Q=16, H_KV=4, D=128, dtype=bf16
+  eager: correct=True, mutated=False, q_mean_error=0.00155731, k_mean_error=0.00156078
+  inductor: correct=True, mutated=False, q_mean_error=0.00111989, k_mean_error=0.00112127
+  liger: correct=True, mutated=False, q_mean_error=0.00133888, k_mean_error=0.00133975
+  eager          55.296 us
+  inductor       11.264 us
+  liger          17.408 us
+  Winner: inductor
+
+[16/96] B=1, S=512, H_Q=16, H_KV=4, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019899, k_mean_error=0.00019925
+  inductor: correct=True, mutated=False, q_mean_error=0.00014020, k_mean_error=0.00014033
+  liger: correct=True, mutated=False, q_mean_error=0.00016979, k_mean_error=0.00016988
+  eager          55.296 us
+  inductor       11.264 us
+  liger          17.408 us
+  Winner: inductor
+
+[17/96] B=1, S=512, H_Q=32, H_KV=8, D=64, dtype=bf16
+  eager: correct=True, mutated=False, q_mean_error=0.00155938, k_mean_error=0.00155923
+  inductor: correct=True, mutated=False, q_mean_error=0.00111978, k_mean_error=0.00112054
+  liger: correct=True, mutated=False, q_mean_error=0.00133979, k_mean_error=0.00134155
+  eager          54.336 us
+  inductor       11.264 us
+  liger          18.304 us
+  Winner: inductor
+
+[18/96] B=1, S=512, H_Q=32, H_KV=8, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019975, k_mean_error=0.00019996
+  inductor: correct=True, mutated=False, q_mean_error=0.00014043, k_mean_error=0.00014004
+  liger: correct=True, mutated=False, q_mean_error=0.00017008, k_mean_error=0.00016971
+  eager          54.272 us
+  inductor       11.264 us
+  liger          18.400 us
+  Winner: inductor
+
+[19/96] B=1, S=512, H_Q=32, H_KV=8, D=128, dtype=bf16
+  eager: correct=True, mutated=False, q_mean_error=0.00155571, k_mean_error=0.00155409
+  inductor: correct=True, mutated=False, q_mean_error=0.00111953, k_mean_error=0.00111788
+  liger: correct=True, mutated=False, q_mean_error=0.00133910, k_mean_error=0.00133614
+  eager          92.160 us
+  inductor       17.408 us
+  liger          30.720 us
+  Winner: inductor
+
+[20/96] B=1, S=512, H_Q=32, H_KV=8, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019931, k_mean_error=0.00019935
+  inductor: correct=True, mutated=False, q_mean_error=0.00014021, k_mean_error=0.00014025
+  liger: correct=True, mutated=False, q_mean_error=0.00016990, k_mean_error=0.00016973
+  eager          92.160 us
+  inductor       17.408 us
+  liger          29.712 us
+  Winner: inductor
+
+[21/96] B=1, S=512, H_Q=32, H_KV=32, D=64, dtype=bf16
+  eager: correct=True, mutated=False, q_mean_error=0.00155906, k_mean_error=0.00155991
+  inductor: correct=True, mutated=False, q_mean_error=0.00111720, k_mean_error=0.00111766
+  liger: correct=True, mutated=False, q_mean_error=0.00133863, k_mean_error=0.00133860
+  eager          70.656 us
+  inductor       13.312 us
+  liger          24.576 us
+  Winner: inductor
+
+[22/96] B=1, S=512, H_Q=32, H_KV=32, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019931, k_mean_error=0.00019927
+  inductor: correct=True, mutated=False, q_mean_error=0.00013994, k_mean_error=0.00014002
+  liger: correct=True, mutated=False, q_mean_error=0.00016956, k_mean_error=0.00016961
+  eager          70.656 us
+  inductor       13.312 us
+  liger          24.576 us
+  Winner: inductor
+
+[23/96] B=1, S=512, H_Q=32, H_KV=32, D=128, dtype=bf16
+  eager: correct=True, mutated=False, q_mean_error=0.00155425, k_mean_error=0.00155547
+  inductor: correct=True, mutated=False, q_mean_error=0.00111825, k_mean_error=0.00111927
+  liger: correct=True, mutated=False, q_mean_error=0.00133758, k_mean_error=0.00133832
+  eager         134.112 us
+  inductor       24.576 us
+  liger          48.128 us
+  Winner: inductor
+
+[24/96] B=1, S=512, H_Q=32, H_KV=32, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019899, k_mean_error=0.00019939
+  inductor: correct=True, mutated=False, q_mean_error=0.00014007, k_mean_error=0.00014024
+  liger: correct=True, mutated=False, q_mean_error=0.00016946, k_mean_error=0.00016990
+  eager         133.504 us
+  inductor       24.576 us
+  liger          47.104 us
+  Winner: inductor
+
+[25/96] B=1, S=2048, H_Q=16, H_KV=4, D=64, dtype=bf16
+  eager: correct=True, mutated=False, q_mean_error=0.00160314, k_mean_error=0.00160464
+  inductor: correct=True, mutated=False, q_mean_error=0.00112053, k_mean_error=0.00112182
+  liger: correct=True, mutated=False, q_mean_error=0.00136256, k_mean_error=0.00136348
+  eager          93.184 us
+  inductor       18.432 us
+  liger          31.744 us
+  Winner: inductor
+
+[26/96] B=1, S=2048, H_Q=16, H_KV=4, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020263, k_mean_error=0.00020311
+  inductor: correct=True, mutated=False, q_mean_error=0.00014029, k_mean_error=0.00014031
+  liger: correct=True, mutated=False, q_mean_error=0.00017153, k_mean_error=0.00017153
+  eager          93.184 us
+  inductor       18.240 us
+  liger          31.744 us
+  Winner: inductor
+
+[27/96] B=1, S=2048, H_Q=16, H_KV=4, D=128, dtype=bf16
+  eager: correct=True, mutated=False, q_mean_error=0.00160076, k_mean_error=0.00160186
+  inductor: correct=True, mutated=False, q_mean_error=0.00112037, k_mean_error=0.00112052
+  liger: correct=True, mutated=False, q_mean_error=0.00136181, k_mean_error=0.00136053
+  eager         167.936 us
+  inductor       32.768 us
+  liger          60.416 us
+  Winner: inductor
+
+[28/96] B=1, S=2048, H_Q=16, H_KV=4, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020263, k_mean_error=0.00020271
+  inductor: correct=True, mutated=False, q_mean_error=0.00014036, k_mean_error=0.00014043
+  liger: correct=True, mutated=False, q_mean_error=0.00017154, k_mean_error=0.00017166
+  eager         167.936 us
+  inductor       32.768 us
+  liger          59.552 us
+  Winner: inductor
+
+[29/96] B=1, S=2048, H_Q=32, H_KV=8, D=64, dtype=bf16
+  eager: correct=True, mutated=False, q_mean_error=0.00160266, k_mean_error=0.00160280
+  inductor: correct=True, mutated=False, q_mean_error=0.00112207, k_mean_error=0.00112125
+  liger: correct=True, mutated=False, q_mean_error=0.00136313, k_mean_error=0.00136170
+  eager         165.888 us
+  inductor       29.696 us
+  liger          60.224 us
+  Winner: inductor
+
+[30/96] B=1, S=2048, H_Q=32, H_KV=8, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020294, k_mean_error=0.00020286
+  inductor: correct=True, mutated=False, q_mean_error=0.00014045, k_mean_error=0.00014052
+  liger: correct=True, mutated=False, q_mean_error=0.00017165, k_mean_error=0.00017186
+  eager         165.888 us
+  inductor       29.696 us
+  liger          60.416 us
+  Winner: inductor
+
+[31/96] B=1, S=2048, H_Q=32, H_KV=8, D=128, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00160233, k_mean_error=0.00160133
+  inductor: correct=True, mutated=False, q_mean_error=0.00112177, k_mean_error=0.00112139
+  liger: correct=True, mutated=False, q_mean_error=0.00136247, k_mean_error=0.00136257
+  eager         312.320 us
+  inductor       60.416 us
+  liger         112.800 us
+  Winner: inductor
+
+[32/96] B=1, S=2048, H_Q=32, H_KV=8, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020258, k_mean_error=0.00020291
+  inductor: correct=True, mutated=False, q_mean_error=0.00014037, k_mean_error=0.00014052
+  liger: correct=True, mutated=False, q_mean_error=0.00017155, k_mean_error=0.00017171
+  eager         312.320 us
+  inductor       60.416 us
+  liger         112.640 us
+  Winner: inductor
+
+[33/96] B=1, S=2048, H_Q=32, H_KV=32, D=64, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00160205, k_mean_error=0.00160185
+  inductor: correct=True, mutated=False, q_mean_error=0.00112061, k_mean_error=0.00112077
+  liger: correct=True, mutated=False, q_mean_error=0.00136132, k_mean_error=0.00136281
+  eager         261.120 us
+  inductor       47.104 us
+  liger          93.184 us
+  Winner: inductor
+
+[34/96] B=1, S=2048, H_Q=32, H_KV=32, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020288, k_mean_error=0.00020282
+  inductor: correct=True, mutated=False, q_mean_error=0.00014039, k_mean_error=0.00014049
+  liger: correct=True, mutated=False, q_mean_error=0.00017159, k_mean_error=0.00017174
+  eager         261.152 us
+  inductor       47.104 us
+  liger          93.184 us
+  Winner: inductor
+
+[35/96] B=1, S=2048, H_Q=32, H_KV=32, D=128, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00160163, k_mean_error=0.00160351
+  inductor: correct=True, mutated=False, q_mean_error=0.00112125, k_mean_error=0.00112229
+  liger: correct=True, mutated=False, q_mean_error=0.00136236, k_mean_error=0.00136364
+  eager         488.448 us
+  inductor      100.352 us
+  liger         174.080 us
+  Winner: inductor
+
+[36/96] B=1, S=2048, H_Q=32, H_KV=32, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020284, k_mean_error=0.00020257
+  inductor: correct=True, mutated=False, q_mean_error=0.00014051, k_mean_error=0.00014038
+  liger: correct=True, mutated=False, q_mean_error=0.00017174, k_mean_error=0.00017155
+  eager         489.472 us
+  inductor      100.352 us
+  liger         174.080 us
+  Winner: inductor
+
+[37/96] B=1, S=8192, H_Q=16, H_KV=4, D=64, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00161464, k_mean_error=0.00161427
+  inductor: correct=True, mutated=False, q_mean_error=0.00112222, k_mean_error=0.00112213
+  liger: correct=True, mutated=False, q_mean_error=0.00136920, k_mean_error=0.00136951
+  eager         317.440 us
+  inductor       82.944 us
+  liger         115.072 us
+  Winner: inductor
+
+[38/96] B=1, S=8192, H_Q=16, H_KV=4, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020377, k_mean_error=0.00020384
+  inductor: correct=True, mutated=False, q_mean_error=0.00014047, k_mean_error=0.00014046
+  liger: correct=True, mutated=False, q_mean_error=0.00017223, k_mean_error=0.00017219
+  eager         317.440 us
+  inductor       83.616 us
+  liger         115.424 us
+  Winner: inductor
+
+[39/96] B=1, S=8192, H_Q=16, H_KV=4, D=128, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00161324, k_mean_error=0.00161460
+  inductor: correct=True, mutated=False, q_mean_error=0.00112174, k_mean_error=0.00112287
+  liger: correct=True, mutated=False, q_mean_error=0.00136845, k_mean_error=0.00136954
+  eager         679.936 us
+  inductor      195.584 us
+  liger         218.112 us
+  Winner: inductor
+
+[40/96] B=1, S=8192, H_Q=16, H_KV=4, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020378, k_mean_error=0.00020360
+  inductor: correct=True, mutated=False, q_mean_error=0.00014048, k_mean_error=0.00014034
+  liger: correct=True, mutated=False, q_mean_error=0.00017222, k_mean_error=0.00017206
+  eager         680.960 us
+  inductor      195.584 us
+  liger         220.160 us
+  Winner: inductor
+
+[41/96] B=1, S=8192, H_Q=32, H_KV=8, D=64, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00161458, k_mean_error=0.00161494
+  inductor: correct=True, mutated=False, q_mean_error=0.00112263, k_mean_error=0.00112272
+  liger: correct=True, mutated=False, q_mean_error=0.00136988, k_mean_error=0.00137043
+  eager         611.328 us
+  inductor      162.816 us
+  liger         220.160 us
+  Winner: inductor
+
+[42/96] B=1, S=8192, H_Q=32, H_KV=8, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020379, k_mean_error=0.00020360
+  inductor: correct=True, mutated=False, q_mean_error=0.00014049, k_mean_error=0.00014025
+  liger: correct=True, mutated=False, q_mean_error=0.00017224, k_mean_error=0.00017200
+  eager         612.352 us
+  inductor      162.816 us
+  liger         220.160 us
+  Winner: inductor
+
+[43/96] B=1, S=8192, H_Q=32, H_KV=8, D=128, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00161410, k_mean_error=0.00161467
+  inductor: correct=True, mutated=False, q_mean_error=0.00112231, k_mean_error=0.00112207
+  liger: correct=True, mutated=False, q_mean_error=0.00136926, k_mean_error=0.00136962
+  eager        1332.224 us
+  inductor      385.024 us
+  liger         423.936 us
+  Winner: inductor
+
+[44/96] B=1, S=8192, H_Q=32, H_KV=8, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020386, k_mean_error=0.00020397
+  inductor: correct=True, mutated=False, q_mean_error=0.00014051, k_mean_error=0.00014056
+  liger: correct=True, mutated=False, q_mean_error=0.00017225, k_mean_error=0.00017238
+  eager        1333.248 us
+  inductor      385.024 us
+  liger         423.936 us
+  Winner: inductor
+
+[45/96] B=1, S=8192, H_Q=32, H_KV=32, D=64, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00161442, k_mean_error=0.00161445
+  inductor: correct=True, mutated=False, q_mean_error=0.00112213, k_mean_error=0.00112214
+  liger: correct=True, mutated=False, q_mean_error=0.00136919, k_mean_error=0.00136951
+  eager         959.488 us
+  inductor      240.528 us
+  liger         345.088 us
+  Winner: inductor
+
+[46/96] B=1, S=8192, H_Q=32, H_KV=32, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020389, k_mean_error=0.00020383
+  inductor: correct=True, mutated=False, q_mean_error=0.00014050, k_mean_error=0.00014045
+  liger: correct=True, mutated=False, q_mean_error=0.00017230, k_mean_error=0.00017226
+  eager         959.488 us
+  inductor      240.640 us
+  liger         345.088 us
+  Winner: inductor
+
+[47/96] B=1, S=8192, H_Q=32, H_KV=32, D=128, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00161406, k_mean_error=0.00161411
+  inductor: correct=True, mutated=False, q_mean_error=0.00112236, k_mean_error=0.00112196
+  liger: correct=True, mutated=False, q_mean_error=0.00136934, k_mean_error=0.00136909
+  eager        2115.296 us
+  inductor      498.736 us
+  liger         668.672 us
+  Winner: inductor
+
+[48/96] B=1, S=8192, H_Q=32, H_KV=32, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020385, k_mean_error=0.00020387
+  inductor: correct=True, mutated=False, q_mean_error=0.00014050, k_mean_error=0.00014049
+  liger: correct=True, mutated=False, q_mean_error=0.00017227, k_mean_error=0.00017228
+  eager        2115.360 us
+  inductor      497.664 us
+  liger         668.672 us
+  Winner: inductor
+
+[49/96] B=4, S=128, H_Q=16, H_KV=4, D=64, dtype=bf16
+  eager: correct=True, mutated=False, q_mean_error=0.00146749, k_mean_error=0.00146869
+  inductor: correct=True, mutated=False, q_mean_error=0.00110382, k_mean_error=0.00110321
+  liger: correct=True, mutated=False, q_mean_error=0.00128707, k_mean_error=0.00128709
+  eager          40.960 us
+  inductor        8.928 us
+  liger          14.336 us
+  Winner: inductor
+
+[50/96] B=4, S=128, H_Q=16, H_KV=4, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019160, k_mean_error=0.00019127
+  inductor: correct=True, mutated=False, q_mean_error=0.00013944, k_mean_error=0.00013950
+  liger: correct=True, mutated=False, q_mean_error=0.00016565, k_mean_error=0.00016533
+  eager          40.960 us
+  inductor        9.216 us
+  liger          14.336 us
+  Winner: inductor
+
+[51/96] B=4, S=128, H_Q=16, H_KV=4, D=128, dtype=bf16
+  eager: correct=True, mutated=False, q_mean_error=0.00147017, k_mean_error=0.00146685
+  inductor: correct=True, mutated=False, q_mean_error=0.00110711, k_mean_error=0.00110756
+  liger: correct=True, mutated=False, q_mean_error=0.00128825, k_mean_error=0.00128778
+  eager          56.064 us
+  inductor       11.264 us
+  liger          18.432 us
+  Winner: inductor
+
+[52/96] B=4, S=128, H_Q=16, H_KV=4, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019077, k_mean_error=0.00019118
+  inductor: correct=True, mutated=False, q_mean_error=0.00013922, k_mean_error=0.00013938
+  liger: correct=True, mutated=False, q_mean_error=0.00016487, k_mean_error=0.00016512
+  eager          55.424 us
+  inductor       11.264 us
+  liger          18.432 us
+  Winner: inductor
+
+[53/96] B=4, S=128, H_Q=32, H_KV=8, D=64, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00147251, k_mean_error=0.00147067
+  inductor: correct=True, mutated=False, q_mean_error=0.00110599, k_mean_error=0.00110317
+  liger: correct=True, mutated=False, q_mean_error=0.00128983, k_mean_error=0.00128819
+  eager          55.296 us
+  inductor       11.264 us
+  liger          18.160 us
+  Winner: inductor
+
+[54/96] B=4, S=128, H_Q=32, H_KV=8, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019162, k_mean_error=0.00019181
+  inductor: correct=True, mutated=False, q_mean_error=0.00013943, k_mean_error=0.00013958
+  liger: correct=True, mutated=False, q_mean_error=0.00016546, k_mean_error=0.00016591
+  eager          54.272 us
+  inductor       11.264 us
+  liger          18.112 us
+  Winner: inductor
+
+[55/96] B=4, S=128, H_Q=32, H_KV=8, D=128, dtype=bf16
+  eager: correct=True, mutated=False, q_mean_error=0.00146500, k_mean_error=0.00146526
+  inductor: correct=True, mutated=False, q_mean_error=0.00110389, k_mean_error=0.00110368
+  liger: correct=True, mutated=False, q_mean_error=0.00128452, k_mean_error=0.00128309
+  eager          92.160 us
+  inductor       17.408 us
+  liger          29.696 us
+  Winner: inductor
+
+[56/96] B=4, S=128, H_Q=32, H_KV=8, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019092, k_mean_error=0.00019093
+  inductor: correct=True, mutated=False, q_mean_error=0.00013939, k_mean_error=0.00013938
+  liger: correct=True, mutated=False, q_mean_error=0.00016518, k_mean_error=0.00016503
+  eager          92.160 us
+  inductor       17.408 us
+  liger          29.696 us
+  Winner: inductor
+
+[57/96] B=4, S=128, H_Q=32, H_KV=32, D=64, dtype=bf16
+  eager: correct=True, mutated=False, q_mean_error=0.00147357, k_mean_error=0.00147156
+  inductor: correct=True, mutated=False, q_mean_error=0.00110695, k_mean_error=0.00110654
+  liger: correct=True, mutated=False, q_mean_error=0.00128947, k_mean_error=0.00128946
+  eager          70.656 us
+  inductor       13.312 us
+  liger          24.576 us
+  Winner: inductor
+
+[58/96] B=4, S=128, H_Q=32, H_KV=32, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019135, k_mean_error=0.00019142
+  inductor: correct=True, mutated=False, q_mean_error=0.00013947, k_mean_error=0.00013965
+  liger: correct=True, mutated=False, q_mean_error=0.00016542, k_mean_error=0.00016556
+  eager          70.656 us
+  inductor       13.312 us
+  liger          24.576 us
+  Winner: inductor
+
+[59/96] B=4, S=128, H_Q=32, H_KV=32, D=128, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00146921, k_mean_error=0.00146428
+  inductor: correct=True, mutated=False, q_mean_error=0.00110656, k_mean_error=0.00110486
+  liger: correct=True, mutated=False, q_mean_error=0.00128799, k_mean_error=0.00128534
+  eager         135.168 us
+  inductor       23.728 us
+  liger          48.128 us
+  Winner: inductor
+
+[60/96] B=4, S=128, H_Q=32, H_KV=32, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019069, k_mean_error=0.00019079
+  inductor: correct=True, mutated=False, q_mean_error=0.00013941, k_mean_error=0.00013949
+  liger: correct=True, mutated=False, q_mean_error=0.00016506, k_mean_error=0.00016510
+  eager         135.136 us
+  inductor       23.552 us
+  liger          48.128 us
+  Winner: inductor
+
+[61/96] B=4, S=512, H_Q=16, H_KV=4, D=64, dtype=bf16
+  eager: correct=True, mutated=False, q_mean_error=0.00155874, k_mean_error=0.00155568
+  inductor: correct=True, mutated=False, q_mean_error=0.00111862, k_mean_error=0.00111678
+  liger: correct=True, mutated=False, q_mean_error=0.00133877, k_mean_error=0.00133636
+  eager          93.248 us
+  inductor       17.408 us
+  liger          30.912 us
+  Winner: inductor
+
+[62/96] B=4, S=512, H_Q=16, H_KV=4, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019911, k_mean_error=0.00019945
+  inductor: correct=True, mutated=False, q_mean_error=0.00014002, k_mean_error=0.00014007
+  liger: correct=True, mutated=False, q_mean_error=0.00016956, k_mean_error=0.00016962
+  eager          93.184 us
+  inductor       17.408 us
+  liger          31.360 us
+  Winner: inductor
+
+[63/96] B=4, S=512, H_Q=16, H_KV=4, D=128, dtype=bf16
+  eager: correct=True, mutated=False, q_mean_error=0.00155600, k_mean_error=0.00155252
+  inductor: correct=True, mutated=False, q_mean_error=0.00111902, k_mean_error=0.00111883
+  liger: correct=True, mutated=False, q_mean_error=0.00133750, k_mean_error=0.00133659
+  eager         166.912 us
+  inductor       30.720 us
+  liger          60.416 us
+  Winner: inductor
+
+[64/96] B=4, S=512, H_Q=16, H_KV=4, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019916, k_mean_error=0.00019909
+  inductor: correct=True, mutated=False, q_mean_error=0.00014018, k_mean_error=0.00014008
+  liger: correct=True, mutated=False, q_mean_error=0.00016968, k_mean_error=0.00016954
+  eager         166.912 us
+  inductor       29.952 us
+  liger          60.416 us
+  Winner: inductor
+
+[65/96] B=4, S=512, H_Q=32, H_KV=8, D=64, dtype=bf16
+  eager: correct=True, mutated=False, q_mean_error=0.00155973, k_mean_error=0.00155707
+  inductor: correct=True, mutated=False, q_mean_error=0.00111831, k_mean_error=0.00111754
+  liger: correct=True, mutated=False, q_mean_error=0.00133927, k_mean_error=0.00133900
+  eager         166.912 us
+  inductor       29.696 us
+  liger          60.416 us
+  Winner: inductor
+
+[66/96] B=4, S=512, H_Q=32, H_KV=8, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019953, k_mean_error=0.00019917
+  inductor: correct=True, mutated=False, q_mean_error=0.00014029, k_mean_error=0.00014003
+  liger: correct=True, mutated=False, q_mean_error=0.00016991, k_mean_error=0.00016972
+  eager         166.912 us
+  inductor       29.696 us
+  liger          60.416 us
+  Winner: inductor
+
+[67/96] B=4, S=512, H_Q=32, H_KV=8, D=128, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00155392, k_mean_error=0.00155435
+  inductor: correct=True, mutated=False, q_mean_error=0.00111787, k_mean_error=0.00111831
+  liger: correct=True, mutated=False, q_mean_error=0.00133624, k_mean_error=0.00133658
+  eager         312.320 us
+  inductor       54.272 us
+  liger         113.856 us
+  Winner: inductor
+
+[68/96] B=4, S=512, H_Q=32, H_KV=8, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019918, k_mean_error=0.00019929
+  inductor: correct=True, mutated=False, q_mean_error=0.00014017, k_mean_error=0.00014021
+  liger: correct=True, mutated=False, q_mean_error=0.00016973, k_mean_error=0.00016973
+  eager         312.320 us
+  inductor       54.272 us
+  liger         113.664 us
+  Winner: inductor
+
+[69/96] B=4, S=512, H_Q=32, H_KV=32, D=64, dtype=bf16
+  eager: correct=True, mutated=False, q_mean_error=0.00155867, k_mean_error=0.00155873
+  inductor: correct=True, mutated=False, q_mean_error=0.00111867, k_mean_error=0.00111824
+  liger: correct=True, mutated=False, q_mean_error=0.00133908, k_mean_error=0.00133905
+  eager         262.144 us
+  inductor       45.056 us
+  liger          93.184 us
+  Winner: inductor
+
+[70/96] B=4, S=512, H_Q=32, H_KV=32, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019948, k_mean_error=0.00019936
+  inductor: correct=True, mutated=False, q_mean_error=0.00014022, k_mean_error=0.00014012
+  liger: correct=True, mutated=False, q_mean_error=0.00016992, k_mean_error=0.00016975
+  eager         262.144 us
+  inductor       45.056 us
+  liger          93.184 us
+  Winner: inductor
+
+[71/96] B=4, S=512, H_Q=32, H_KV=32, D=128, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00155530, k_mean_error=0.00155416
+  inductor: correct=True, mutated=False, q_mean_error=0.00111834, k_mean_error=0.00111794
+  liger: correct=True, mutated=False, q_mean_error=0.00133691, k_mean_error=0.00133679
+  eager         489.472 us
+  inductor       86.016 us
+  liger         175.936 us
+  Winner: inductor
+
+[72/96] B=4, S=512, H_Q=32, H_KV=32, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00019923, k_mean_error=0.00019916
+  inductor: correct=True, mutated=False, q_mean_error=0.00014019, k_mean_error=0.00014018
+  liger: correct=True, mutated=False, q_mean_error=0.00016972, k_mean_error=0.00016968
+  eager         490.496 us
+  inductor       86.016 us
+  liger         176.128 us
+  Winner: inductor
+
+[73/96] B=4, S=2048, H_Q=16, H_KV=4, D=64, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00160292, k_mean_error=0.00160459
+  inductor: correct=True, mutated=False, q_mean_error=0.00112116, k_mean_error=0.00112239
+  liger: correct=True, mutated=False, q_mean_error=0.00136300, k_mean_error=0.00136413
+  eager         316.416 us
+  inductor       55.296 us
+  liger         116.416 us
+  Winner: inductor
+
+[74/96] B=4, S=2048, H_Q=16, H_KV=4, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020283, k_mean_error=0.00020282
+  inductor: correct=True, mutated=False, q_mean_error=0.00014043, k_mean_error=0.00014046
+  liger: correct=True, mutated=False, q_mean_error=0.00017167, k_mean_error=0.00017166
+  eager         316.064 us
+  inductor       55.296 us
+  liger         116.736 us
+  Winner: inductor
+
+[75/96] B=4, S=2048, H_Q=16, H_KV=4, D=128, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00160296, k_mean_error=0.00160179
+  inductor: correct=True, mutated=False, q_mean_error=0.00112186, k_mean_error=0.00112158
+  liger: correct=True, mutated=False, q_mean_error=0.00136322, k_mean_error=0.00136314
+  eager         606.208 us
+  inductor      116.736 us
+  liger         220.160 us
+  Winner: inductor
+
+[76/96] B=4, S=2048, H_Q=16, H_KV=4, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020281, k_mean_error=0.00020259
+  inductor: correct=True, mutated=False, q_mean_error=0.00014049, k_mean_error=0.00014033
+  liger: correct=True, mutated=False, q_mean_error=0.00017170, k_mean_error=0.00017149
+  eager         606.208 us
+  inductor      115.712 us
+  liger         221.184 us
+  Winner: inductor
+
+[77/96] B=4, S=2048, H_Q=32, H_KV=8, D=64, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00160321, k_mean_error=0.00160308
+  inductor: correct=True, mutated=False, q_mean_error=0.00112158, k_mean_error=0.00112138
+  liger: correct=True, mutated=False, q_mean_error=0.00136325, k_mean_error=0.00136342
+  eager         609.280 us
+  inductor      106.256 us
+  liger         221.184 us
+  Winner: inductor
+
+[78/96] B=4, S=2048, H_Q=32, H_KV=8, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020292, k_mean_error=0.00020257
+  inductor: correct=True, mutated=False, q_mean_error=0.00014043, k_mean_error=0.00014034
+  liger: correct=True, mutated=False, q_mean_error=0.00017175, k_mean_error=0.00017151
+  eager         609.408 us
+  inductor      106.496 us
+  liger         220.384 us
+  Winner: inductor
+
+[79/96] B=4, S=2048, H_Q=32, H_KV=8, D=128, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00160197, k_mean_error=0.00160186
+  inductor: correct=True, mutated=False, q_mean_error=0.00112137, k_mean_error=0.00112115
+  liger: correct=True, mutated=False, q_mean_error=0.00136239, k_mean_error=0.00136262
+  eager        1181.696 us
+  inductor      228.096 us
+  liger         429.056 us
+  Winner: inductor
+
+[80/96] B=4, S=2048, H_Q=32, H_KV=8, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020278, k_mean_error=0.00020269
+  inductor: correct=True, mutated=False, q_mean_error=0.00014045, k_mean_error=0.00014044
+  liger: correct=True, mutated=False, q_mean_error=0.00017167, k_mean_error=0.00017159
+  eager        1182.720 us
+  inductor      226.304 us
+  liger         428.752 us
+  Winner: inductor
+
+[81/96] B=4, S=2048, H_Q=32, H_KV=32, D=64, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00160362, k_mean_error=0.00160341
+  inductor: correct=True, mutated=False, q_mean_error=0.00112143, k_mean_error=0.00112160
+  liger: correct=True, mutated=False, q_mean_error=0.00136303, k_mean_error=0.00136334
+  eager         957.440 us
+  inductor      174.080 us
+  liger         346.112 us
+  Winner: inductor
+
+[82/96] B=4, S=2048, H_Q=32, H_KV=32, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020290, k_mean_error=0.00020278
+  inductor: correct=True, mutated=False, q_mean_error=0.00014047, k_mean_error=0.00014039
+  liger: correct=True, mutated=False, q_mean_error=0.00017169, k_mean_error=0.00017166
+  eager         959.488 us
+  inductor      174.080 us
+  liger         347.136 us
+  Winner: inductor
+
+[83/96] B=4, S=2048, H_Q=32, H_KV=32, D=128, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00160244, k_mean_error=0.00160271
+  inductor: correct=True, mutated=False, q_mean_error=0.00112155, k_mean_error=0.00112163
+  liger: correct=True, mutated=False, q_mean_error=0.00136282, k_mean_error=0.00136294
+  eager        1870.848 us
+  inductor      386.048 us
+  liger         677.888 us
+  Winner: inductor
+
+[84/96] B=4, S=2048, H_Q=32, H_KV=32, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020269, k_mean_error=0.00020271
+  inductor: correct=True, mutated=False, q_mean_error=0.00014042, k_mean_error=0.00014043
+  liger: correct=True, mutated=False, q_mean_error=0.00017158, k_mean_error=0.00017160
+  eager        1882.112 us
+  inductor      391.168 us
+  liger         677.888 us
+  Winner: inductor
+
+[85/96] B=4, S=8192, H_Q=16, H_KV=4, D=64, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00161412, k_mean_error=0.00161400
+  inductor: correct=True, mutated=False, q_mean_error=0.00112230, k_mean_error=0.00112197
+  liger: correct=True, mutated=False, q_mean_error=0.00136951, k_mean_error=0.00136919
+  eager        1199.104 us
+  inductor      320.512 us
+  liger         437.248 us
+  Winner: inductor
+
+[86/96] B=4, S=8192, H_Q=16, H_KV=4, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020383, k_mean_error=0.00020386
+  inductor: correct=True, mutated=False, q_mean_error=0.00014046, k_mean_error=0.00014047
+  liger: correct=True, mutated=False, q_mean_error=0.00017222, k_mean_error=0.00017229
+  eager        1200.128 us
+  inductor      320.512 us
+  liger         438.272 us
+  Winner: inductor
+
+[87/96] B=4, S=8192, H_Q=16, H_KV=4, D=128, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00161468, k_mean_error=0.00161406
+  inductor: correct=True, mutated=False, q_mean_error=0.00112255, k_mean_error=0.00112234
+  liger: correct=True, mutated=False, q_mean_error=0.00136952, k_mean_error=0.00136955
+  eager        2644.992 us
+  inductor      764.928 us
+  liger         856.064 us
+  Winner: inductor
+
+[88/96] B=4, S=8192, H_Q=16, H_KV=4, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020381, k_mean_error=0.00020378
+  inductor: correct=True, mutated=False, q_mean_error=0.00014047, k_mean_error=0.00014047
+  liger: correct=True, mutated=False, q_mean_error=0.00017223, k_mean_error=0.00017221
+  eager        2651.136 us
+  inductor      764.928 us
+  liger         857.088 us
+  Winner: inductor
+
+[89/96] B=4, S=8192, H_Q=32, H_KV=8, D=64, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00161429, k_mean_error=0.00161388
+  inductor: correct=True, mutated=False, q_mean_error=0.00112227, k_mean_error=0.00112200
+  liger: correct=True, mutated=False, q_mean_error=0.00136939, k_mean_error=0.00136876
+  eager        2384.896 us
+  inductor      633.856 us
+  liger         857.088 us
+  Winner: inductor
+
+[90/96] B=4, S=8192, H_Q=32, H_KV=8, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020385, k_mean_error=0.00020385
+  inductor: correct=True, mutated=False, q_mean_error=0.00014048, k_mean_error=0.00014047
+  liger: correct=True, mutated=False, q_mean_error=0.00017226, k_mean_error=0.00017228
+  eager        2387.648 us
+  inductor      634.880 us
+  liger         860.160 us
+  Winner: inductor
+
+[91/96] B=4, S=8192, H_Q=32, H_KV=8, D=128, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00161429, k_mean_error=0.00161431
+  inductor: correct=True, mutated=False, q_mean_error=0.00112233, k_mean_error=0.00112243
+  liger: correct=True, mutated=False, q_mean_error=0.00136947, k_mean_error=0.00136918
+  eager        5301.248 us
+  inductor     1522.688 us
+  liger        1686.512 us
+  Winner: inductor
+
+[92/96] B=4, S=8192, H_Q=32, H_KV=8, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020388, k_mean_error=0.00020378
+  inductor: correct=True, mutated=False, q_mean_error=0.00014050, k_mean_error=0.00014044
+  liger: correct=True, mutated=False, q_mean_error=0.00017230, k_mean_error=0.00017221
+  eager        5297.152 us
+  inductor     1522.800 us
+  liger        1686.528 us
+  Winner: inductor
+
+[93/96] B=4, S=8192, H_Q=32, H_KV=32, D=64, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00161482, k_mean_error=0.00161436
+  inductor: correct=True, mutated=False, q_mean_error=0.00112236, k_mean_error=0.00112224
+  liger: correct=True, mutated=False, q_mean_error=0.00136953, k_mean_error=0.00136921
+  eager        3809.248 us
+  inductor      950.272 us
+  liger        1358.848 us
+  Winner: inductor
+
+[94/96] B=4, S=8192, H_Q=32, H_KV=32, D=64, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020382, k_mean_error=0.00020385
+  inductor: correct=True, mutated=False, q_mean_error=0.00014045, k_mean_error=0.00014050
+  liger: correct=True, mutated=False, q_mean_error=0.00017222, k_mean_error=0.00017229
+  eager        3818.496 us
+  inductor      950.272 us
+  liger        1360.896 us
+  Winner: inductor
+
+[95/96] B=4, S=8192, H_Q=32, H_KV=32, D=128, dtype=bf16
+  eager: correct=False, mutated=False, q_mean_error=0.00161462, k_mean_error=0.00161447
+  inductor: correct=True, mutated=False, q_mean_error=0.00112240, k_mean_error=0.00112251
+  liger: correct=True, mutated=False, q_mean_error=0.00136960, k_mean_error=0.00136958
+  eager        8481.792 us
+  inductor     1973.248 us
+  liger        2678.784 us
+  Winner: inductor
+
+[96/96] B=4, S=8192, H_Q=32, H_KV=32, D=128, dtype=fp16
+  eager: correct=True, mutated=False, q_mean_error=0.00020386, k_mean_error=0.00020385
+  inductor: correct=True, mutated=False, q_mean_error=0.00014048, k_mean_error=0.00014048
+  liger: correct=True, mutated=False, q_mean_error=0.00017226, k_mean_error=0.00017227
+  eager        8485.888 us
+  inductor     1975.296 us
+  liger        2677.760 us
+  Winner: inductor
+
+Results saved to /home/sameermurthy/Liger-Kernel/experiments/adaptive_selection/results/rope.csv

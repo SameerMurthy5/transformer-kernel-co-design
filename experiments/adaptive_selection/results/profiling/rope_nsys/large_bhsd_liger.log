@@ -1,0 +1,8 @@
+NVIDIA GeForce RTX 3090 | large | bhsd | liger | validation={'q_output_layout': 'bshd', 'k_output_layout': 'bshd', 'output_layout_preserved': False, 'aliases_input_storage': False, 'correct': True, 'q_correct': True, 'k_correct': True, 'mutated': False, 'q_mutated': False, 'k_mutated': False, 'cos_mutated': False, 'sin_mutated': False, 'q_alias': False, 'k_alias': False, 'q_output_stride': (33554432, 128, 4096, 1), 'k_output_stride': (33554432, 128, 4096, 1), 'q_max_abs_error': 0.030434608459472656, 'q_mean_abs_error': 0.0013691420899704099, 'k_max_abs_error': 0.030975341796875, 'k_mean_abs_error': 0.0013692110078409314}
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/tmp/nsys-report-84fb.qdstrm'
+[1/1] [0%                          ] large_bhsd_liger.nsys-repProcessing events...
+[1/1] [0%                          ] large_bhsd_liger.nsys-rep[1/1] [===========50%              ] large_bhsd_liger.nsys-rep[1/1] [========================97% ] large_bhsd_liger.nsys-rep[1/1] [========================100%] large_bhsd_liger.nsys-rep[1/1] [========================100%] large_bhsd_liger.nsys-rep
+Generated:
+	/home/sameermurthy/Liger-Kernel/experiments/adaptive_selection/results/profiling/rope_nsys/large_bhsd_liger.nsys-rep

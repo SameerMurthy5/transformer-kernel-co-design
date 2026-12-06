@@ -1,0 +1,8 @@
+NVIDIA GeForce RTX 3090 | small | bhsd | liger | validation={'q_output_layout': 'bshd', 'k_output_layout': 'bshd', 'output_layout_preserved': False, 'aliases_input_storage': False, 'correct': True, 'q_correct': True, 'k_correct': True, 'mutated': False, 'q_mutated': False, 'k_mutated': False, 'cos_mutated': False, 'sin_mutated': False, 'q_alias': False, 'k_alias': False, 'q_output_stride': (131072, 64, 1024, 1), 'k_output_stride': (32768, 64, 256, 1), 'q_max_abs_error': 0.001964569091796875, 'q_mean_abs_error': 0.00016468267131131142, 'k_max_abs_error': 0.0018219947814941406, 'k_mean_abs_error': 0.00016778698773123324}
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/tmp/nsys-report-29f0.qdstrm'
+[1/1] [0%                          ] small_bhsd_liger.nsys-repProcessing events...
+[1/1] [0%                          ] small_bhsd_liger.nsys-rep[1/1] [===========50%              ] small_bhsd_liger.nsys-rep[1/1] [========================97% ] small_bhsd_liger.nsys-rep[1/1] [========================100%] small_bhsd_liger.nsys-rep[1/1] [========================100%] small_bhsd_liger.nsys-rep
+Generated:
+	/home/sameermurthy/Liger-Kernel/experiments/adaptive_selection/results/profiling/rope_nsys/small_bhsd_liger.nsys-rep

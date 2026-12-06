@@ -1,0 +1,8 @@
+{"workload": "medium", "n": 2048, "width": 11008, "dtype": "bf16", "backend": "liger", "gpu": "NVIDIA GeForce RTX 3090", "checks": {"output_shape": [2048, 11008], "output_dtype": "torch.bfloat16", "output_stride": [11008, 1], "output_contiguous": true, "aliases_gate": false, "aliases_up": false, "gate_mutated": false, "up_mutated": false, "correct": true, "max_abs_error": 0.0607147216796875, "mean_abs_error": 0.0006285390700213611}, "contract_ok": true}
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/tmp/nsys-report-181f.qdstrm'
+[1/1] [0%                          ] medium_liger.nsys-repProcessing events...
+[1/1] [0%                          ] medium_liger.nsys-rep[1/1] [==========49%               ] medium_liger.nsys-rep[1/1] [========================98% ] medium_liger.nsys-rep[1/1] [========================100%] medium_liger.nsys-rep[1/1] [========================100%] medium_liger.nsys-rep
+Generated:
+	/home/sameermurthy/Liger-Kernel/experiments/adaptive_selection/results/profiling/swiglu/nsys/medium_liger.nsys-rep

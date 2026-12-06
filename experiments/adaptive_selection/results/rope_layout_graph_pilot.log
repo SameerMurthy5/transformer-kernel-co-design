@@ -1,0 +1,238 @@
+GPU: NVIDIA GeForce RTX 3090
+Pilot mode: True
+Shape configurations: 3
+Layout workloads: 6
+Expected CSV rows: 21
+
+[1/3] B=1, S=128, H_Q=16, H_KV=4, D=64, dtype=fp16
+
+  Layout: bshd
+  Q strides: (131072, 64, 1024, 1)
+  K strides: (32768, 64, 256, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger_preserve graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger_preserve graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger_preserve graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger_preserve graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger_preserve graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger_preserve graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager                  25.600 us
+    inductor                4.096 us
+    liger                   3.072 us
+    liger_preserve          6.144 us
+
+  Layout: bhsd
+  Q strides: (131072, 8192, 64, 1)
+  K strides: (32768, 8192, 64, 1)
+    eager              correct=True, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager                  23.552 us
+    inductor                5.120 us
+    liger                   8.192 us
+
+  Summary: bhsd
+    Mutation permitted:  inductor
+    Preservation required: inductor
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: inductor
+
+  Peak allocated memory: 0.008 GiB
+  Peak reserved memory:  0.031 GiB
+
+[2/3] B=1, S=2048, H_Q=32, H_KV=8, D=128, dtype=bf16
+
+  Layout: bshd
+  Q strides: (8388608, 128, 4096, 1)
+  K strides: (2097152, 128, 1024, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    inductor graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger_preserve graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger_preserve graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager graph initial: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    eager graph final: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    liger graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager graph initial: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    eager graph final: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    liger_preserve graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger_preserve graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger_preserve graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger_preserve graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager graph initial: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    eager graph final: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    liger graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager                 305.152 us
+    inductor               55.296 us
+    liger                  53.248 us
+    liger_preserve        105.472 us
+
+  Layout: bhsd
+  Q strides: (8388608, 262144, 128, 1)
+  K strides: (2097152, 262144, 128, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    eager graph initial: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    eager graph final: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    inductor graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager graph initial: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    eager graph final: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    liger graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager graph initial: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    eager graph final: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    eager                 299.008 us
+    inductor               59.392 us
+    liger                 110.592 us
+
+  Summary: bhsd
+    Mutation permitted:  inductor
+    Preservation required: inductor
+
+  Summary: bshd
+    Mutation permitted:  liger
+    Preservation required: inductor
+
+  Peak allocated memory: 0.314 GiB
+  Peak reserved memory:  0.381 GiB
+
+[3/3] B=4, S=8192, H_Q=32, H_KV=32, D=128, dtype=bf16
+
+  Layout: bhsd
+  Q strides: (33554432, 1048576, 128, 1)
+  K strides: (33554432, 1048576, 128, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    inductor graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager graph initial: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    eager graph final: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    liger graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager graph initial: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    eager graph final: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    inductor graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager graph initial: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    eager graph final: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    liger graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager                8448.512 us
+    inductor             1976.320 us
+    liger                2663.424 us
+
+  Layout: bshd
+  Q strides: (33554432, 128, 4096, 1)
+  K strides: (33554432, 128, 4096, 1)
+    eager              correct=False, mutated=False, eligible_mutation=False, eligible_preservation=False
+    inductor           correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger              correct=True, mutated=True, eligible_mutation=True, eligible_preservation=False
+    liger_preserve     correct=True, mutated=False, eligible_mutation=True, eligible_preservation=True
+    liger_preserve graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger_preserve graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager graph initial: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    eager graph final: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    liger graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger_preserve graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger_preserve graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager graph initial: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    eager graph final: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    eager graph initial: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    eager graph final: q_correct=False, k_correct=False, embeddings_preserved=True, semantics_match=True
+    inductor graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    inductor graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger_preserve graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger_preserve graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph initial: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    liger graph final: q_correct=True, k_correct=True, embeddings_preserved=True, semantics_match=True
+    eager                8146.944 us
+    inductor             1324.032 us
+    liger                1287.168 us
+    liger_preserve       2560.000 us
+
+  Summary: bhsd
+    Mutation permitted:  inductor
+    Preservation required: inductor
+
+  Summary: bshd
+    Mutation permitted:  tie (liger, inductor)
+    Preservation required: inductor
+
+  Peak allocated memory: 6.508 GiB
+  Peak reserved memory:  8.020 GiB
+
+Results saved to /home/sameermurthy/Liger-Kernel/experiments/adaptive_selection/results/rope_layout_graph_pilot.csv

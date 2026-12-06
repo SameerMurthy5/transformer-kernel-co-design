@@ -1,0 +1,360 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.8.0+cu128",
+  "transformers": "5.0.0",
+  "cases": [
+    [
+      1,
+      128
+    ],
+    [
+      4,
+      512
+    ],
+    [
+      2,
+      257
+    ]
+  ],
+  "decode_steps": 3,
+  "runs": [
+    {
+      "model": "llama",
+      "dtype": "float16",
+      "attention_backend": "sdpa",
+      "config": {
+        "vocab_size": 256,
+        "max_position_embeddings": 2048,
+        "hidden_size": 4096,
+        "intermediate_size": 14336,
+        "num_hidden_layers": 2,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 8,
+        "hidden_act": "silu",
+        "initializer_range": 0.02,
+        "rms_norm_eps": 1e-05,
+        "pretraining_tp": 1,
+        "use_cache": true,
+        "attention_bias": false,
+        "attention_dropout": 0.0,
+        "mlp_bias": false,
+        "head_dim": 128,
+        "rope_parameters": {
+          "rope_theta": 10000.0,
+          "rope_type": "default"
+        },
+        "tie_word_embeddings": false,
+        "pad_token_id": null,
+        "bos_token_id": 1,
+        "eos_token_id": 2,
+        "return_dict": true,
+        "output_hidden_states": false,
+        "dtype": null,
+        "chunk_size_feed_forward": 0,
+        "is_encoder_decoder": false,
+        "architectures": null,
+        "id2label": {
+          "0": "LABEL_0",
+          "1": "LABEL_1"
+        },
+        "label2id": {
+          "LABEL_0": 0,
+          "LABEL_1": 1
+        },
+        "problem_type": null,
+        "_name_or_path": "",
+        "transformers_version": "5.0.0",
+        "model_type": "llama",
+        "output_attentions": false
+      }
+    },
+    {
+      "model": "llama",
+      "dtype": "bfloat16",
+      "attention_backend": "sdpa",
+      "config": {
+        "vocab_size": 256,
+        "max_position_embeddings": 2048,
+        "hidden_size": 4096,
+        "intermediate_size": 14336,
+        "num_hidden_layers": 2,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 8,
+        "hidden_act": "silu",
+        "initializer_range": 0.02,
+        "rms_norm_eps": 1e-05,
+        "pretraining_tp": 1,
+        "use_cache": true,
+        "attention_bias": false,
+        "attention_dropout": 0.0,
+        "mlp_bias": false,
+        "head_dim": 128,
+        "rope_parameters": {
+          "rope_theta": 10000.0,
+          "rope_type": "default"
+        },
+        "tie_word_embeddings": false,
+        "pad_token_id": null,
+        "bos_token_id": 1,
+        "eos_token_id": 2,
+        "return_dict": true,
+        "output_hidden_states": false,
+        "dtype": null,
+        "chunk_size_feed_forward": 0,
+        "is_encoder_decoder": false,
+        "architectures": null,
+        "id2label": {
+          "0": "LABEL_0",
+          "1": "LABEL_1"
+        },
+        "label2id": {
+          "LABEL_0": 0,
+          "LABEL_1": 1
+        },
+        "problem_type": null,
+        "_name_or_path": "",
+        "transformers_version": "5.0.0",
+        "model_type": "llama",
+        "output_attentions": false
+      }
+    },
+    {
+      "model": "qwen3",
+      "dtype": "float16",
+      "attention_backend": "sdpa",
+      "config": {
+        "vocab_size": 256,
+        "max_position_embeddings": 2048,
+        "hidden_size": 1024,
+        "intermediate_size": 3072,
+        "num_hidden_layers": 2,
+        "num_attention_heads": 16,
+        "use_sliding_window": false,
+        "sliding_window": null,
+        "max_window_layers": 28,
+        "num_key_value_heads": 8,
+        "head_dim": 128,
+        "hidden_act": "silu",
+        "initializer_range": 0.02,
+        "rms_norm_eps": 1e-06,
+        "use_cache": true,
+        "attention_bias": false,
+        "attention_dropout": 0.0,
+        "layer_types": [
+          "full_attention",
+          "full_attention"
+        ],
+        "pad_token_id": null,
+        "bos_token_id": null,
+        "eos_token_id": null,
+        "tie_word_embeddings": false,
+        "rope_parameters": {
+          "rope_theta": 1000000,
+          "rope_type": "default"
+        },
+        "return_dict": true,
+        "output_hidden_states": false,
+        "dtype": null,
+        "chunk_size_feed_forward": 0,
+        "is_encoder_decoder": false,
+        "architectures": null,
+        "id2label": {
+          "0": "LABEL_0",
+          "1": "LABEL_1"
+        },
+        "label2id": {
+          "LABEL_0": 0,
+          "LABEL_1": 1
+        },
+        "problem_type": null,
+        "_name_or_path": "",
+        "transformers_version": "5.0.0",
+        "model_type": "qwen3",
+        "output_attentions": false
+      }
+    },
+    {
+      "model": "qwen3",
+      "dtype": "bfloat16",
+      "attention_backend": "sdpa",
+      "config": {
+        "vocab_size": 256,
+        "max_position_embeddings": 2048,
+        "hidden_size": 1024,
+        "intermediate_size": 3072,
+        "num_hidden_layers": 2,
+        "num_attention_heads": 16,
+        "use_sliding_window": false,
+        "sliding_window": null,
+        "max_window_layers": 28,
+        "num_key_value_heads": 8,
+        "head_dim": 128,
+        "hidden_act": "silu",
+        "initializer_range": 0.02,
+        "rms_norm_eps": 1e-06,
+        "use_cache": true,
+        "attention_bias": false,
+        "attention_dropout": 0.0,
+        "layer_types": [
+          "full_attention",
+          "full_attention"
+        ],
+        "pad_token_id": null,
+        "bos_token_id": null,
+        "eos_token_id": null,
+        "tie_word_embeddings": false,
+        "rope_parameters": {
+          "rope_theta": 1000000,
+          "rope_type": "default"
+        },
+        "return_dict": true,
+        "output_hidden_states": false,
+        "dtype": null,
+        "chunk_size_feed_forward": 0,
+        "is_encoder_decoder": false,
+        "architectures": null,
+        "id2label": {
+          "0": "LABEL_0",
+          "1": "LABEL_1"
+        },
+        "label2id": {
+          "LABEL_0": 0,
+          "LABEL_1": 1
+        },
+        "problem_type": null,
+        "_name_or_path": "",
+        "transformers_version": "5.0.0",
+        "model_type": "qwen3",
+        "output_attentions": false
+      }
+    },
+    {
+      "model": "gemma3_text",
+      "dtype": "float16",
+      "attention_backend": "sdpa",
+      "config": {
+        "pad_token_id": 0,
+        "bos_token_id": 2,
+        "eos_token_id": 1,
+        "tie_word_embeddings": true,
+        "vocab_size": 256,
+        "max_position_embeddings": 2048,
+        "hidden_size": 2560,
+        "intermediate_size": 10240,
+        "num_hidden_layers": 2,
+        "num_attention_heads": 8,
+        "head_dim": 256,
+        "num_key_value_heads": 4,
+        "initializer_range": 0.02,
+        "rms_norm_eps": 1e-06,
+        "use_cache": true,
+        "attention_bias": false,
+        "attention_dropout": 0.0,
+        "hidden_activation": "gelu_pytorch_tanh",
+        "query_pre_attn_scalar": 256,
+        "sliding_window": 4096,
+        "final_logit_softcapping": null,
+        "attn_logit_softcapping": null,
+        "layer_types": [
+          "sliding_attention",
+          "full_attention"
+        ],
+        "use_bidirectional_attention": false,
+        "_sliding_window_pattern": 6,
+        "rope_parameters": {
+          "sliding_attention": {
+            "rope_type": "default",
+            "rope_theta": 10000.0
+          },
+          "full_attention": {
+            "rope_type": "default",
+            "rope_theta": 1000000.0
+          }
+        },
+        "return_dict": true,
+        "output_hidden_states": false,
+        "dtype": null,
+        "chunk_size_feed_forward": 0,
+        "is_encoder_decoder": false,
+        "architectures": null,
+        "id2label": {
+          "0": "LABEL_0",
+          "1": "LABEL_1"
+        },
+        "label2id": {
+          "LABEL_0": 0,
+          "LABEL_1": 1
+        },
+        "problem_type": null,
+        "_name_or_path": "",
+        "transformers_version": "5.0.0",
+        "model_type": "gemma3_text",
+        "output_attentions": false
+      }
+    },
+    {
+      "model": "gemma3_text",
+      "dtype": "bfloat16",
+      "attention_backend": "sdpa",
+      "config": {
+        "pad_token_id": 0,
+        "bos_token_id": 2,
+        "eos_token_id": 1,
+        "tie_word_embeddings": true,
+        "vocab_size": 256,
+        "max_position_embeddings": 2048,
+        "hidden_size": 2560,
+        "intermediate_size": 10240,
+        "num_hidden_layers": 2,
+        "num_attention_heads": 8,
+        "head_dim": 256,
+        "num_key_value_heads": 4,
+        "initializer_range": 0.02,
+        "rms_norm_eps": 1e-06,
+        "use_cache": true,
+        "attention_bias": false,
+        "attention_dropout": 0.0,
+        "hidden_activation": "gelu_pytorch_tanh",
+        "query_pre_attn_scalar": 256,
+        "sliding_window": 4096,
+        "final_logit_softcapping": null,
+        "attn_logit_softcapping": null,
+        "layer_types": [
+          "sliding_attention",
+          "full_attention"
+        ],
+        "use_bidirectional_attention": false,
+        "_sliding_window_pattern": 6,
+        "rope_parameters": {
+          "sliding_attention": {
+            "rope_type": "default",
+            "rope_theta": 10000.0
+          },
+          "full_attention": {
+            "rope_type": "default",
+            "rope_theta": 1000000.0
+          }
+        },
+        "return_dict": true,
+        "output_hidden_states": false,
+        "dtype": null,
+        "chunk_size_feed_forward": 0,
+        "is_encoder_decoder": false,
+        "architectures": null,
+        "id2label": {
+          "0": "LABEL_0",
+          "1": "LABEL_1"
+        },
+        "label2id": {
+          "LABEL_0": 0,
+          "LABEL_1": 1
+        },
+        "problem_type": null,
+        "_name_or_path": "",
+        "transformers_version": "5.0.0",
+        "model_type": "gemma3_text",
+        "output_attentions": false
+      }
+    }
+  ]
+}

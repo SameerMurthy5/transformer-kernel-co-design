@@ -1,0 +1,43 @@
+{
+  "workload": "decode",
+  "n": 2,
+  "width": 14336,
+  "dtype": "fp16",
+  "backend": "inductor",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "torch": "2.8.0+cu128",
+  "triton": "3.4.0",
+  "cuda": "12.8",
+  "liger_commit": "cc29eda82744aece335c1ca4bd3ace5c9d768048",
+  "expression": "sweep_swiglu.swiglu_pytorch",
+  "no_grad": true,
+  "compile": {
+    "backend": "inductor",
+    "fullgraph": true,
+    "dynamic": false
+  },
+  "source_hashes": {
+    "liger_swiglu.py": "7397029e8fefac0de42e5eeafcbbac147644a91c357bd30b9ba019fa5df3ce0a",
+    "liger_calculate_settings.txt": "104743b7c65432bce0cd9c5136759854169d379e3c5cd0cbdeb38e194963c6f7",
+    "claude_swiglu.py": "ae60195ef6f09f5819649bdf592b23b049493d466dc89c86959af1cfe83d9748",
+    "decode_inductor.py": "85449489b1b20d3172f712473330784aee809ece437b19437da63d9707b4a33a"
+  },
+  "launches": [
+    {
+      "kernel": "triton_poi_fused_mul_silu_0",
+      "grid": [
+        112,
+        1,
+        1
+      ],
+      "tile_constants": {
+        "XBLOCK": 256
+      },
+      "warps": 4,
+      "stages": 1,
+      "registers_per_thread": 14,
+      "reported_spills": 0,
+      "shared_memory_bytes": 0
+    }
+  ]
+}

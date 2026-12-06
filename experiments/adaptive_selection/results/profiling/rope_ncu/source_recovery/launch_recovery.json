@@ -1,0 +1,504 @@
+{
+  "method": "Read-only cache inspection and offline import of existing Nsight reports.",
+  "toolchain": {
+    "torch": "2.8.0+cu128",
+    "triton": "3.4.0",
+    "gpu": "RTX 3090 sm_86",
+    "ncu": "2024.3.2",
+    "nsys": "2025.5.2.266"
+  },
+  "profile_settings": {
+    "expression": "sweep_rope.rope_pytorch",
+    "backend": "inductor",
+    "fullgraph": true,
+    "dynamic": false,
+    "no_grad": true
+  },
+  "executable_ptx_comparison": "Compare normalized tokens before the first .section, excluding comments and .loc/.file directives; report exports omit source locations and debug payload.",
+  "cases": [
+    {
+      "case": "small_bhsd_inductor",
+      "q_shape": [
+        1,
+        16,
+        128,
+        64
+      ],
+      "k_shape": [
+        1,
+        4,
+        128,
+        64
+      ],
+      "dtype": "fp16",
+      "q_stride": [
+        131072,
+        8192,
+        64,
+        1
+      ],
+      "k_stride": [
+        32768,
+        8192,
+        64,
+        1
+      ],
+      "ncu_report": "results/profiling/rope_ncu/small_bhsd_inductor.ncu-rep",
+      "ncu_report_sha256": "76847c9676501d297d5ea6ae46ae7e8ca00e7d01f2d0d174be2492ee8b762cbb",
+      "nsys_report": "results/profiling/rope_nsys/small_bhsd_inductor.nsys-rep",
+      "nsys_report_sha256": "4ba2c55da4b6ce9085109f1d5935f0b387ecbe4aa9315733e770ab76c4b10b68",
+      "ptx_export": "small_bhsd_inductor_profile_ptx.txt",
+      "launches": [
+        {
+          "kernel": "triton_poi_fused_add_cat_mul_0",
+          "launch_index": 1,
+          "recorded_source_path": "/tmp/liger-adaptive-inductor/i7/ci7bkqhby7nwbflgbezgssqhlsuwmf4lxappuxhfh552pohbcszf.py",
+          "triton_python_available": false,
+          "grid": [
+            256,
+            1,
+            1
+          ],
+          "block": [
+            256,
+            1,
+            1
+          ],
+          "registers_per_thread": 20,
+          "matches_nsys_invocations": 5,
+          "num_warps": 8,
+          "XBLOCK": 512,
+          "XBLOCK_evidence": "PTX CTA-ID shift and element count / grid.x",
+          "num_stages": null,
+          "matching_cached_executable_ptx": [],
+          "executable_ptx_token_sha256": "6f55cc41169a882005365c3ee22513bb5b1b272bc2f1b4dba606777bdc20331b"
+        },
+        {
+          "kernel": "triton_poi_fused_add_cat_mul_1",
+          "launch_index": 2,
+          "recorded_source_path": "/tmp/liger-adaptive-inductor/cm/ccmzlacgjjroqaqqowoel3lrrbw4slckgwbr7v2s2y5qc6q3qa6v.py",
+          "triton_python_available": false,
+          "grid": [
+            128,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "registers_per_thread": 20,
+          "matches_nsys_invocations": 5,
+          "num_warps": 4,
+          "XBLOCK": 256,
+          "XBLOCK_evidence": "PTX CTA-ID shift and element count / grid.x",
+          "num_stages": null,
+          "matching_cached_executable_ptx": [],
+          "executable_ptx_token_sha256": "b521818c4faacb5915233fb51b9a510a760afb7da81f6e9c633680b71df2e590"
+        }
+      ]
+    },
+    {
+      "case": "small_bshd_inductor",
+      "q_shape": [
+        1,
+        16,
+        128,
+        64
+      ],
+      "k_shape": [
+        1,
+        4,
+        128,
+        64
+      ],
+      "dtype": "fp16",
+      "q_stride": [
+        131072,
+        64,
+        1024,
+        1
+      ],
+      "k_stride": [
+        32768,
+        64,
+        256,
+        1
+      ],
+      "ncu_report": "results/profiling/rope_ncu/small_bshd_inductor.ncu-rep",
+      "ncu_report_sha256": "bc385e7922dcaf5024db70e98674e3c7af01474e42459fb14f2b0238ef0073fa",
+      "nsys_report": "results/profiling/rope_nsys/small_bshd_inductor.nsys-rep",
+      "nsys_report_sha256": "c9ce2ed49fc3de937f2f97855c3ab49685e0f171e29b5bfe63c36ef6f517b2fd",
+      "ptx_export": "small_bshd_inductor_profile_ptx.txt",
+      "launches": [
+        {
+          "kernel": "triton_poi_fused_add_cat_mul_0",
+          "launch_index": 1,
+          "recorded_source_path": "/tmp/liger-adaptive-inductor/kq/ckqyktpfdbuwyylygqxbi3gpdm2qby7fvuuetmw5y64a2wbedvbv.py",
+          "triton_python_available": false,
+          "grid": [
+            256,
+            1,
+            1
+          ],
+          "block": [
+            256,
+            1,
+            1
+          ],
+          "registers_per_thread": 20,
+          "matches_nsys_invocations": 5,
+          "num_warps": 8,
+          "XBLOCK": 512,
+          "XBLOCK_evidence": "PTX CTA-ID shift and element count / grid.x",
+          "num_stages": null,
+          "matching_cached_executable_ptx": [],
+          "executable_ptx_token_sha256": "9ba1fd42a10dbf1b56e7272940083c8c238b998a9f439293e2d2ce16e0175fc5"
+        },
+        {
+          "kernel": "triton_poi_fused_add_cat_mul_1",
+          "launch_index": 2,
+          "recorded_source_path": "/tmp/liger-adaptive-inductor/ji/cjilcpxndfig4nm3yfg4rlijxhcjsg2fyxopqdz5aefbvmyiig6v.py",
+          "triton_python_available": false,
+          "grid": [
+            128,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "registers_per_thread": 20,
+          "matches_nsys_invocations": 5,
+          "num_warps": 4,
+          "XBLOCK": 256,
+          "XBLOCK_evidence": "PTX CTA-ID shift and element count / grid.x",
+          "num_stages": null,
+          "matching_cached_executable_ptx": [],
+          "executable_ptx_token_sha256": "63cd76bbc870d16ccecc492652d8fedc8d07229666443e8fd1e61c66c881f332"
+        }
+      ]
+    },
+    {
+      "case": "medium_bhsd_inductor",
+      "q_shape": [
+        1,
+        32,
+        2048,
+        128
+      ],
+      "k_shape": [
+        1,
+        8,
+        2048,
+        128
+      ],
+      "dtype": "bf16",
+      "q_stride": [
+        8388608,
+        262144,
+        128,
+        1
+      ],
+      "k_stride": [
+        2097152,
+        262144,
+        128,
+        1
+      ],
+      "ncu_report": "results/profiling/rope_ncu/medium_bhsd_inductor.ncu-rep",
+      "ncu_report_sha256": "6df4057db92f4b170d791efe4ddd5397f3dec60822098991ae716b905ba85870",
+      "nsys_report": "results/profiling/rope_nsys/medium_bhsd_inductor.nsys-rep",
+      "nsys_report_sha256": "db0991d5b6cdd3e1dd7e5f43cb00a318bafeb4cbde4cc45e1e6065350c449b74",
+      "ptx_export": "medium_bhsd_inductor_profile_ptx.txt",
+      "launches": [
+        {
+          "kernel": "triton_poi_fused_add_cat_mul_0",
+          "launch_index": 1,
+          "recorded_source_path": "/tmp/liger-adaptive-inductor/bq/cbqp2iwewjihizimt5kx5cyw2tsrk4ml6jbmtlhdgyseoqaqhw72.py",
+          "triton_python_available": false,
+          "grid": [
+            16384,
+            1,
+            1
+          ],
+          "block": [
+            256,
+            1,
+            1
+          ],
+          "registers_per_thread": 17,
+          "matches_nsys_invocations": 5,
+          "num_warps": 8,
+          "XBLOCK": 512,
+          "XBLOCK_evidence": "PTX CTA-ID shift and element count / grid.x",
+          "num_stages": null,
+          "matching_cached_executable_ptx": [],
+          "executable_ptx_token_sha256": "7a7924647724baeea49be8713c54a3691563792db4dcf410c66f564562b43fdd"
+        },
+        {
+          "kernel": "triton_poi_fused_add_cat_mul_1",
+          "launch_index": 2,
+          "recorded_source_path": "/tmp/liger-adaptive-inductor/rd/crdjlqfeflo2dphqjdgjw4zdno4fhitsiylo7jvfpxlmfe342g3e.py",
+          "triton_python_available": false,
+          "grid": [
+            4096,
+            1,
+            1
+          ],
+          "block": [
+            256,
+            1,
+            1
+          ],
+          "registers_per_thread": 17,
+          "matches_nsys_invocations": 5,
+          "num_warps": 8,
+          "XBLOCK": 512,
+          "XBLOCK_evidence": "PTX CTA-ID shift and element count / grid.x",
+          "num_stages": null,
+          "matching_cached_executable_ptx": [],
+          "executable_ptx_token_sha256": "09e446819de2a20a5974ecdbaab9404244c6f1e237d0c66e4be033737752f997"
+        }
+      ]
+    },
+    {
+      "case": "medium_bshd_inductor",
+      "q_shape": [
+        1,
+        32,
+        2048,
+        128
+      ],
+      "k_shape": [
+        1,
+        8,
+        2048,
+        128
+      ],
+      "dtype": "bf16",
+      "q_stride": [
+        8388608,
+        128,
+        4096,
+        1
+      ],
+      "k_stride": [
+        2097152,
+        128,
+        1024,
+        1
+      ],
+      "ncu_report": "results/profiling/rope_ncu/medium_bshd_inductor.ncu-rep",
+      "ncu_report_sha256": "3b3aa8cd3c2db859ab4635bfcf78ed183a6d95cad39ce4d05d37182f5275edcf",
+      "nsys_report": "results/profiling/rope_nsys/medium_bshd_inductor.nsys-rep",
+      "nsys_report_sha256": "51cc795f2eb6f5cf86f84d3beb0d15e336aff39b724e172a71fa61d989d2db36",
+      "ptx_export": "medium_bshd_inductor_profile_ptx.txt",
+      "launches": [
+        {
+          "kernel": "triton_poi_fused_add_cat_mul_0",
+          "launch_index": 1,
+          "recorded_source_path": "/tmp/liger-adaptive-inductor/il/cilcoyrsa7vkauflootthdunfn5iac6is7oma6iknoqo2sghtged.py",
+          "triton_python_available": false,
+          "grid": [
+            16384,
+            1,
+            1
+          ],
+          "block": [
+            256,
+            1,
+            1
+          ],
+          "registers_per_thread": 18,
+          "matches_nsys_invocations": 5,
+          "num_warps": 8,
+          "XBLOCK": 512,
+          "XBLOCK_evidence": "PTX CTA-ID shift and element count / grid.x",
+          "num_stages": null,
+          "matching_cached_executable_ptx": [],
+          "executable_ptx_token_sha256": "ef50dd42509bb7f8f6b5dda48c1daa48a2a29d3d2c7dd448324c60b88dcf240d"
+        },
+        {
+          "kernel": "triton_poi_fused_add_cat_mul_1",
+          "launch_index": 2,
+          "recorded_source_path": "/tmp/liger-adaptive-inductor/e3/ce3xvwxyfwdkevljy654bnikvfjzfgjp4izmv5bsrge2h7tb5sw4.py",
+          "triton_python_available": false,
+          "grid": [
+            2048,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "registers_per_thread": 33,
+          "matches_nsys_invocations": 5,
+          "num_warps": 4,
+          "XBLOCK": 1024,
+          "XBLOCK_evidence": "PTX CTA-ID shift and element count / grid.x",
+          "num_stages": null,
+          "matching_cached_executable_ptx": [],
+          "executable_ptx_token_sha256": "6a09face4f1ca7119a8ff0dccf11c90e95563b53588cfbf4fdd41b6828b7f251"
+        }
+      ]
+    },
+    {
+      "case": "large_bhsd_inductor",
+      "q_shape": [
+        4,
+        32,
+        8192,
+        128
+      ],
+      "k_shape": [
+        4,
+        32,
+        8192,
+        128
+      ],
+      "dtype": "bf16",
+      "q_stride": [
+        33554432,
+        1048576,
+        128,
+        1
+      ],
+      "k_stride": [
+        33554432,
+        1048576,
+        128,
+        1
+      ],
+      "ncu_report": "results/profiling/rope_ncu/large_bhsd_inductor.ncu-rep",
+      "ncu_report_sha256": "3257869d4f202d938f4f3b6bdc2a576a20a01e61099daf6bca55e31306be91b6",
+      "nsys_report": "results/profiling/rope_nsys/large_bhsd_inductor.nsys-rep",
+      "nsys_report_sha256": "90afa4cb63924406c1a8db37d13898e3311567f014ae8bfaa45b2e903eb7ce63",
+      "ptx_export": "large_bhsd_inductor_profile_ptx.txt",
+      "launches": [
+        {
+          "kernel": "triton_poi_fused_add_cat_mul_0",
+          "launch_index": 1,
+          "recorded_source_path": "/tmp/liger-adaptive-inductor/3n/c3nxhouejjjjtrgduvrkrv3vxbj4kyuwyl7hltkf35ks6r56n65p.py",
+          "triton_python_available": true,
+          "grid": [
+            262144,
+            1,
+            1
+          ],
+          "block": [
+            256,
+            1,
+            1
+          ],
+          "registers_per_thread": 22,
+          "matches_nsys_invocations": 5,
+          "num_warps": 8,
+          "XBLOCK": 512,
+          "XBLOCK_evidence": "PTX CTA-ID shift and element count / grid.x",
+          "num_stages": 1,
+          "matching_cached_executable_ptx": [
+            "/tmp/liger-adaptive-triton/C5XV4AUH2EEQDA3DUWCTHRTFL76I5N66W5LZI52GU2FZKAO66ENQ/triton_poi_fused_add_cat_mul_0.ptx"
+          ],
+          "executable_ptx_token_sha256": "2cae755f7508b24abda354630df292efa24159ea34f4e123167dbeef4b6fb97e",
+          "cached_autotuner_selection": {
+            "XBLOCK": 512,
+            "num_warps": 8,
+            "num_stages": 1,
+            "configs_hash": "3ca5c3e34d35093f3c9ab2829a9faeebad5e61c4ca13d5ed6053d7b71ce60d5a",
+            "found_by_coordesc": false,
+            "time_taken_ms": 73,
+            "triton_cache_hash": "C5XV4AUH2EEQDA3DUWCTHRTFL76I5N66W5LZI52GU2FZKAO66ENQ"
+          },
+          "cache_origin": "Surviving cache entries are newer than the profiler reports. The best-config record is the surviving cache selection with matching executable PTX, not the historical autotuner trial log.",
+          "archived_cache_files": {
+            "large_bhsd_inductor_triton.py": {
+              "source": "/tmp/liger-adaptive-inductor/3n/c3nxhouejjjjtrgduvrkrv3vxbj4kyuwyl7hltkf35ks6r56n65p.py",
+              "sha256": "72761256fd7d972bbdf4952259fef051080690bfb7c1665a7f08701ea865c3d9"
+            },
+            "large_bhsd_inductor_wrapper.py": {
+              "source": "/tmp/liger-adaptive-inductor/da/cdawwkszp3cfxs7nnwtjaw23ksqlub2m7b3gf5lwt6unr4mre75z.py",
+              "sha256": "7476c6bed106526963d703665e37237a35787c43c63b3d28be7e21dcd11708cb"
+            },
+            "large_bhsd_inductor_cached.ptx": {
+              "source": "/tmp/liger-adaptive-triton/C5XV4AUH2EEQDA3DUWCTHRTFL76I5N66W5LZI52GU2FZKAO66ENQ/triton_poi_fused_add_cat_mul_0.ptx",
+              "sha256": "1eb4cf08626b6ab8ba1929c6ff2feaabc1dce1c8de939f570936ac8b0771a87e"
+            },
+            "large_bhsd_inductor_best_config.json": {
+              "source": "/tmp/liger-adaptive-inductor/3n/9d475044ab67b8a1584eec237da64a4ccdae9f21ba4bda6953dac20c57ed6cbc.best_config",
+              "sha256": "2f70c93cb96868e480020c1516a82ecb5ea102e25481d8fe88c99d12e6f82158"
+            },
+            "large_bhsd_inductor_triton_metadata.json": {
+              "source": "/tmp/liger-adaptive-triton/C5XV4AUH2EEQDA3DUWCTHRTFL76I5N66W5LZI52GU2FZKAO66ENQ/triton_poi_fused_add_cat_mul_0.json",
+              "sha256": "27c4472c96399c38e656173698af031b22b3291920010ff6928da7257b15854f"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": "large_bshd_inductor",
+      "q_shape": [
+        4,
+        32,
+        8192,
+        128
+      ],
+      "k_shape": [
+        4,
+        32,
+        8192,
+        128
+      ],
+      "dtype": "bf16",
+      "q_stride": [
+        33554432,
+        128,
+        4096,
+        1
+      ],
+      "k_stride": [
+        33554432,
+        128,
+        4096,
+        1
+      ],
+      "ncu_report": "results/profiling/rope_ncu/large_bshd_inductor.ncu-rep",
+      "ncu_report_sha256": "6ad8ad3f009e443e3b4edc980456955b1077a444b9ddfe7e21032d615acb67d6",
+      "nsys_report": "results/profiling/rope_nsys/large_bshd_inductor.nsys-rep",
+      "nsys_report_sha256": "05a1225e759ed43e7e4523cb04a407266e628412fc1d82af6d78fc2fcaff991e",
+      "ptx_export": "large_bshd_inductor_profile_ptx.txt",
+      "launches": [
+        {
+          "kernel": "triton_poi_fused_add_cat_mul_0",
+          "launch_index": 1,
+          "recorded_source_path": "/tmp/liger-adaptive-inductor/gw/cgwoxwls4hfijxl6qwnogvu3egzwp6ubm5eztpzublwfptq3no72.py",
+          "triton_python_available": false,
+          "grid": [
+            262144,
+            1,
+            1
+          ],
+          "block": [
+            256,
+            1,
+            1
+          ],
+          "registers_per_thread": 22,
+          "matches_nsys_invocations": 5,
+          "num_warps": 8,
+          "XBLOCK": 512,
+          "XBLOCK_evidence": "PTX CTA-ID shift and element count / grid.x",
+          "num_stages": null,
+          "matching_cached_executable_ptx": [],
+          "executable_ptx_token_sha256": "82fbfb9d762de324d3828d37ef8a56cba78af90ef84e10e2be87ce878888e523"
+        }
+      ]
+    }
+  ]
+}
